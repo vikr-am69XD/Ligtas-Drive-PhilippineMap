@@ -1,0 +1,6 @@
+TutorialModule controls=Clean heading parent=Clean controls
+PASS TutorialModule: bottom-left map, position/heading marker, upcoming route arrows, top-centre digital speed.
+PASS TrafficSignModule: bottom-left map, position/heading marker, upcoming route arrows, top-centre digital speed.
+PASS PedestrianAndYieldingModule: bottom-left map, position/heading marker, upcoming route arrows, top-centre digital speed.
+AdaptiveModule controls=Clean heading parent=Clean controls
+PASS AdaptiveModule: bottom-left map, position/heading marker, upcoming route arrows, top-centre digital speed.

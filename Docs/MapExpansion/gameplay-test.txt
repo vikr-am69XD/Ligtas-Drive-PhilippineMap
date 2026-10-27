@@ -1,0 +1,11 @@
+PASS
+PASS: new stop, 30 km/h residential speed and left-indicator assessment award one correct attempt each.
+PASS: School children crossing rejects NPC triggers, clears all actors and awards one compliant yield.
+PASS: Jeepney stop pedestrians east rejects NPC triggers, clears all actors and awards one compliant yield.
+PASS: Jeepney stop pedestrians west rejects NPC triggers, clears all actors and awards one compliant yield.
+PASS: Market shoppers crossing rejects NPC triggers, clears all actors and awards one compliant yield.
+PASS: Barangay pedestrian crossing rejects NPC triggers, clears all actors and awards one compliant yield.
+PASS: Roadwork junction give way rejects NPC triggers, clears all actors and awards one compliant yield.
+PASS: Barangay main-road merge rejects NPC triggers, clears all actors and awards one compliant yield.
+PASS: Market left-turn priority rejects NPC triggers, clears all actors and awards one compliant yield.
+PASS: adaptive stop-only focus hides speed, turn, pedestrian and vehicle-yield assessment objects.

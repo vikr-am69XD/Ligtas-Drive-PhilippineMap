@@ -1,0 +1,5 @@
+TutorialModule: PASS; 164 building bases grounded; 164 solid foundations; no added building bounds floating; scenario data unchanged and pedestrian/vehicle routes clear.
+TrafficSignModule: PASS; 164 building bases grounded; 164 solid foundations; no added building bounds floating; scenario data unchanged and pedestrian/vehicle routes clear.
+PedestrianAndYieldingModule: PASS; 163 building bases grounded; 163 solid foundations; no added building bounds floating; scenario data unchanged and pedestrian/vehicle routes clear.
+AdaptiveModule: PASS; 163 building bases grounded; 163 solid foundations; no added building bounds floating; scenario data unchanged and pedestrian/vehicle routes clear.
+PASS completed

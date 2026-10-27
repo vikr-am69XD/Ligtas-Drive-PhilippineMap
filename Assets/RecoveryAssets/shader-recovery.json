@@ -1,0 +1,1258 @@
+[
+  {
+    "path": "Assets/Material/01 - Default.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/01 - Default_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/02 - Default.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/02 - Default_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/1 (Glass).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/1 (metal).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/1.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/2 (Glass).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/2 (Metal).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/2.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/3 (Glass).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/3 (Metal).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/3.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/4 (Metal).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/4.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/5 (Glass).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/5 (Metal).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/5.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/6 (Glass).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/6 (Metal).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/6.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/688352555_2058777404677576_3697360925854494401_n.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/690926845_1298924059100803_1592307348869532697_n(1).mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/694126249_1465811758070938_7458895746270208895_n.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/7 (Metal.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/7.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/8 (Glass).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/8 (Metal).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/8.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Road Signs - Poles Galvanized Steel 1.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Road Signs - Poles Galvanized Steel 1.001_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Road Signs - Poles Galvanized Steel 1.004.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Road Signs - Poles Galvanized Steel 1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Stopichten - Metaal - Bouten.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Stopichten - Metaal - Bouten.003.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Stopichten - Metaal - Zwart.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Stopichten - Metaal - Zwart.003.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Stopichten - Plastiek - Zwart Glans.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Stopichten - Plastiek - Zwart Glans.003.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Stopichten - Plastiek - Zwart Mat.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Stopichten - Plastiek - Zwart Mat.003.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Stoplichten - Licht - Oranje led camera.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Stoplichten - Licht - Oranje led camera.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Stoplichten - Palen - Geel.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Stoplichten - Palen - Geel.002.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Stoplichten - Palen - Zwart.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Props - Stoplichten - Palen - Zwart.003.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Road - Markings - Dashed Lines - 1.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Road - Markings - Dashed Lines - 1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA - Road - Markings - Dashed Lines - 1_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/AA_-_Road_-_Markings_-_Dashed_Lines_-_1.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/airy.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/alabang-removebg-preview.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/alabang-removebg-preview_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/alabang-removebg-preview_1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/baclaran-removebg-preview.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/baclaran-removebg-preview_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/baclaran-removebg-preview_1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/bading tripo_mat_04f2d9eb.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/bark.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/bark_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/bark_1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/bilog.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Blacks.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/BrickWheel.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/BrickWheel_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/broski tripo_mat_125663fd.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Cabin Charcoal.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Chords_black.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Chords_black.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Compact black.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Compact blue.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Compact gray.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Compact green.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Compact red.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Compact white.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Compact yellow.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/concrete.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/de49f7b0ac8aa5e489abf7313a39d22f_2100000.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/decor black.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Electric_PBR.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Exterior Red Paint.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Green Lens.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/ground.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/in.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep body 0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep driver 0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep seat 0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep wheel_back left 0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep wheel_back left 1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep wheel_back left 2.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep wheel_back right 0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep wheel_back right 1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep wheel_back right 2.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep wheel_front left 0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep wheel_front left 1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep wheel_front left 2.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep wheel_front right 0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep wheel_front right 1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Jeep wheel_front right 2.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/leaves.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/leaves_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/leaves_1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Lit.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Lit_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Live Mirror.mat",
+    "shader": "Ligtas Drive/Driver Mirror"
+  },
+  {
+    "path": "Assets/Material/Materiais.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Materiais.002.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Materiais.003.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Materiais.004.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material #5.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material #5.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material #6.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material #6.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.001 1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.001_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.002.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.002_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.002_1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.003.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.003_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.004.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.004_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.004_1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.005.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.005_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.006.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.006_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.007.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.007_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.008.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.008_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.009.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.009_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.010.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.010_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.011.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.011_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.012.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.012_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.012_1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.013.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.014.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.014_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.015.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.016.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.016_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.017.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.018.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.018_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.018_1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.018_2.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.019.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.020.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.021.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.022.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.023.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.024.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.025.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.026.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.027.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.028.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.029.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.030.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.031.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.032.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.033.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.034.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.035.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.036.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.037.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.038.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.039.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.039_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.040.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.041.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.041_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.042.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.043.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.043_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.044.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.045.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.046.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.046_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.046_1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.046_2.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.047.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.047_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.048.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.048_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.048_1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.049.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.049_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.049_1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.050.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.050_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.051.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.052.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.052_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.053.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.053_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.054.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.054_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.055.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.056.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.056_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.057.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.058.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.058_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.059.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.059_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.060.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.061.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.062.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.063.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.064.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.065.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.066.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.067.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.068.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.069.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.070.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.071.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.071_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.072.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.073.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.074.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.075.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.076.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.077.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.078.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.079.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.080.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.081.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.083.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.084.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.106.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.109.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.109_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.114.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.115.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.116.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.118.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.118_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Material.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/M_Trafik_Levhasi.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/M_Trafik_Levhasi.001_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/parte de atras.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/pillar.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/pink tripo_mat_fd074e2a.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Plastic.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/radio.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Rear_view_Mirror_body.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/red car paint.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Red Lens.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/roces-removebg-preview.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/roces-removebg-preview_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/roces-removebg-preview_1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Screenshot 2025-04-04 070121.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/SeatsLeather.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/slex (1).mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/slex (1)_0.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/slex (1)_1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/SmoothPlastic.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/solo.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/speed.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/TextMeshPro_Sprite.mat",
+    "shader": "TextMeshPro/Sprite"
+  },
+  {
+    "path": "Assets/Material/Tire Rubber.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_0606bfa4.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_0635fb13.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_075a3b75.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_0a93d1e5.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_153cb87b.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_24c54d13.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_33cd2fae.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_463b23d1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_49879542.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_49b8d2dd.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_53d58aed.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_5956be95.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_5956be95.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_59a4f5d8.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_5f339ce6.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_683b870c.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_68a0e938.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_6960de19.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_6b65f3d1.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_8ea02d07.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_9d440dce.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_9d9c2268.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_ab98f90b.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_ba121593.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_c1fd0beb.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_c989ca09.003.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_d1f19f91.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_e65c9053.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_e96cfd35.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/tripo_mat_ebff1108.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Volante.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/wally tripo_mat_59f45531.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Wheel Alloy.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/window (Glass).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/window (Metal).001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Window Glass.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/window.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/wooden_picnic_table_bottom.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/wooden_picnic_table_table.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/Yellow Lens.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Material/ZChromeDetailMatte.001.mat",
+    "shader": "Universal Render Pipeline/Lit"
+  },
+  {
+    "path": "Assets/Resources/fonts & materials/LiberationSans SDF - Drop Shadow.mat",
+    "shader": "TextMeshPro/Mobile/Distance Field"
+  },
+  {
+    "path": "Assets/Resources/fonts & materials/LiberationSans SDF - Outline.mat",
+    "shader": "TextMeshPro/Mobile/Distance Field"
+  },
+  {
+    "path": "Assets/Resources/fonts & materials/LiberationSans SDF Material.mat",
+    "shader": "TextMeshPro/Mobile/Distance Field"
+  },
+  {
+    "path": "Assets/Resources/fonts & materials/LiberationSans SDF Material_0.mat",
+    "shader": "TextMeshPro/Mobile/Distance Field"
+  }
+]

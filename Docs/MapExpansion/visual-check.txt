@@ -1,0 +1,4 @@
+PASS: minimap and speedometer tracking tested in Tutorial, Traffic Signs, People and Cars, and Adaptive.
+PASS: final UI preview inspected in Unity's UI render pass. Speedometer is unobstructed at top centre; objective is upper right; map is bottom left; controls are bottom right where present.
+Preview images: Previews/navigation-TutorialModule.png and Previews/navigation-AdaptiveModule.png.
+The isolated UI preview deliberately excludes the 3D world to expose overlap and text readability.

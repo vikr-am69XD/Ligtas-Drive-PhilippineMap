@@ -1,0 +1,10 @@
+TutorialModule: PASS; service road and obsolete crossing removed, two original buildings added; routes and walkers clear.
+TrafficSignModule: PASS; service road and obsolete crossing removed, two original buildings added; routes and walkers clear.
+PedestrianAndYieldingModule: PASS; service road and obsolete crossing removed, two original buildings added; routes and walkers clear.
+AdaptiveModule: PASS; service road and obsolete crossing removed, two original buildings added; routes and walkers clear.
+PASS completed
+TutorialModule: PASS; service road and obsolete crossing removed, two original buildings added; routes and walkers clear.
+TrafficSignModule: PASS; service road and obsolete crossing removed, two original buildings added; routes and walkers clear.
+PedestrianAndYieldingModule: PASS; service road and obsolete crossing removed, two original buildings added; routes and walkers clear.
+AdaptiveModule: PASS; service road and obsolete crossing removed, two original buildings added; routes and walkers clear.
+PASS completed

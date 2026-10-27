@@ -1,0 +1,52 @@
+AdaptiveModule Route B: 0 / 1416 footprint samples failed
+AdaptiveModule Route A: 0 / 1275 footprint samples failed
+AdaptiveModule Urban wandering pedestrian 1: 0 unsafe sidewalk samples
+AdaptiveModule Urban wandering pedestrian 2: 0 unsafe sidewalk samples
+AdaptiveModule Urban wandering pedestrian 3: 0 unsafe sidewalk samples
+AdaptiveModule Urban wandering pedestrian 4: 0 unsafe sidewalk samples
+AdaptiveModule Urban wandering pedestrian 5: 0 unsafe sidewalk samples
+AdaptiveModule Urban wandering pedestrian 6: 0 unsafe sidewalk samples
+AdaptiveModule Urban wandering pedestrian 7: 0 unsafe sidewalk samples
+AdaptiveModule Urban wandering pedestrian 8: 0 unsafe sidewalk samples
+AdaptiveModule NPC Jeep - West to East: 0 unsafe road samples
+AdaptiveModule NPC Jeep - East to West: 0 unsafe road samples
+AdaptiveModule NPC Wandering Vehicle 1: 0 unsafe road samples
+AdaptiveModule NPC Wandering Vehicle 2: 0 unsafe road samples
+AdaptiveModule NPC Wandering Vehicle 3: 0 unsafe road samples
+AdaptiveModule NPC Wandering Vehicle 4: 0 unsafe road samples
+TutorialModule Route B: 0 / 1416 footprint samples failed
+TutorialModule Route A: 0 / 1275 footprint samples failed
+TutorialModule Urban wandering pedestrian 1: 0 unsafe sidewalk samples
+TutorialModule Urban wandering pedestrian 2: 0 unsafe sidewalk samples
+TutorialModule Urban wandering pedestrian 3: 0 unsafe sidewalk samples
+TutorialModule Urban wandering pedestrian 4: 0 unsafe sidewalk samples
+TutorialModule Urban wandering pedestrian 5: 0 unsafe sidewalk samples
+TutorialModule Urban wandering pedestrian 6: 0 unsafe sidewalk samples
+TutorialModule Urban wandering pedestrian 7: 0 unsafe sidewalk samples
+TutorialModule Urban wandering pedestrian 8: 0 unsafe sidewalk samples
+TrafficSignModule Route B: 0 / 1416 footprint samples failed
+TrafficSignModule Route A: 0 / 1275 footprint samples failed
+TrafficSignModule Urban wandering pedestrian 1: 0 unsafe sidewalk samples
+TrafficSignModule Urban wandering pedestrian 2: 0 unsafe sidewalk samples
+TrafficSignModule Urban wandering pedestrian 3: 0 unsafe sidewalk samples
+TrafficSignModule Urban wandering pedestrian 4: 0 unsafe sidewalk samples
+TrafficSignModule Urban wandering pedestrian 5: 0 unsafe sidewalk samples
+TrafficSignModule Urban wandering pedestrian 6: 0 unsafe sidewalk samples
+TrafficSignModule Urban wandering pedestrian 7: 0 unsafe sidewalk samples
+TrafficSignModule Urban wandering pedestrian 8: 0 unsafe sidewalk samples
+PedestrianAndYieldingModule Route B: 0 / 1416 footprint samples failed
+PedestrianAndYieldingModule Route A: 0 / 1275 footprint samples failed
+PedestrianAndYieldingModule Urban wandering pedestrian 1: 0 unsafe sidewalk samples
+PedestrianAndYieldingModule Urban wandering pedestrian 2: 0 unsafe sidewalk samples
+PedestrianAndYieldingModule Urban wandering pedestrian 3: 0 unsafe sidewalk samples
+PedestrianAndYieldingModule Urban wandering pedestrian 4: 0 unsafe sidewalk samples
+PedestrianAndYieldingModule Urban wandering pedestrian 5: 0 unsafe sidewalk samples
+PedestrianAndYieldingModule Urban wandering pedestrian 6: 0 unsafe sidewalk samples
+PedestrianAndYieldingModule Urban wandering pedestrian 7: 0 unsafe sidewalk samples
+PedestrianAndYieldingModule Urban wandering pedestrian 8: 0 unsafe sidewalk samples
+PedestrianAndYieldingModule NPC Jeep - West to East: 0 unsafe road samples
+PedestrianAndYieldingModule NPC Jeep - East to West: 0 unsafe road samples
+PedestrianAndYieldingModule NPC Wandering Vehicle 1: 0 unsafe road samples
+PedestrianAndYieldingModule NPC Wandering Vehicle 2: 0 unsafe road samples
+PedestrianAndYieldingModule NPC Wandering Vehicle 3: 0 unsafe road samples
+PedestrianAndYieldingModule NPC Wandering Vehicle 4: 0 unsafe road samples

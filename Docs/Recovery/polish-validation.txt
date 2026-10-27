@@ -1,0 +1,6 @@
+PASS
+PASS AdaptiveModule: 99 ground arrows, 0 misplaced checkpoints repaired, 40 centred NPC wheel pivots; no missing scripts.
+PASS mainMenu: 0 ground arrows, 0 misplaced checkpoints repaired, 0 centred NPC wheel pivots; no missing scripts.
+PASS PedestrianAndYieldingModule: 99 ground arrows, 0 misplaced checkpoints repaired, 40 centred NPC wheel pivots; no missing scripts.
+PASS TrafficSignModule: 99 ground arrows, 0 misplaced checkpoints repaired, 0 centred NPC wheel pivots; no missing scripts.
+PASS TutorialModule: 99 ground arrows, 0 misplaced checkpoints repaired, 0 centred NPC wheel pivots; no missing scripts.

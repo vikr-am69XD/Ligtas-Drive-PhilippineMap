@@ -1,0 +1,117 @@
+PASS
+Rizal north west: 4 original buildings.
+Rizal north east: 2 original buildings.
+Jeepney bay shops: 2 original buildings.
+Rizal south shops: 3 original buildings.
+Market west: 2 original buildings.
+Market inner west: 4 original buildings.
+School opposite shops: 4 original buildings.
+Market inner south west: 2 original buildings.
+Market inner south east: 2 original buildings.
+Market outer south west: 2 original buildings.
+Market outer south east: 1 original buildings.
+Barangay outer west: 4 original buildings.
+Barangay inner west: 3 original buildings.
+Barangay outer north: 7 original buildings.
+Barangay inner north: 7 original buildings.
+Barangay outer east: 9 original buildings.
+Barangay inner east: 7 original buildings.
+Retired overlapping obsolete ramp props: 2
+TutorialModule Route B: 0 unsafe car footprints / 1416 one-metre samples
+TutorialModule Route A: 0 unsafe car footprints / 1275 one-metre samples
+Urban wandering pedestrian 1: 0 obstructed sidewalk samples
+Urban wandering pedestrian 2: 0 obstructed sidewalk samples
+Urban wandering pedestrian 3: 0 obstructed sidewalk samples
+Urban wandering pedestrian 4: 0 obstructed sidewalk samples
+Urban wandering pedestrian 5: 0 obstructed sidewalk samples
+Urban wandering pedestrian 6: 0 obstructed sidewalk samples
+Urban wandering pedestrian 7: 0 obstructed sidewalk samples
+Urban wandering pedestrian 8: 0 obstructed sidewalk samples
+PASS TutorialModule: 71 reused original buildings; courses, checkpoints, triggers, actor endpoints and adaptive pools unchanged.
+Rizal north west: 4 original buildings.
+Rizal north east: 2 original buildings.
+Jeepney bay shops: 2 original buildings.
+Rizal south shops: 3 original buildings.
+Market west: 2 original buildings.
+Market inner west: 4 original buildings.
+School opposite shops: 4 original buildings.
+Market inner south west: 2 original buildings.
+Market inner south east: 2 original buildings.
+Market outer south west: 2 original buildings.
+Market outer south east: 1 original buildings.
+Barangay outer west: 4 original buildings.
+Barangay inner west: 3 original buildings.
+Barangay outer north: 7 original buildings.
+Barangay inner north: 7 original buildings.
+Barangay outer east: 9 original buildings.
+Barangay inner east: 7 original buildings.
+Retired overlapping obsolete ramp props: 2
+TrafficSignModule Route B: 0 unsafe car footprints / 1416 one-metre samples
+TrafficSignModule Route A: 0 unsafe car footprints / 1275 one-metre samples
+Urban wandering pedestrian 1: 0 obstructed sidewalk samples
+Urban wandering pedestrian 2: 0 obstructed sidewalk samples
+Urban wandering pedestrian 3: 0 obstructed sidewalk samples
+Urban wandering pedestrian 4: 0 obstructed sidewalk samples
+Urban wandering pedestrian 5: 0 obstructed sidewalk samples
+Urban wandering pedestrian 6: 0 obstructed sidewalk samples
+Urban wandering pedestrian 7: 0 obstructed sidewalk samples
+Urban wandering pedestrian 8: 0 obstructed sidewalk samples
+PASS TrafficSignModule: 71 reused original buildings; courses, checkpoints, triggers, actor endpoints and adaptive pools unchanged.
+Rizal north west: 4 original buildings.
+Rizal north east: 2 original buildings.
+Jeepney bay shops: 2 original buildings.
+Rizal south shops: 3 original buildings.
+Market west: 2 original buildings.
+Market inner west: 4 original buildings.
+School opposite shops: 4 original buildings.
+Market inner south west: 2 original buildings.
+Market inner south east: 2 original buildings.
+Market outer south west: 2 original buildings.
+Market outer south east: 1 original buildings.
+Barangay outer west: 4 original buildings.
+Barangay inner west: 3 original buildings.
+Barangay outer north: 7 original buildings.
+Barangay inner north: 7 original buildings.
+Barangay outer east: 9 original buildings.
+Barangay inner east: 7 original buildings.
+Retired overlapping obsolete ramp props: 2
+PedestrianAndYieldingModule Route B: 0 unsafe car footprints / 1416 one-metre samples
+PedestrianAndYieldingModule Route A: 0 unsafe car footprints / 1275 one-metre samples
+Urban wandering pedestrian 1: 0 obstructed sidewalk samples
+Urban wandering pedestrian 2: 0 obstructed sidewalk samples
+Urban wandering pedestrian 3: 0 obstructed sidewalk samples
+Urban wandering pedestrian 4: 0 obstructed sidewalk samples
+Urban wandering pedestrian 5: 0 obstructed sidewalk samples
+Urban wandering pedestrian 6: 0 obstructed sidewalk samples
+Urban wandering pedestrian 7: 0 obstructed sidewalk samples
+Urban wandering pedestrian 8: 0 obstructed sidewalk samples
+PASS PedestrianAndYieldingModule: 71 reused original buildings; courses, checkpoints, triggers, actor endpoints and adaptive pools unchanged.
+Rizal north west: 4 original buildings.
+Rizal north east: 2 original buildings.
+Jeepney bay shops: 2 original buildings.
+Rizal south shops: 3 original buildings.
+Market west: 2 original buildings.
+Market inner west: 4 original buildings.
+School opposite shops: 4 original buildings.
+Market inner south west: 2 original buildings.
+Market inner south east: 2 original buildings.
+Market outer south west: 2 original buildings.
+Market outer south east: 1 original buildings.
+Barangay outer west: 4 original buildings.
+Barangay inner west: 3 original buildings.
+Barangay outer north: 7 original buildings.
+Barangay inner north: 7 original buildings.
+Barangay outer east: 9 original buildings.
+Barangay inner east: 7 original buildings.
+Retired overlapping obsolete ramp props: 2
+AdaptiveModule Route B: 0 unsafe car footprints / 1416 one-metre samples
+AdaptiveModule Route A: 0 unsafe car footprints / 1275 one-metre samples
+Urban wandering pedestrian 1: 0 obstructed sidewalk samples
+Urban wandering pedestrian 2: 0 obstructed sidewalk samples
+Urban wandering pedestrian 3: 0 obstructed sidewalk samples
+Urban wandering pedestrian 4: 0 obstructed sidewalk samples
+Urban wandering pedestrian 5: 0 obstructed sidewalk samples
+Urban wandering pedestrian 6: 0 obstructed sidewalk samples
+Urban wandering pedestrian 7: 0 obstructed sidewalk samples
+Urban wandering pedestrian 8: 0 obstructed sidewalk samples
+PASS AdaptiveModule: 71 reused original buildings; courses, checkpoints, triggers, actor endpoints and adaptive pools unchanged.

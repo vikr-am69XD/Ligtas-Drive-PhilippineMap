@@ -1,0 +1,5 @@
+PASS
+PASS TutorialModule: map bottom left; speed top centre reads 36 km/h; player position/heading and map follow movement; Route A/B arrows visible; pause/resume hides/restores HUD; fake score injection disabled.
+PASS TrafficSignModule: map bottom left; speed top centre reads 36 km/h; player position/heading and map follow movement; Route A/B arrows visible; pause/resume hides/restores HUD; fake score injection disabled.
+PASS PedestrianAndYieldingModule: map bottom left; speed top centre reads 36 km/h; player position/heading and map follow movement; Route A/B arrows visible; pause/resume hides/restores HUD; fake score injection disabled.
+PASS AdaptiveModule: map bottom left; speed top centre reads 36 km/h; player position/heading and map follow movement; Route A/B arrows visible; pause/resume hides/restores HUD; fake score injection disabled.

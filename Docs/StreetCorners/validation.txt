@@ -1,0 +1,5 @@
+TutorialModule: PASS; removed 41 curved/overlapping infills; 5 fitted street-aligned buildings. Course unchanged, routes and walkers clear.
+TrafficSignModule: PASS; removed 41 curved/overlapping infills; 5 fitted street-aligned buildings. Course unchanged, routes and walkers clear.
+PedestrianAndYieldingModule: PASS; removed 41 curved/overlapping infills; 4 fitted street-aligned buildings. Course unchanged, routes and walkers clear.
+AdaptiveModule: PASS; removed 41 curved/overlapping infills; 4 fitted street-aligned buildings. Course unchanged, routes and walkers clear.
+PASS completed

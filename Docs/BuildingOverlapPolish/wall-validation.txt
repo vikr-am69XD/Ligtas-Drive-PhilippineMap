@@ -1,0 +1,20 @@
+TutorialModule: PASS; 532 m of concrete boundary wall, 665 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+TrafficSignModule: PASS; 532 m of concrete boundary wall, 665 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+PedestrianAndYieldingModule: PASS; 538 m of concrete boundary wall, 673 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+AdaptiveModule: PASS; 538 m of concrete boundary wall, 673 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+PASS completed
+TutorialModule: PASS; 522 m of concrete boundary wall, 666 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+TrafficSignModule: PASS; 522 m of concrete boundary wall, 666 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+PedestrianAndYieldingModule: PASS; 529 m of concrete boundary wall, 674 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+AdaptiveModule: PASS; 529 m of concrete boundary wall, 674 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+PASS completed
+TutorialModule: PASS; 522 m of concrete boundary wall, 666 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+TrafficSignModule: PASS; 522 m of concrete boundary wall, 666 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+PedestrianAndYieldingModule: PASS; 529 m of concrete boundary wall, 674 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+AdaptiveModule: PASS; 529 m of concrete boundary wall, 674 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+PASS completed
+TutorialModule: PASS; 562 m of concrete boundary wall, 713 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+TrafficSignModule: PASS; 562 m of concrete boundary wall, 713 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+PedestrianAndYieldingModule: PASS; 571 m of concrete boundary wall, 727 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+AdaptiveModule: PASS; 571 m of concrete boundary wall, 727 sections; routes and sidewalk pedestrians clear; scenario data unchanged.
+PASS completed

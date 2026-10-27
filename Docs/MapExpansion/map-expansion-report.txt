@@ -1,0 +1,21 @@
+PASS
+Skill coverage Route A: StopSign=3, SchoolZone=3, TrafficLight=2, Crosswalk=5, TrafficYield=3, TurnSignal=3
+TutorialModule Route A: 1275m, 65 checkpoints at 20m arc-length intervals, 18 routed scenarios; unsupported samples=0
+Skill coverage Route B: StopSign=6, SchoolZone=1, TrafficLight=3, Crosswalk=4, TrafficYield=1, TurnSignal=3
+TutorialModule Route B: 1415m, 72 checkpoints at 20m arc-length intervals, 18 routed scenarios; unsupported samples=0
+PASS TutorialModule: two ramp groups retired (24 parts), city scenario buildings retained; 3 connected urban road corridors; 2 extended routes; scenario pools and road safety surfaces updated.
+Skill coverage Route A: StopSign=3, SchoolZone=3, TrafficLight=2, Crosswalk=0, TrafficYield=0, TurnSignal=2
+TrafficSignModule Route A: 1275m, 65 checkpoints at 20m arc-length intervals, 10 routed scenarios; unsupported samples=0
+Skill coverage Route B: StopSign=6, SchoolZone=1, TrafficLight=3, Crosswalk=0, TrafficYield=0, TurnSignal=3
+TrafficSignModule Route B: 1415m, 72 checkpoints at 20m arc-length intervals, 13 routed scenarios; unsupported samples=0
+PASS TrafficSignModule: two ramp groups retired (24 parts), city scenario buildings retained; 3 connected urban road corridors; 2 extended routes; scenario pools and road safety surfaces updated.
+Skill coverage Route A: StopSign=0, SchoolZone=0, TrafficLight=0, Crosswalk=5, TrafficYield=3, TurnSignal=1
+PedestrianAndYieldingModule Route A: 1275m, 65 checkpoints at 20m arc-length intervals, 8 routed scenarios; unsupported samples=0
+Skill coverage Route B: StopSign=0, SchoolZone=0, TrafficLight=0, Crosswalk=4, TrafficYield=1, TurnSignal=0
+PedestrianAndYieldingModule Route B: 1415m, 72 checkpoints at 20m arc-length intervals, 5 routed scenarios; unsupported samples=0
+PASS PedestrianAndYieldingModule: two ramp groups retired (24 parts), city scenario buildings retained; 3 connected urban road corridors; 2 extended routes; scenario pools and road safety surfaces updated.
+Skill coverage Route A: StopSign=3, SchoolZone=3, TrafficLight=2, Crosswalk=5, TrafficYield=3, TurnSignal=3
+AdaptiveModule Route A: 1275m, 65 checkpoints at 20m arc-length intervals, 18 routed scenarios; unsupported samples=0
+Skill coverage Route B: StopSign=6, SchoolZone=1, TrafficLight=3, Crosswalk=4, TrafficYield=1, TurnSignal=3
+AdaptiveModule Route B: 1415m, 72 checkpoints at 20m arc-length intervals, 18 routed scenarios; unsupported samples=0
+PASS AdaptiveModule: two ramp groups retired (24 parts), city scenario buildings retained; 3 connected urban road corridors; 2 extended routes; scenario pools and road safety surfaces updated.

@@ -1,0 +1,9 @@
+PASS
+PASS TutorialModule: player controls enabled; 137 flat checkpoint arrows; 0 wheel centres unchanged by rotation; signals and 3 mirrors recovered; no missing components.
+PASS TutorialModule: collision counted once; Continue resumes; yellow/orange/red each blink exactly 3 times; tutorial guided practice retained.
+PASS TrafficSignModule: player controls enabled; 137 flat checkpoint arrows; 0 wheel centres unchanged by rotation; signals and 3 mirrors recovered; no missing components.
+PASS TrafficSignModule: collision counted once; Continue resumes; yellow/orange/red each blink exactly 3 times; 5-violation restart lock enforced.
+PASS PedestrianAndYieldingModule: player controls enabled; 137 flat checkpoint arrows; 40 wheel centres unchanged by rotation; signals and 3 mirrors recovered; no missing components.
+PASS PedestrianAndYieldingModule: collision counted once; Continue resumes; yellow/orange/red each blink exactly 3 times; 5-violation restart lock enforced.
+PASS AdaptiveModule: player controls enabled; 137 flat checkpoint arrows; 40 wheel centres unchanged by rotation; signals and 3 mirrors recovered; no missing components.
+PASS AdaptiveModule: collision counted once; Continue resumes; yellow/orange/red each blink exactly 3 times; 5-violation restart lock enforced.
