@@ -306,7 +306,7 @@ public class PrometeoCarController : MonoBehaviour
 				InvokeRepeating("DecelerateCar", 0f, 0.1f);
 				deceleratingCar = true;
 			}
-			if (!turnLeftPTI.buttonPressed && !turnRightPTI.buttonPressed && steeringAxis != 0f)
+			if (!turnLeftPTI.buttonPressed && !turnRightPTI.buttonPressed)
 			{
 				ResetSteeringAngle();
 			}
@@ -349,7 +349,7 @@ public class PrometeoCarController : MonoBehaviour
 			{
 				TurnRight();
 			}
-			if (!Input.GetKey(KeyCode.A) && !Input.GetKey(KeyCode.D) && steeringAxis != 0f)
+			if (!Input.GetKey(KeyCode.A) && !Input.GetKey(KeyCode.D))
 			{
 				ResetSteeringAngle();
 			}
@@ -423,8 +423,8 @@ public class PrometeoCarController : MonoBehaviour
 			steeringAxis = -1f;
 		}
 		float b = steeringAxis * (float)maxSteeringAngle;
-		frontLeftCollider.steerAngle = Mathf.Lerp(frontLeftCollider.steerAngle, b, steeringSpeed);
-		frontRightCollider.steerAngle = Mathf.Lerp(frontRightCollider.steerAngle, b, steeringSpeed);
+		frontLeftCollider.steerAngle = Mathf.Lerp(frontLeftCollider.steerAngle, b, 1f - Mathf.Exp(-Mathf.Max(.01f, steeringSpeed) * 60f * Time.deltaTime));
+		frontRightCollider.steerAngle = frontLeftCollider.steerAngle;
 	}
 
 	public void TurnRight()
@@ -435,27 +435,23 @@ public class PrometeoCarController : MonoBehaviour
 			steeringAxis = 1f;
 		}
 		float b = steeringAxis * (float)maxSteeringAngle;
-		frontLeftCollider.steerAngle = Mathf.Lerp(frontLeftCollider.steerAngle, b, steeringSpeed);
-		frontRightCollider.steerAngle = Mathf.Lerp(frontRightCollider.steerAngle, b, steeringSpeed);
+		frontLeftCollider.steerAngle = Mathf.Lerp(frontLeftCollider.steerAngle, b, 1f - Mathf.Exp(-Mathf.Max(.01f, steeringSpeed) * 60f * Time.deltaTime));
+		frontRightCollider.steerAngle = frontLeftCollider.steerAngle;
 	}
 
 	public void ResetSteeringAngle()
 	{
-		if (steeringAxis < 0f)
-		{
-			steeringAxis += Time.deltaTime * 10f * steeringSpeed;
-		}
-		else if (steeringAxis > 0f)
-		{
-			steeringAxis -= Time.deltaTime * 10f * steeringSpeed;
-		}
-		if (Mathf.Abs(frontLeftCollider.steerAngle) < 0.1f)
-		{
-			steeringAxis = 0f;
-		}
-		float b = steeringAxis * (float)maxSteeringAngle;
-		frontLeftCollider.steerAngle = Mathf.Lerp(frontLeftCollider.steerAngle, b, steeringSpeed);
-		frontRightCollider.steerAngle = Mathf.Lerp(frontRightCollider.steerAngle, b, steeringSpeed);
+		// MoveTowards cannot overshoot centre, even at low frame rates.
+		CentreSteering(Time.deltaTime);
+	}
+
+	private void CentreSteering(float delta)
+	{
+		steeringAxis = Mathf.MoveTowards(steeringAxis, 0f, delta * 10f * steeringSpeed);
+		float target = steeringAxis * maxSteeringAngle;
+		float blend = 1f - Mathf.Exp(-Mathf.Max(.01f, steeringSpeed) * 60f * delta);
+		frontLeftCollider.steerAngle = Mathf.Lerp(frontLeftCollider.steerAngle, target, blend);
+		frontRightCollider.steerAngle = frontLeftCollider.steerAngle;
 	}
 
 	private void AnimateWheelMeshes()

@@ -1,0 +1,6 @@
+TutorialModule: PASS; route/scenario data preserved, car footprints and pedestrian routes clear, flat chevrons, restart button, concrete loading bay, two tapered gateways.
+TrafficSignModule: PASS; route/scenario data preserved, car footprints and pedestrian routes clear, flat chevrons, restart button, concrete loading bay, two tapered gateways.
+PedestrianAndYieldingModule: PASS; route/scenario data preserved, car footprints and pedestrian routes clear, flat chevrons, restart button, concrete loading bay, two tapered gateways.
+AdaptiveModule: PASS; route/scenario data preserved, car footprints and pedestrian routes clear, flat chevrons, restart button, concrete loading bay, two tapered gateways.
+PASS completed
+PASS: duplicate gateway markings removed; road/paving UVs match original assets.

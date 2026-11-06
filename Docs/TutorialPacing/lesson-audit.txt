@@ -1,0 +1,84 @@
+TutorialTrigger | TutorialTrigger | (-55.84, 0.00, -144.16) | Slow down. Follow the speed limit on the sign.
+TutorialTrigger | TutorialTrigger (1) | (-55.84, 0.00, -236.24) | Stop before the sign.
+Wait 2 seconds.
+Look both ways. Go when safe.
+TutorialTrigger | TutorialTrigger (2) | (-55.84, 0.00, -254.11) | Q: left signal. E: right signal.
+Signal before turning. Check for cars.
+A / D: steer left / right.
+Press Q or E again to turn the signal off.
+TutorialTrigger | TutorialTrigger (3) | (-233.42, 0.00, -268.37) | Stop before you enter.
+Let all cars pass.
+Go when you have enough space.
+TutorialTrigger | TutorialTrigger (4) | (-298.82, 0.00, -215.24) | Stop before the crossing.
+Wait until everyone is across.
+Check for more people before you go.
+DrivingLesson | Stop signs - Stop-sign approach | (-55.80, 1.50, -223.90) | StopSign | Stop sign ahead.
+DrivingLesson | Stop signs - Stop-sign approach | (-299.10, 1.50, -210.34) | StopSign | Stop sign ahead.
+DrivingLesson | Stop signs - Stop-sign approach | (-254.59, 1.50, -132.44) | StopSign | Stop sign ahead.
+DrivingLesson | Stop signs - Stop-sign approach | (-261.35, 1.50, -218.19) | StopSign | Stop sign ahead.
+DrivingLesson | Stop signs - Stop-sign approach | (-299.10, 1.50, -132.40) | StopSign | Stop sign ahead.
+DrivingLesson | School-zone speed - School zone ahead | (-55.85, 1.50, -162.30) | SchoolZone | School zone ahead.
+DrivingLesson | School-zone speed - School zone ahead | (-48.74, 1.50, -232.30) | SchoolZone | School zone ahead.
+DrivingLesson | Pedestrian yielding - School Crossing - Single Pedestrian | (-56.10, 1.50, -145.14) | Crosswalk | People will cross ahead.
+DrivingLesson | Pedestrian yielding - West Crossing - Staggered Pedestrians | (-299.00, 1.50, -208.39) | Crosswalk | People will cross ahead.
+DrivingLesson | Pedestrian yielding - Inner Road Southbound Crossing | (-261.35, 1.50, -152.39) | Crosswalk | People will cross ahead.
+DrivingLesson | Pedestrian yielding - Inner Road Northbound Crossing | (-254.60, 1.50, -208.39) | Crosswalk | People will cross ahead.
+DrivingLesson | Pedestrian yielding - Northbound School Crossing | (-48.00, 1.50, -201.14) | Crosswalk | People will cross ahead.
+DrivingLesson | Vehicle yielding - Route B - Bottom Junction Left Turn | (-300.00, 1.50, -271.00) | TrafficYield | Cars will pass ahead.
+DrivingLesson | Turn signals - This manoeuvre requires the left indicator. | (-292.00, 1.50, -271.00) | TurnSignal | Left turn ahead.
+DrivingLesson | Vehicle yielding - Route B - Main Road Merge | (-254.60, 1.50, -133.00) | TrafficYield | Cars will pass ahead.
+DrivingLesson | Turn signals - This manoeuvre requires the right indicator. | (-254.60, 1.50, -125.00) | TurnSignal | Right turn ahead.
+DrivingLesson | Vehicle yielding - Route A - Right Turn Into Priority Traffic | (-56.10, 1.50, -221.00) | TrafficYield | Cars will pass ahead.
+DrivingLesson | Turn signals - This manoeuvre requires the right indicator. | (-56.10, 1.50, -229.00) | TurnSignal | Right turn ahead.
+DrivingLesson | Traffic lights - Signal-controlled intersection | (-55.85, 1.50, -39.86) | TrafficLight | Traffic lights ahead.
+DrivingLesson | Traffic lights - Signal-controlled intersection | (-15.60, 1.50, -72.27) | TrafficLight | Traffic lights ahead.
+DrivingLesson | Traffic lights - Signal-controlled intersection | (-48.95, 1.50, -110.86) | TrafficLight | Traffic lights ahead.
+DrivingLesson | Traffic lights - Signal-controlled intersection | (-89.60, 1.50, -78.27) | TrafficLight | Traffic lights ahead.
+UrbanLesson | Learn - School gate 20 | (108.20, 0.13, -79.00) | Speed limit: 20 km/h.
+S: slow down. Use W gently.
+UrbanLesson | Learn - Market roadwork 20 | (107.00, 0.13, -153.20) | Speed limit: 20 km/h.
+S: slow down. Use W gently.
+UrbanLesson | Learn - Barangay residential 30 | (-50.44, 0.13, -4.00) | Speed limit: 30 km/h.
+S: slow down. Use W gently.
+UrbanLesson | Learn - Barangay corner stop | (-50.44, 0.13, 25.00) | Stop sign ahead.
+S: stop fully. Hold Space for 2 seconds.
+Look both ways. W: go when clear.
+UrbanLesson | Learn - Minor road main-street stop | (72.20, 0.13, -32.00) | Stop sign ahead.
+S: stop fully. Hold Space for 2 seconds.
+Look both ways. W: go when clear.
+UrbanLesson | Learn - School street right turn | (76.00, 0.13, -77.30) | Right turn ahead.
+E: signal before turning.
+A / D: steer. Check the road first.
+UrbanLesson | Learn - Barangay right turn | (-50.44, 0.13, 35.00) | Right turn ahead.
+E: signal before turning.
+A / D: steer. Check the road first.
+UrbanLesson | Learn - Hospital junction left turn | (-87.00, 0.13, -79.20) | Left turn ahead.
+Q: signal before turning.
+A / D: steer. Check the road first.
+UrbanLesson | Learn - Market exit left turn | (21.80, 0.13, -110.00) | Left turn ahead.
+Q: signal before turning.
+A / D: steer. Check the road first.
+UrbanLesson | Learn - Minor road right signal | (72.20, 0.13, -43.00) | Right turn ahead.
+E: signal before turning.
+A / D: steer. Check the road first.
+UrbanLesson | Learn - School children crossing | (108.20, 0.13, -74.00) | School crossing ahead.
+S: stop before the stripes.
+Wait for everyone. W: go when clear.
+UrbanLesson | Learn - Jeepney stop pedestrians east | (14.00, 0.13, -77.30) | Jeepney stop crossing ahead.
+S: brake. Let people cross.
+W: go when the crossing is clear.
+UrbanLesson | Learn - Jeepney stop pedestrians west | (84.00, 0.13, -73.70) | People may cross near the jeepney stop.
+S: stop before the stripes.
+W: go after everyone crosses.
+UrbanLesson | Learn - Market shoppers crossing | (21.80, 0.13, -154.00) | Market crossing ahead.
+S: brake. Hold Space to wait.
+Let every person cross first.
+UrbanLesson | Learn - Barangay pedestrian crossing | (-50.44, 0.13, -25.00) | Crossing ahead.
+S: stop for people.
+W: go when the crossing is empty.
+UrbanLesson | Learn - Barangay main-road merge | (72.20, 0.13, -22.00) | Main road ahead.
+S: stop for 2 seconds.
+Wait for main-road cars. E: signal right.
+UrbanLesson | Learn - Market left-turn priority | (21.80, 0.13, -125.00) | Left turn onto the main road.
+Q: signal left. S: stop before entering.
+Let main-road cars pass first.

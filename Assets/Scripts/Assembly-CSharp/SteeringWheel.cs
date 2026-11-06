@@ -1,31 +1,17 @@
 using UnityEngine;
-
-public class SteeringWheel : MonoBehaviour
-{
-	public WheelCollider frontLeftWheel;
-
-	public float maxSteeringWheelRotation = 450f;
-
-	public bool invertRotation;
-
-	public float smoothSpeed = 10f;
-
-	private Quaternion startRotation;
-
-	private float targetRotationZ;
-
-	private float currentRotationZ;
-
-	private void Start()
-	{
-		startRotation = base.transform.localRotation;
-	}
-
-	private void Update()
-	{
-		float num = frontLeftWheel.steerAngle / 30f;
-		targetRotationZ = num * maxSteeringWheelRotation * (invertRotation ? (-1f) : 1f);
-		currentRotationZ = Mathf.Lerp(currentRotationZ, targetRotationZ, Time.deltaTime * smoothSpeed);
-		base.transform.localRotation = startRotation * Quaternion.Euler(0f, 0f, currentRotationZ);
-	}
+public class SteeringWheel : MonoBehaviour {
+ public WheelCollider frontLeftWheel;
+ public float maxSteeringWheelRotation=450f;
+ public bool invertRotation;
+ public float smoothSpeed=10f;
+ Quaternion startRotation; float currentRotationZ, velocity;
+ void Start(){startRotation=transform.localRotation;}
+ void LateUpdate(){if(!frontLeftWheel||Time.deltaTime<=0)return;Step(frontLeftWheel.steerAngle,Time.deltaTime);}
+ public void Step(float roadWheelAngle,float delta){
+  float target=Mathf.Clamp(roadWheelAngle/30f,-1f,1f)*maxSteeringWheelRotation*(invertRotation?-1:1);
+  if(Mathf.Abs(target)<.1f)target=0;
+  currentRotationZ=Mathf.SmoothDamp(currentRotationZ,target,ref velocity,1f/Mathf.Max(1,smoothSpeed),Mathf.Infinity,delta);
+  if(Mathf.Abs(currentRotationZ)<.02f&&target==0){currentRotationZ=0;velocity=0;}
+  transform.localRotation=startRotation*Quaternion.AngleAxis(currentRotationZ,Vector3.forward);
+ }
 }

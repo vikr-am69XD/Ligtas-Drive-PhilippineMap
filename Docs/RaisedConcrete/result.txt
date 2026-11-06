@@ -1,0 +1,6 @@
+Reference from open scene: top=0.21, thickness=0.1
+TutorialModule: PASS; concrete and solid collider top=0.21
+TrafficSignModule: PASS; concrete and solid collider top=0.21
+PedestrianAndYieldingModule: PASS; concrete and solid collider top=0.21
+AdaptiveModule: PASS; concrete and solid collider top=0.21
+PASS completed; original scene reopened.

@@ -9,7 +9,8 @@ public class TutorialTrigger : MonoBehaviour
 
 	private void OnTriggerEnter(Collider other)
 	{
-		PrometeoCarController componentInParent = other.GetComponentInParent<PrometeoCarController>();
+		if(!enabled || TutorialRouteFlow.Instance)return;
+        PrometeoCarController componentInParent = other.GetComponentInParent<PrometeoCarController>();
 		if (componentInParent != null && !componentInParent.isNPC)
 		{
 			if (TutorialManager.Instance != null)
@@ -24,3 +25,4 @@ public class TutorialTrigger : MonoBehaviour
 		}
 	}
 }
+

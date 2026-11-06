@@ -1,0 +1,23 @@
+TutorialModule: incomplete bading - Sidewalk 53 leg 1
+TutorialModule: incomplete bading - Sidewalk 53 leg 2
+TutorialModule: incomplete wally - Sidewalk 55 leg 1
+TutorialModule: incomplete wally - Sidewalk 55 leg 2
+TutorialModule: incomplete bading - Sidewalk 57 leg 1
+TutorialModule: incomplete bading - Sidewalk 57 leg 2
+TutorialModule: incomplete wally - Sidewalk 59 leg 1
+TutorialModule: incomplete wally - Sidewalk 59 leg 2
+TutorialModule: incomplete bading - Sidewalk 61 leg 1
+TutorialModule: incomplete bading - Sidewalk 61 leg 2
+TutorialModule: incomplete wally - Sidewalk 63 leg 1
+TutorialModule: incomplete wally - Sidewalk 63 leg 2
+TutorialModule: incomplete bading - Sidewalk 65 leg 1
+TutorialModule: incomplete bading - Sidewalk 65 leg 2
+TutorialModule: incomplete wally - Sidewalk 67 leg 1
+TutorialModule: incomplete wally - Sidewalk 67 leg 2
+TutorialModule: 146 patrol legs checked, 16 incomplete paths
+FAIL System.Exception: NavMesh patrol connectivity failed
+  at PedestrianNavProof.Run () [0x001ed] in C:\Users\Admin\LIgtas-Drive\Recovery\RebuiltProject\Assets\Editor\PedestrianNavProof.cs:12 TutorialModule: 138 patrol legs checked, 0 incomplete paths
+TrafficSignModule: 138 patrol legs checked, 0 incomplete paths
+PedestrianAndYieldingModule: 138 patrol legs checked, 0 incomplete paths
+AdaptiveModule: 144 patrol legs checked, 0 incomplete paths
+PASS completed

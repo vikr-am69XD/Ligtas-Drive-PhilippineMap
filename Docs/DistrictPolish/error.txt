@@ -1,0 +1,3 @@
+System.Exception: Unknown district job: open-tutorial
+  at DistrictPolishJobs.Run (System.String command) [0x0004e] in C:\Users\Admin\Ligtas-Drive-PhilippineMap\Assets\Editor\DistrictPolishBridge.cs:19 
+  at DistrictPolishBridge.Tick () [0x00078] in C:\Users\Admin\Ligtas-Drive-PhilippineMap\Assets\Editor\DistrictPolishBridge.cs:11 

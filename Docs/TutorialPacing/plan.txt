@@ -1,0 +1,8 @@
+Six first-time lessons, no recurring modal explanations. All original scenarios retained; each skill's assessments unlock when its lesson is introduced. Later urban contexts use optional nonblocking reminders. H reopens the current lesson on request.
+Route 0: explain at 20m, practise at 44m: SchoolZone
+Route 0: explain at 396m, practise at 436m: StopSign
+Route 0: explain at 724m, practise at 764m: TrafficLight
+Route 0: explain at 917m, practise at 957m: Crosswalk
+Route 0: explain at 1111m, practise at 1151m: TurnSignal
+Route 1: explain at 1189m, practise at 1229m: TrafficYield
+Replaced 27 overlapping legacy popup components; 36 scenario gates.

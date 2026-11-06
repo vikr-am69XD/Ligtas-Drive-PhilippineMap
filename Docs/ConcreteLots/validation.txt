@@ -1,0 +1,5 @@
+TutorialModule: PASS; bare expanded-district lots paved with original concrete material; asphalt and sidewalks remain above the underlay; collision and scenario data unchanged; route clearances passed.
+TrafficSignModule: PASS; bare expanded-district lots paved with original concrete material; asphalt and sidewalks remain above the underlay; collision and scenario data unchanged; route clearances passed.
+PedestrianAndYieldingModule: PASS; bare expanded-district lots paved with original concrete material; asphalt and sidewalks remain above the underlay; collision and scenario data unchanged; route clearances passed.
+AdaptiveModule: PASS; bare expanded-district lots paved with original concrete material; asphalt and sidewalks remain above the underlay; collision and scenario data unchanged; route clearances passed.
+PASS completed

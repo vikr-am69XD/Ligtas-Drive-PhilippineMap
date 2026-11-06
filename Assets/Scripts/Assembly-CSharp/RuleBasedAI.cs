@@ -336,6 +336,8 @@ public class RuleBasedAI : MonoBehaviour
 		AttemptRecorded?.Invoke(skill, passed);
 	}
 
+	public void RecordLaneViolation(bool wrongWay){if(ResultsShown||ViolationFeedback.Instance&&ViolationFeedback.Instance.LevelFailed)return;sessionScore=Mathf.Max(0,sessionScore-5);UpdateScoreUI();ViolationFeedback.ReportLane(wrongWay);}
+
 	private void UpdateScoreUI()
 	{
 		if ((bool)scoreText)
@@ -400,3 +402,4 @@ public class RuleBasedAI : MonoBehaviour
 		}
 	}
 }
+

@@ -1,0 +1,57 @@
+JOIN (-52.24, 0.00, -15.00)
+AA_-_Preset_001_-_Curve.024 | Center: (-172.50, -0.77, -147.00), Extents: (157.50, 1.01, 132.00) | Assets/Material/Material.004_1.mat
+AA_-_Preset_001_-_Curve.080 | Center: (-172.50, 0.12, -146.47), Extents: (157.50, 0.01, 131.47) | Assets/Material/Material.039_0.mat
+AA_-_Preset_001_-_Curve.215 | Center: (-52.24, 0.12, -34.32), Extents: (0.09, 0.01, 19.32) | Assets/Material/Material.052_0.mat
+AA_-_Preset_001_-_Curve.667 | Center: (-172.50, 0.24, -140.00), Extents: (157.50, 0.00, 125.00) | Assets/Material/Material.004_1.mat
+sides | Center: (-208.25, -0.61, -76.86), Extents: (378.41, 0.75, 198.46) | Assets/Material/Lit_0.mat
+Town ground | Center: (-90.00, -0.28, -105.00), Extents: (280.00, 0.25, 220.00) | Assets/Urban Expansion/Town ground.mat
+Sampaguita barangay loop asphalt | Center: (10.88, 0.13, -6.75), Extents: (67.32, 0.00, 72.95) | Assets/Material/Material.039_0.mat
+Sampaguita barangay loop sidewalk -1 | Center: (10.88, 0.29, -6.75), Extents: (69.82, 0.00, 75.45) | Assets/Material/Material.004_1.mat
+Sampaguita barangay loop curb -1 | Center: (10.88, 0.24, -6.75), Extents: (67.57, 0.00, 73.20) | Assets/Material/Material.004_1.mat
+Sampaguita barangay loop white edge -1 | Center: (10.88, 0.14, -6.75), Extents: (67.07, 0.00, 72.70) | Assets/Material/Material.054_0.mat
+Sampaguita barangay loop sidewalk 1 | Center: (10.88, 0.29, -6.75), Extents: (58.67, 0.00, 64.30) | Assets/Material/Material.004_1.mat
+Sampaguita barangay loop curb 1 | Center: (10.88, 0.24, -6.75), Extents: (58.92, 0.00, 64.55) | Assets/Material/Material.004_1.mat
+Sampaguita barangay loop white edge 1 | Center: (10.88, 0.14, -6.75), Extents: (59.27, 0.00, 64.90) | Assets/Material/Material.054_0.mat
+Sampaguita barangay loop yellow centre | Center: (10.88, 0.14, -6.75), Extents: (63.18, 0.00, 68.81) | Assets/Material/Material.046.mat
+Concrete frontage apron | Center: (28.88, 0.28, -46.50), Extents: (88.33, 0.00, 115.71) | Assets/Material/Material.004_1.mat
+Foundation - Barangay outer west 1 - tripo_node_6b65f3d1 | Center: (-62.20, 0.12, 1.50), Extents: (2.66, 0.30, 5.51) | Assets/Material/Material.004_1.mat
+Foundation - Continuous frontage 28 | Center: (-69.24, 0.12, -8.00), Extents: (4.01, 0.30, 6.51) | Assets/Material/Material.004_1.mat
+Paved shop entrances | Center: (42.67, 0.28, -46.50), Extents: (119.41, 0.00, 149.97) | Assets/Material/Material.004_1.mat
+Concrete lot ground | Center: (31.50, 0.11, -50.00), Extents: (114.50, 0.00, 143.00) | Assets/Material/Material.004_1.mat
+JOIN (-15.00, 0.00, -75.50)
+Flat continuous route line | Center: (-95.40, 0.14, -171.01), Extents: (203.69, 0.01, 99.30) | Assets/Flat Route Guidance/Flat cyan route.mat
+AA_-_Preset_001_-_Curve.024 | Center: (-172.50, -0.77, -147.00), Extents: (157.50, 1.01, 132.00) | Assets/Material/Material.004_1.mat
+AA_-_Preset_001_-_Curve.080 | Center: (-172.50, 0.12, -146.47), Extents: (157.50, 0.01, 131.47) | Assets/Material/Material.039_0.mat
+AA_-_Preset_001_-_Curve.320 | Center: (-22.17, 0.11, -75.17), Extents: (7.17, 0.01, 0.11) | Assets/Material/Material.041_0.mat
+AA_-_Preset_001_-_Curve.667 | Center: (-172.50, 0.24, -140.00), Extents: (157.50, 0.00, 125.00) | Assets/Material/Material.004_1.mat
+sides | Center: (-208.25, -0.61, -76.86), Extents: (378.41, 0.75, 198.46) | Assets/Material/Lit_0.mat
+Town ground | Center: (-90.00, -0.28, -105.00), Extents: (280.00, 0.25, 220.00) | Assets/Urban Expansion/Town ground.mat
+Rizal market street asphalt | Center: (49.60, 0.13, -115.25), Extents: (64.60, 0.00, 43.95) | Assets/Material/Material.039_0.mat
+Rizal market street sidewalk -1 | Center: (50.85, 0.29, -115.25), Extents: (65.85, 0.00, 46.45) | Assets/Material/Material.004_1.mat
+Rizal market street curb -1 | Center: (49.73, 0.24, -115.25), Extents: (64.73, 0.00, 44.20) | Assets/Material/Material.004_1.mat
+Rizal market street white edge -1 | Center: (49.48, 0.14, -115.25), Extents: (64.48, 0.00, 43.70) | Assets/Material/Material.054_0.mat
+Rizal market street sidewalk 1 | Center: (45.28, 0.29, -109.68), Extents: (60.28, 0.00, 40.88) | Assets/Material/Material.004_1.mat
+Rizal market street curb 1 | Center: (45.40, 0.24, -110.93), Extents: (60.40, 0.00, 39.88) | Assets/Material/Material.004_1.mat
+Rizal market street white edge 1 | Center: (45.58, 0.14, -111.35), Extents: (60.58, 0.00, 39.80) | Assets/Material/Material.054_0.mat
+Rizal market street yellow centre | Center: (47.53, 0.14, -115.25), Extents: (62.53, 0.00, 39.81) | Assets/Material/Material.046.mat
+Sampaguita barangay loop asphalt | Center: (10.88, 0.13, -6.75), Extents: (67.32, 0.00, 72.95) | Assets/Material/Material.039_0.mat
+Sampaguita barangay loop sidewalk -1 | Center: (10.88, 0.29, -6.75), Extents: (69.82, 0.00, 75.45) | Assets/Material/Material.004_1.mat
+Sampaguita barangay loop curb -1 | Center: (10.88, 0.24, -6.75), Extents: (67.57, 0.00, 73.20) | Assets/Material/Material.004_1.mat
+Sampaguita barangay loop white edge -1 | Center: (10.88, 0.14, -6.75), Extents: (67.07, 0.00, 72.70) | Assets/Material/Material.054_0.mat
+Sampaguita barangay loop sidewalk 1 | Center: (10.88, 0.29, -6.75), Extents: (58.67, 0.00, 64.30) | Assets/Material/Material.004_1.mat
+Sampaguita barangay loop curb 1 | Center: (10.88, 0.24, -6.75), Extents: (58.92, 0.00, 64.55) | Assets/Material/Material.004_1.mat
+Sampaguita barangay loop white edge 1 | Center: (10.88, 0.14, -6.75), Extents: (59.27, 0.00, 64.90) | Assets/Material/Material.054_0.mat
+Sampaguita barangay loop yellow centre | Center: (10.88, 0.14, -6.75), Extents: (63.18, 0.00, 68.81) | Assets/Material/Material.046.mat
+Concrete frontage apron | Center: (28.88, 0.28, -46.50), Extents: (88.33, 0.00, 115.71) | Assets/Material/Material.004_1.mat
+Paved shop entrances | Center: (42.67, 0.28, -46.50), Extents: (119.41, 0.00, 149.97) | Assets/Material/Material.004_1.mat
+Concrete lot ground | Center: (31.50, 0.11, -50.00), Extents: (114.50, 0.00, 143.00) | Assets/Material/Material.004_1.mat
+ROAD AA_-_Preset_001_-_Curve.080 Center: (-172.50, 0.12, -146.47), Extents: (157.50, 0.01, 131.47)
+ z -75.5: -324.6388,-324.1532,-323.6951,-323.2622,-322.8522,-322.4628,-322.0919,-321.7371,-321.3961,-321.0669,-320.747,-320.4342,-320.1263,-319.821,-319.516,-319.2091,-318.898,-318.5805,-318.2544,-317.9173,-317.567,-317.2013,-316.8178,-316.4144,-315.9208,-315.0351,-314.0954,-313.1734,-312.2721,-311.3942,-310.5424,-309.7188,-294.2355,-293.3837,-292.5058,-291.6045,-290.6825,-289.7428,-288.8571,-288.3635,-287.9601,-287.5766,-287.2109,-286.8606,-286.5235,-286.1973,-285.8799,-285.5688,-285.2619,-284.9569,-284.6516,-284.3437,-284.0309,-283.711,-283.3817,-283.0408,-282.686,-282.315,-281.9257,-281.5157,-281.0827,-280.6246,-280.1391,-280.1387,-279.6532,-279.1951,-278.7622,-278.3522,-277.9628,-277.5919,-277.2371,-276.8961,-276.5669,-276.247,-275.9342,-275.6263,-275.3209,-275.0159,-274.709,-274.398,-274.0805,-273.7544,-273.4173,-273.067,-272.7012,-272.3178,-271.9144,-271.4208,-270.5351,-269.5954,-268.6734,-267.7721,-266.8942,-266.0424,-250.759,-249.9355,-249.0837,-248.2058,-247.3045,-246.3824,-245.4428,-244.5571,-244.0635,-243.6601,-243.2766,-242.9109,-242.5606,-242.2235,-241.8973,-241.5799,-241.2688,-240.9619,-240.657,-240.3516,-240.0437,-239.7309,-239.411,-239.0817,-238.7408,-238.386,-238.015,-237.6257,-237.2157,-236.7827,-236.3247,-235.8391,-61.61411,-55.18747,-54.37122,-53.59592,-53.59531,-52.86353,-52.86292,-51.62064,-51.62003,-50.88828,-50.88767,-50.11295,-49.29673,-42.86945
+ z -40: -59.73984,-44.73984
+ z -20: -59.73978,-44.73981
+ z -15: -59.73982,-59.73981,-54.05698,-44.73984
+ROAD AA_-_Preset_001_-_Curve.102 Center: (-101.19, 0.12, -224.19), Extents: (34.56, 0.00, 36.28)
+ z -75.5: 
+ z -40: 
+ z -20: 
+ z -15: 

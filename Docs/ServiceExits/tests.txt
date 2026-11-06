@@ -1,0 +1,4 @@
+PASS Back Road - West Exit - NPC service gate: NPC opens gate, player cannot open or bypass either lane/sidewalk, NPC collisions and avoidance ignore barrier, no crash-reset penalty.
+PASS Main Road - West Exit - NPC service gate: NPC opens gate, player cannot open or bypass either lane/sidewalk, NPC collisions and avoidance ignore barrier, no crash-reset penalty.
+PASS Back Road - East Exit - NPC service gate: NPC opens gate, player cannot open or bypass either lane/sidewalk, NPC collisions and avoidance ignore barrier, no crash-reset penalty.
+PASS completed

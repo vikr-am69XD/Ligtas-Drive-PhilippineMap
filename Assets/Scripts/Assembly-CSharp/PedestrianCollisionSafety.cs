@@ -128,7 +128,7 @@ public class PedestrianCollisionSafety : MonoBehaviour
 		}
 		if ((bool)other.GetComponentInParent<PlayerOnlyBoundary>())
 		{
-			return true;
+			return other.GetComponentInParent<ServiceAccessGate>() == null;
 		}
 		if (Vector3.Dot(normal, Vector3.up) > 0.65f)
 		{
@@ -296,4 +296,5 @@ public class PedestrianCollisionSafety : MonoBehaviour
 		return true;
 	}
 }
+
 

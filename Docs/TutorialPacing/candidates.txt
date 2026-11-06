@@ -1,0 +1,34 @@
+0 44 SchoolZone SchoolZone
+0 93 TrafficYield Route A - Right Turn Into Priority Traffic
+0 96 StopSign stopsignzone (2)
+0 417 Crosswalk West Crossing - Staggered Pedestrians
+0 436 StopSign stopsignzone
+0 514 StopSign stopsignzone (1)
+0 764 TrafficLight Stop Line - Red Light Detection
+0 870 Crosswalk Jeepney stop pedestrians east
+0 927 TurnSignal School street right turn
+0 957 Crosswalk School children crossing
+0 981 SchoolZone School gate 20
+0 1044 SchoolZone Market roadwork 20
+0 1112 Crosswalk Market shoppers crossing
+0 1141 TrafficYield Market left-turn priority
+0 1151 TurnSignal Market exit left turn
+0 1223 TrafficLight Stop Line - Red Light Detection
+1 17 TrafficLight Stop Line - Red Light Detection
+1 259 StopSign stopsignzone (4)
+1 308 Crosswalk Inner Road Southbound Crossing
+1 394 StopSign stopsignzone (3)
+1 518 Crosswalk West Crossing - Staggered Pedestrians
+1 537 StopSign stopsignzone
+1 615 StopSign stopsignzone (1)
+1 861 TurnSignal Hospital junction left turn
+1 862 TrafficLight Stop Line - Red Light Detection
+1 948 Crosswalk Barangay pedestrian crossing
+1 984 SchoolZone Barangay residential 30
+1 999 StopSign Barangay corner stop
+1 1003 TurnSignal Barangay right turn
+1 1229 TrafficYield Barangay main-road merge
+1 1240 StopSign Minor road main-street stop
+1 1245 TurnSignal Minor road right signal
+1 1267 Crosswalk Jeepney stop pedestrians west
+1 1364 TrafficLight Stop Line - Red Light Detection

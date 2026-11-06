@@ -33,6 +33,7 @@ public class ViolationFeedback : MonoBehaviour
         string message=skill==DrivingSkill.StopSign?"Stop fully. Look both ways.":skill==DrivingSkill.TrafficLight?"Stop at the red light.":skill==DrivingSkill.Crosswalk?"Let people cross first.":skill==DrivingSkill.TrafficYield?"Let the other car pass.":skill==DrivingSkill.SchoolZone?"Slow down. Follow the posted limit.":"Use Q / E before turning.";
         Get().Present((int)skill,message,severity,false);
     }
+    public static void ReportLane(bool wrongWay)=>Get().Present(7,wrongWay?"Wrong way. Return to the right lane safely.":"Keep to the right lane. Follow the flat cyan line.",wrongWay?Severity.Serious:Severity.Moderate,false);
     public static void ReportCollision(int kind)=>Get().Present(kind==0?3:6,kind==0?"Person hit. Stop for people.":kind==1?"Car hit. Leave more space.":"Crash. Keep clear of obstacles.",Severity.Serious,true);
     void Awake(){if(Instance&&Instance!=this){Destroy(gameObject);return;}Instance=this;Build();}
     void OnDestroy(){if(Instance==this)Instance=null;}
@@ -121,7 +122,7 @@ public class ViolationSymbol : MaskableGraphic
     protected override void OnPopulateMesh(VertexHelper v)
     {
         v.Clear();
-        if(kind==3){Circle(v,new Vector2(0,.28f),.1f);Line(v,new Vector2(0,.14f),new Vector2(0,-.12f));Line(v,new Vector2(-.24f,0),new Vector2(.24f,.08f));Line(v,new Vector2(0,-.1f),new Vector2(-.22f,-.37f));Line(v,new Vector2(0,-.1f),new Vector2(.22f,-.37f));}
+        if(kind==7){Line(v,new Vector2(-.38f,-.42f),new Vector2(-.38f,.42f));Line(v,new Vector2(.38f,-.42f),new Vector2(.38f,.42f));for(int i=-2;i<=2;i++)Line(v,new Vector2(0,i*.17f-.045f),new Vector2(0,i*.17f+.045f),.04f);Box(v,.12f,-.18f,.15f,.36f);}else if(kind==3){Circle(v,new Vector2(0,.28f),.1f);Line(v,new Vector2(0,.14f),new Vector2(0,-.12f));Line(v,new Vector2(-.24f,0),new Vector2(.24f,.08f));Line(v,new Vector2(0,-.1f),new Vector2(-.22f,-.37f));Line(v,new Vector2(0,-.1f),new Vector2(.22f,-.37f));}
         else if(kind==4||kind==6){Box(v,-.38f,-.2f,.76f,.32f);Box(v,-.24f,.12f,.48f,.22f);Circle(v,new Vector2(-.23f,-.24f),.1f);Circle(v,new Vector2(.23f,-.24f),.1f);}
         else if(kind==2){Box(v,-.2f,-.42f,.4f,.84f);for(int i=-1;i<=1;i++)Circle(v,new Vector2(0,i*.24f),.09f,DriveUITheme.Panel);}
         else if(kind==5){Line(v,new Vector2(-.4f,0),new Vector2(.34f,0),.12f);Line(v,new Vector2(.12f,.25f),new Vector2(.37f,0),.12f);Line(v,new Vector2(.12f,-.25f),new Vector2(.37f,0),.12f);}
@@ -129,3 +130,4 @@ public class ViolationSymbol : MaskableGraphic
         else {for(int i=0;i<8;i++){float a=(i+.5f)*Mathf.PI/4,b=(i+1.5f)*Mathf.PI/4;Line(v,new Vector2(Mathf.Cos(a),Mathf.Sin(a))*.42f,new Vector2(Mathf.Cos(b),Mathf.Sin(b))*.42f,.07f);}Box(v,-.04f,-.08f,.08f,.35f);Circle(v,new Vector2(0,-.23f),.05f);}
     }
 }
+

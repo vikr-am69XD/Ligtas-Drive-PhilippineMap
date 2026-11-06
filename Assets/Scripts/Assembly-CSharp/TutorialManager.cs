@@ -49,6 +49,7 @@ public class TutorialManager : MonoBehaviour
 	{
 		if (IsOpen)
 		{
+			if((tutorialText&&tutorialText.text==message)||pending.Contains(message))return;
 			pending.Enqueue(message);
 		}
 		else if (tutorialPanel != null && tutorialText != null)
@@ -63,6 +64,7 @@ public class TutorialManager : MonoBehaviour
 
 	public void CloseTutorial()
 	{
+		if(TutorialRouteFlow.Instance&&tutorialText&&tutorialText.text.Contains("KEEP TO THE RIGHT LANE"))TutorialRouteFlow.Instance.LaneIntroRead=true;
 		if (tutorialPanel != null)
 		{
 			tutorialPanel.SetActive(value: false);
@@ -93,3 +95,4 @@ public class TutorialManager : MonoBehaviour
 		}
 	}
 }
+

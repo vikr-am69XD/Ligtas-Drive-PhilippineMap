@@ -1,0 +1,15 @@
+TutorialModule: PASS; 11 sidewalk source meshes, 5431 nav triangles, 0 off-sidewalk triangles; 77 patrols checked, 0 repaired; scenario data unchanged.
+TrafficSignModule: PASS; 11 sidewalk source meshes, 5431 nav triangles, 0 off-sidewalk triangles; 77 patrols checked, 0 repaired; scenario data unchanged.
+PedestrianAndYieldingModule: PASS; 11 sidewalk source meshes, 5430 nav triangles, 0 off-sidewalk triangles; 77 patrols checked, 0 repaired; scenario data unchanged.
+AdaptiveModule: PASS; 11 sidewalk source meshes, 5430 nav triangles, 0 off-sidewalk triangles; 80 patrols checked, 0 repaired; scenario data unchanged.
+PASS completed
+TutorialModule: PASS; 11 sidewalk source meshes, 6869 nav triangles, 0 off-sidewalk triangles; 77 patrols checked, 8 repaired; scenario data unchanged.
+TrafficSignModule: PASS; 11 sidewalk source meshes, 6869 nav triangles, 0 off-sidewalk triangles; 77 patrols checked, 8 repaired; scenario data unchanged.
+PedestrianAndYieldingModule: PASS; 11 sidewalk source meshes, 6867 nav triangles, 0 off-sidewalk triangles; 77 patrols checked, 8 repaired; scenario data unchanged.
+AdaptiveModule: PASS; 11 sidewalk source meshes, 6867 nav triangles, 0 off-sidewalk triangles; 80 patrols checked, 8 repaired; scenario data unchanged.
+PASS completed
+TutorialModule: PASS; 15 sidewalk source meshes, 6903 nav triangles, 0 off-sidewalk triangles; 77 patrols checked, 0 repaired; scenario data unchanged.
+TrafficSignModule: PASS; 15 sidewalk source meshes, 6903 nav triangles, 0 off-sidewalk triangles; 77 patrols checked, 0 repaired; scenario data unchanged.
+PedestrianAndYieldingModule: PASS; 15 sidewalk source meshes, 6901 nav triangles, 0 off-sidewalk triangles; 77 patrols checked, 0 repaired; scenario data unchanged.
+AdaptiveModule: PASS; 15 sidewalk source meshes, 6901 nav triangles, 0 off-sidewalk triangles; 80 patrols checked, 0 repaired; scenario data unchanged.
+PASS completed

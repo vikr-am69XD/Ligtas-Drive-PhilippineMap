@@ -98,6 +98,15 @@ public class PauseManager : MonoBehaviour
 		}
 	}
 
+	public void RestartLevel()
+	{
+		if (SceneTransition.IsLoading) return;
+		isPaused = false;
+		if(pauseMenu) pauseMenu.SetActive(false);
+		Time.timeScale = 1f;
+		SceneTransition.Go(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name);
+	}
+
 	public void ExitToMainMenu()
 	{
 		if (!SceneTransition.IsLoading)

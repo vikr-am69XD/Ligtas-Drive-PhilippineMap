@@ -1,0 +1,10 @@
+TutorialModule: PASS; flat road-projected route strips; 137 checkpoints preserved; no arrows, vertical faces, route or scenario changes. Right-lane rule installed.
+TrafficSignModule: PASS; flat road-projected route strips; 137 checkpoints preserved; no arrows, vertical faces, route or scenario changes. Right-lane rule installed.
+PedestrianAndYieldingModule: PASS; flat road-projected route strips; 137 checkpoints preserved; no arrows, vertical faces, route or scenario changes. Right-lane rule installed.
+AdaptiveModule: PASS; flat road-projected route strips; 137 checkpoints preserved; no arrows, vertical faces, route or scenario changes. Right-lane rule installed.
+PASS completed
+TutorialModule: PASS; flat road-projected route strips; 137 checkpoints preserved; no arrows, vertical faces, route or scenario changes. Right-lane rule installed.
+TrafficSignModule: PASS; flat road-projected route strips; 137 checkpoints preserved; no arrows, vertical faces, route or scenario changes. Right-lane rule installed.
+PedestrianAndYieldingModule: PASS; flat road-projected route strips; 137 checkpoints preserved; no arrows, vertical faces, route or scenario changes. Right-lane rule installed.
+AdaptiveModule: PASS; flat road-projected route strips; 137 checkpoints preserved; no arrows, vertical faces, route or scenario changes. Right-lane rule installed.
+PASS completed

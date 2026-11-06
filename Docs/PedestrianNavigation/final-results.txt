@@ -1,0 +1,6 @@
+PASS - final verification
+TutorialModule: 77 patrols, 8 repaired; 138/138 patrol legs connected.
+TrafficSignModule: 77 patrols, 8 repaired; 138/138 patrol legs connected.
+PedestrianAndYieldingModule: 77 patrols, 8 repaired; 138/138 patrol legs connected.
+AdaptiveModule: 80 patrols, 8 repaired; 144/144 patrol legs connected.
+All four bakes: zero off-sidewalk navigation triangles. Scenario data unchanged.

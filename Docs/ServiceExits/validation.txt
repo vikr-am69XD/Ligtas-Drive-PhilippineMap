@@ -1,0 +1,10 @@
+TutorialModule: PASS; 3 player-only NPC service gates; routes, scenario paths and pedestrians unchanged.
+TrafficSignModule: PASS; 3 player-only NPC service gates; routes, scenario paths and pedestrians unchanged.
+PedestrianAndYieldingModule: PASS; 3 player-only NPC service gates; routes, scenario paths and pedestrians unchanged.
+AdaptiveModule: PASS; 3 player-only NPC service gates; routes, scenario paths and pedestrians unchanged.
+PASS completed
+TutorialModule: PASS; 3 player-only NPC service gates; routes, scenario paths and pedestrians unchanged.
+TrafficSignModule: PASS; 3 player-only NPC service gates; routes, scenario paths and pedestrians unchanged.
+PedestrianAndYieldingModule: PASS; 3 player-only NPC service gates; routes, scenario paths and pedestrians unchanged.
+AdaptiveModule: PASS; 3 player-only NPC service gates; routes, scenario paths and pedestrians unchanged.
+PASS completed

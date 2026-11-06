@@ -1,0 +1,1 @@
+PASS: correct lane, brief correction, sustained departure, five-point deduction, one penalty per excursion, fresh episode after recovery, serious wrong-way warning, turn exemption, stopped/paused exemption, flat collision-free route mesh, disabled arrows, 137 checkpoints and tutorial lane instruction. Test score was local to the test scene; no assessment result was saved.

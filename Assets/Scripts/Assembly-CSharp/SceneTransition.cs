@@ -147,7 +147,8 @@ public class SceneTransition : MonoBehaviour
 	private IEnumerator Load(string scene)
 	{
 		yield return null;
-		yield return new WaitForEndOfFrame();
+		// Keep loading independent of the editor Game view being focused.
+		yield return null;
 		while (!viewRequest.isDone)
 		{
 			yield return null;
@@ -201,3 +202,4 @@ public class SceneTransition : MonoBehaviour
 		}
 	}
 }
+

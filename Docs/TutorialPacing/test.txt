@@ -1,0 +1,21 @@
+PASS: SchoolZone opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: StopSign opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: TrafficLight opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: Crosswalk opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: TurnSignal opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: TrafficYield opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: six skills, route transition, lesson spacing and duplicate suppression. No player scores were injected.
+PASS: SchoolZone opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: StopSign opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: TrafficLight opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: Crosswalk opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: TurnSignal opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: TrafficYield opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: six skills, route transition, lesson spacing and duplicate suppression. No player scores were injected.
+PASS: SchoolZone opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: StopSign opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: TrafficLight opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: Crosswalk opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: TurnSignal opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: TrafficYield opens once; no stacked/recurring modal; untaught assessments held; practice feedback and nonblocking hints work.
+PASS: six skills, route transition, lesson spacing and duplicate suppression. No player scores were injected.

@@ -43,6 +43,8 @@ public class ModuleCourse : MonoBehaviour
 		}
 	}
 
+	private void LateUpdate(){if(objectiveText&&!objectiveText.text.Contains("Keep right"))objectiveText.text+="\nKeep right. Follow the flat cyan chevrons.";}
+
 	private void Update()
 	{
 		if (!routes || !objectiveText || scoring == null || scoring.ResultsShown)
@@ -63,7 +65,7 @@ public class ModuleCourse : MonoBehaviour
 		else
 		{
 			TextMeshProUGUI textMeshProUGUI2 = objectiveText;
-			textMeshProUGUI2.text = textMeshProUGUI2.text + "\n" + ((module == DrivingModule.Tutorial) ? "Follow the road arrows. Read each tip." : ((module == DrivingModule.TrafficSigns) ? "Obey signs and lights. Signal before turning." : "Stop for people. Let other cars pass."));
+			textMeshProUGUI2.text = textMeshProUGUI2.text + "\n" + ((module == DrivingModule.Tutorial) ? "Keep right. Follow the flat cyan chevrons." : ((module == DrivingModule.TrafficSigns) ? "Obey signs and lights. Signal before turning." : "Stop for people. Let other cars pass."));
 		}
 	}
 
@@ -126,3 +128,5 @@ public class ModuleCourse : MonoBehaviour
 		}
 	}
 }
+
+

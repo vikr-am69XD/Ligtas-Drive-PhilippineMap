@@ -24,7 +24,7 @@ public class DrivingLesson : MonoBehaviour
 
 	private void TryShow(Collider other)
 	{
-		if (shown || RuleBasedAI.Instance == null || RuleBasedAI.Instance.module != DrivingModule.Tutorial)
+		if (!enabled || TutorialRouteFlow.Instance || shown || RuleBasedAI.Instance == null || RuleBasedAI.Instance.module != DrivingModule.Tutorial)
 		{
 			return;
 		}
@@ -53,3 +53,4 @@ public class DrivingLesson : MonoBehaviour
 		};
 	}
 }
+
