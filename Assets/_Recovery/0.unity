@@ -7495,7 +7495,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7024}
   - component: {fileID: 17825}
-  - component: {fileID: 18566}
   m_Layer: 11
   m_Name: SeatbeltInteract
   m_TagString: Untagged
@@ -13000,7 +12999,6 @@ GameObject:
   - component: {fileID: 14889}
   - component: {fileID: 13241}
   - component: {fileID: 17878}
-  - component: {fileID: 18704}
   m_Layer: 11
   m_Name: DRIVE_HANDBRAKE
   m_TagString: Untagged
@@ -25587,7 +25585,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7953}
   - component: {fileID: 17886}
-  - component: {fileID: 18716}
   m_Layer: 11
   m_Name: right-mirror(1)
   m_TagString: Untagged
@@ -25643,7 +25640,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7951}
   - component: {fileID: 17616}
-  - component: {fileID: 18731}
   m_Layer: 0
   m_Name: last_road
   m_TagString: Untagged
@@ -25728,7 +25724,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7959}
   - component: {fileID: 17777}
-  - component: {fileID: 18454}
   m_Layer: 11
   m_Name: left side mirror
   m_TagString: Untagged
@@ -353349,20 +353344,6 @@ MonoBehaviour:
   carSpeed: 0
   isDrifting: 0
   isTractionLocked: 0
---- !u!114 &18454
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1638}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 51be0cd4aee0632d0eb7224429410fbe, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  taskType: 0
-  completed: 0
 --- !u!114 &18455
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -354093,6 +354074,9 @@ MonoBehaviour:
   requiredStopTime: 2
   stoppedSpeedThreshold: 0.5
   isLastZone: 0
+  approachDirection: {x: 0, y: 0, z: 1}
+  stopLine: {x: 0, y: 0, z: 0}
+  explicitStopLine: 0
 --- !u!114 &18521
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -354120,6 +354104,9 @@ MonoBehaviour:
   requiredStopTime: 2
   stoppedSpeedThreshold: 0.5
   isLastZone: 0
+  approachDirection: {x: 0, y: 0, z: 1}
+  stopLine: {x: 0, y: 0, z: 0}
+  explicitStopLine: 0
 --- !u!114 &18523
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -354604,20 +354591,6 @@ MonoBehaviour:
   yellowColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   greenColor: {r: 0, g: 1, b: 0, a: 1}
   yellowDuration: 2
---- !u!114 &18566
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 490}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 51be0cd4aee0632d0eb7224429410fbe, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  taskType: 2
-  completed: 0
 --- !u!114 &18567
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -354675,6 +354648,9 @@ MonoBehaviour:
   requiredStopTime: 2
   stoppedSpeedThreshold: 0.5
   isLastZone: 0
+  approachDirection: {x: 0, y: 0, z: 1}
+  stopLine: {x: 0, y: 0, z: 0}
+  explicitStopLine: 0
 --- !u!114 &18572
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -358732,20 +358708,6 @@ MonoBehaviour:
   carSpeed: 0
   isDrifting: 0
   isTractionLocked: 0
---- !u!114 &18704
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 858}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 51be0cd4aee0632d0eb7224429410fbe, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  taskType: 3
-  completed: 0
 --- !u!114 &18705
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -358821,6 +358783,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   speedLimit: 20
+  speedTolerance: 2
+  overspeedGraceSeconds: 1
   fullPointsThreshold: 0.8
   partialPointsThreshold: 0.5
   fullPoints: 15
@@ -358909,20 +358873,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &18716
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1630}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 51be0cd4aee0632d0eb7224429410fbe, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  taskType: 1
-  completed: 0
 --- !u!114 &18717
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -359101,23 +359051,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   linkedStopPoint: {fileID: 18494}
   feedback: {fileID: 0}
---- !u!114 &18731
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1633}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 97d1921554d8a34e7bcaaa162089bf48, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  makeConvex: 0
-  skipExistingColliders: 1
-  includeInactive: 1
-  lastProcessedCount: 237
-  lastSkippedCount: 0
 --- !u!114 &18732
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -359164,6 +359097,9 @@ MonoBehaviour:
   requiredStopTime: 2
   stoppedSpeedThreshold: 0.5
   isLastZone: 0
+  approachDirection: {x: 0, y: 0, z: 1}
+  stopLine: {x: 0, y: 0, z: 0}
+  explicitStopLine: 0
 --- !u!114 &18735
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -359453,6 +359389,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   speedLimit: 20
+  speedTolerance: 2
+  overspeedGraceSeconds: 1
   fullPointsThreshold: 0.8
   partialPointsThreshold: 0.5
   fullPoints: 15
@@ -359553,6 +359491,9 @@ MonoBehaviour:
   requiredStopTime: 2
   stoppedSpeedThreshold: 0.5
   isLastZone: 0
+  approachDirection: {x: 0, y: 0, z: 1}
+  stopLine: {x: 0, y: 0, z: 0}
+  explicitStopLine: 0
 --- !u!114 &18769
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -412024,6 +411965,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SchoolZone
   speedLimit: 30
+  speedTolerance: 2
+  overspeedGraceSeconds: 1
   fullPointsThreshold: 0.8
   partialPointsThreshold: 0.5
   fullPoints: 15
@@ -422666,6 +422609,8 @@ MonoBehaviour:
   - {x: -81.344604, y: 0.14200035, z: -71.8}
   fullRoute: {fileID: 4300000, guid: b3eba3a9af93ee84db69739504673f5a, type: 2}
   width: 0.18
+  despawnBehindMetres: 10
+  markerDistances: []
 --- !u!23 &604390470
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -445647,6 +445592,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SchoolZone
   speedLimit: 20
+  speedTolerance: 2
+  overspeedGraceSeconds: 1
   fullPointsThreshold: 0.8
   partialPointsThreshold: 0.5
   fullPoints: 15
@@ -446601,6 +446548,9 @@ MonoBehaviour:
   requiredStopTime: 2
   stoppedSpeedThreshold: 0.5
   isLastZone: 0
+  approachDirection: {x: 0, y: 0, z: 1}
+  stopLine: {x: 0, y: 0, z: 0}
+  explicitStopLine: 0
 --- !u!65 &853469290
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -454002,6 +453952,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RightLaneGuard
   correctionSeconds: 3
   laneTolerance: 1.25
+  centreLineTolerance: 0.35
 --- !u!4 &941536172
 Transform:
   m_ObjectHideFlags: 0
@@ -509057,6 +509008,9 @@ MonoBehaviour:
   requiredStopTime: 2
   stoppedSpeedThreshold: 0.5
   isLastZone: 0
+  approachDirection: {x: 0, y: 0, z: 1}
+  stopLine: {x: 0, y: 0, z: 0}
+  explicitStopLine: 0
 --- !u!65 &1550530186
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -509882,6 +509836,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SchoolZone
   speedLimit: 20
+  speedTolerance: 2
+  overspeedGraceSeconds: 1
   fullPointsThreshold: 0.8
   partialPointsThreshold: 0.5
   fullPoints: 15
@@ -515855,6 +515811,8 @@ MonoBehaviour:
   - {x: -81.36243, y: 0.14200035, z: -71.8}
   fullRoute: {fileID: 4300000, guid: e2c898665138c824db640864ff5da8bd, type: 2}
   width: 0.18
+  despawnBehindMetres: 10
+  markerDistances: []
 --- !u!23 &1606765536
 MeshRenderer:
   m_ObjectHideFlags: 0

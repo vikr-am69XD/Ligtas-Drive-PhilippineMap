@@ -1,0 +1,5 @@
+TutorialModule: removed three misplaced road-end pharmacy models; end walls, roads, parking, skybox and course data retained.
+TrafficSignModule: removed three misplaced road-end pharmacy models; end walls, roads, parking, skybox and course data retained.
+PedestrianAndYieldingModule: removed three misplaced road-end pharmacy models; end walls, roads, parking, skybox and course data retained.
+AdaptiveModule: removed three misplaced road-end pharmacy models; end walls, roads, parking, skybox and course data retained.
+PASS completed; minimap refreshed, backups saved, original scene reopened.

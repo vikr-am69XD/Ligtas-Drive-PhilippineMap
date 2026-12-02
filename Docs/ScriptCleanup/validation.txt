@@ -1,0 +1,13 @@
+PASS Assets/Scenes/mainMenu.unity: no missing or archived script components.
+PASS Assets/Scenes/TutorialModule.unity: no missing or archived script components.
+PASS Assets/Scenes/TrafficSignModule.unity: no missing or archived script components.
+PASS Assets/Scenes/PedestrianAndYieldingModule.unity: no missing or archived script components.
+PASS Assets/Scenes/AdaptiveModule.unity: no missing or archived script components.
+PASS Assets/_Recovery/0.unity: no missing or archived script components.
+PASS: all project prefabs load without missing scripts.
+PASS mainMenu: settings and module controller present; About/Back navigate correctly.
+PASS TutorialModule: startup; player driving; engine/crash audio; three mirrors; both routes (65/72 checkpoints); flat guidance; four approaches/six lights/seven stops; current vehicle intersection detection.
+PASS TrafficSignModule: startup; player driving; engine/crash audio; three mirrors; both routes (65/72 checkpoints); flat guidance; four approaches/six lights/seven stops; current vehicle intersection detection.
+PASS PedestrianAndYieldingModule: startup; player driving; engine/crash audio; three mirrors; both routes (65/72 checkpoints); flat guidance; four approaches/six lights/seven stops; current vehicle intersection detection.
+PASS AdaptiveModule: startup; player driving; engine/crash audio; three mirrors; both routes (65/72 checkpoints); flat guidance; four approaches/six lights/seven stops; current vehicle intersection detection.
+PASS: cleanup compilation and runtime checks completed.

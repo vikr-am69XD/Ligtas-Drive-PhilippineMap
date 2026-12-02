@@ -1,0 +1,1 @@
+PASS: user copy preserved; persisted About and Back callbacks navigate correctly; text fits; 1280x720 and 1024x768 previews rendered. Main menu/settings/module/exit callbacks retained.

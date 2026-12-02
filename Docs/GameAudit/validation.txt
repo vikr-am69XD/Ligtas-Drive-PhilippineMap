@@ -1,0 +1,6 @@
+Main menu: added look sensitivity 0.25x–3.00x; default 1.00x; saved setting, numeric value and short help.
+TutorialModule: restart button present and wired; driver camera exists; no missing scripts.
+TrafficSignModule: restart button present and wired; driver camera exists; no missing scripts.
+PedestrianAndYieldingModule: restart button present and wired; driver camera exists; no missing scripts.
+AdaptiveModule: restart button present and wired; driver camera exists; no missing scripts.
+PASS completed

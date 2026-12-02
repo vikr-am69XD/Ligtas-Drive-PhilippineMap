@@ -7,6 +7,9 @@ public class SchoolZone : MonoBehaviour
 	[Header("Settings")]
 	[Tooltip("Speed limit inside the school zone in kph")]
 	public float speedLimit = 20f;
+ public float speedTolerance=2f;
+ public float overspeedGraceSeconds=1f;
+ private float overspeedTime;
 
 	[Tooltip("Compliance threshold to earn full points (0.0 to 1.0)")]
 	public float fullPointsThreshold = 0.8f;
@@ -48,7 +51,7 @@ public class SchoolZone : MonoBehaviour
 	private void OnTriggerEnter(Collider other)
 	{
 		PrometeoCarController componentInParent = other.GetComponentInParent<PrometeoCarController>();
-		if (!(componentInParent == null) && !componentInParent.isNPC)
+		if (!other.isTrigger && !(componentInParent == null) && !componentInParent.isNPC)
 		{
 			contacts.Add(other);
 			if (!carInside)
@@ -58,6 +61,7 @@ public class SchoolZone : MonoBehaviour
 				hasScored = false;
 				totalTimeInZone = 0f;
 				timeUnderLimit = 0f;
+ overspeedTime=0;
 				Debug.Log($"[SchoolZone] {componentInParent.name} entered school zone — speed limit: {speedLimit} kph");
 			}
 		}
@@ -75,7 +79,7 @@ public class SchoolZone : MonoBehaviour
 		{
 			return;
 		}
-		float num = ((totalTimeInZone > 0f) ? (timeUnderLimit / totalTimeInZone) : 0f);
+		float num = ((totalTimeInZone > 0f) ? (timeUnderLimit / totalTimeInZone) : 1f);
 		Debug.Log($"[SchoolZone] {componentInParent.name} exited — compliance: {num * 100f:F0}% ({timeUnderLimit:F1}s under limit / {totalTimeInZone:F1}s total)");
 		if (RuleBasedAI.Instance != null)
 		{
@@ -108,19 +112,23 @@ public class SchoolZone : MonoBehaviour
 		currentCar = null;
 	}
 
-	private void Update()
+	private void Update(){SampleSpeed(Time.deltaTime);}
+ public void SampleSpeed(float delta)
 	{
+        if(Time.timeScale<=0||SceneTransition.IsLoading)return;
 		if (carInside && !(currentCar == null))
 		{
-			float num = Mathf.Abs(currentCar.carSpeed);
-			totalTimeInZone += Time.deltaTime;
-			if (num <= speedLimit)
+			float num = DrivingAssessmentGeometry.SpeedKph(currentCar);
+ if(num>speedLimit+Mathf.Max(0,speedTolerance))overspeedTime+=delta;else overspeedTime=0;
+ bool compliant=overspeedTime<=Mathf.Max(0,overspeedGraceSeconds);
+			totalTimeInZone += delta;
+			if (compliant)
 			{
-				timeUnderLimit += Time.deltaTime;
+				timeUnderLimit += delta;
 			}
 			if (speedIndicatorText != null)
 			{
-				speedIndicatorText.color = ((num <= speedLimit) ? safeColor : dangerColor);
+				speedIndicatorText.color = (compliant ? safeColor : dangerColor);
 			}
 		}
 	}

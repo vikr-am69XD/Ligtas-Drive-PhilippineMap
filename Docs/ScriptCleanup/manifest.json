@@ -1,0 +1,367 @@
+[
+  {
+    "path": "Assets/Editor/AssessmentAccuracyBuild.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "823a7b4e378c8354faf84b42b079b468"
+  },
+  {
+    "path": "Assets/Editor/AssessmentAccuracyTest.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "02419a9c318a3b94aa480f609f4e11e2"
+  },
+  {
+    "path": "Assets/Editor/BuildingGroundFinish.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "f05b4e38b9d42044aba5a12a2e2c9d19"
+  },
+  {
+    "path": "Assets/Editor/BuildingOverlapPolish.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "8eef68b6fc9e8dc43ad05f132634ada5"
+  },
+  {
+    "path": "Assets/Editor/BuildingTextureImportCheck.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "5e212e4a69359f9489ddd6c269b00cdc"
+  },
+  {
+    "path": "Assets/Editor/ChevronCornerCorrection.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "195d667c7e2f06f4cb4cc5b9f2570042"
+  },
+  {
+    "path": "Assets/Editor/ChevronPolishBuild.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "4cc738cba2635be4d8edbf858adbdc05"
+  },
+  {
+    "path": "Assets/Editor/ChevronProgressTest.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "ccf96542bfeef004296db85dbdd64071"
+  },
+  {
+    "path": "Assets/Editor/ConcreteLotGround.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "101ef6d9161268342be74ff866b821c3"
+  },
+  {
+    "path": "Assets/Editor/ConnectedSidewalkPatrol.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "1be471881865ad64da20bfc812cb661c"
+  },
+  {
+    "path": "Assets/Editor/CornerParkingFinish.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "440fbe440dee6c4469ec4fa6f9d2adce"
+  },
+  {
+    "path": "Assets/Editor/DenseStreetFrontage.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "96f109e6cc9f8604693238b12d30df3c"
+  },
+  {
+    "path": "Assets/Editor/DistrictPolishBridge.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "4b880fc3ace6f504dab9cd3d2423b764"
+  },
+  {
+    "path": "Assets/Editor/DistrictStreetPolish.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "359fd07166908be4480101e981591a4c"
+  },
+  {
+    "path": "Assets/Editor/FixParkingEntrance.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "619e8c5790c623348ae9905b6b0c3c6e"
+  },
+  {
+    "path": "Assets/Editor/FlatRouteBuild.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "08e5ab15aa00b564bb53c83dcd8aa8bb"
+  },
+  {
+    "path": "Assets/Editor/GameAuditBuild.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "ee8767110e324404fb48a073d3e5cccc"
+  },
+  {
+    "path": "Assets/Editor/GameAuditSettingsTest.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "3140601a9f6c719479d94836bad6e8f3"
+  },
+  {
+    "path": "Assets/Editor/IdleTrafficFixBuild.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "8e774edde79221c4e92e920b97d0523b"
+  },
+  {
+    "path": "Assets/Editor/IdleTrafficRegression.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "958241a5c0e3ff648acd5e8dc3c3b960"
+  },
+  {
+    "path": "Assets/Editor/LaneBoundaryRegressionTest.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "471df4e89b094ae42b0ab1b6a3018df0"
+  },
+  {
+    "path": "Assets/Editor/MapExpansionAudit.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "6871eed540ba64844bbbcaeb70601a0f"
+  },
+  {
+    "path": "Assets/Editor/MarketBuildingClosure.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "23c84e5be02f91b44b533848b06eeb2a"
+  },
+  {
+    "path": "Assets/Editor/MarketJunctionFix.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "d212ede90cdff0840befb7c80bbd5448"
+  },
+  {
+    "path": "Assets/Editor/NaturalLotForecourts.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "04f2cd974b5045845bb56ee32691dc80"
+  },
+  {
+    "path": "Assets/Editor/NaturalStreetPolish.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "486515238754b7b47b7bb85ed10781bb"
+  },
+  {
+    "path": "Assets/Editor/NavigationHUDSetup.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "2c7e00af3079e8c4cb9fe8a328d242d5"
+  },
+  {
+    "path": "Assets/Editor/NavigationHUDTest.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "552b2fc85da7c994da0e4a5a153cb09c"
+  },
+  {
+    "path": "Assets/Editor/NavigationVisualTest.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "bed98681656e1ca4d88f76134c7322ad"
+  },
+  {
+    "path": "Assets/Editor/PedestrianNavigationFix.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "f01cfd3c1f2262945b3d5174fe42430d"
+  },
+  {
+    "path": "Assets/Editor/PedestrianNavProof.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "67217bbdb6cf61f4590fc53f328c0a78"
+  },
+  {
+    "path": "Assets/Editor/PlayerViewPolish.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "8a3950465fd7f8548b40f12b2c523870"
+  },
+  {
+    "path": "Assets/Editor/RaisedConcreteApply.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "e2890277ff97755468fd38c950dde6b2"
+  },
+  {
+    "path": "Assets/Editor/RecoveryPlaytest.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "cfaa468d6598a7344afbffd1b108f69a"
+  },
+  {
+    "path": "Assets/Editor/RecoveryPolishSetup.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "9dc0eb471a869b4478e87a4680eed144"
+  },
+  {
+    "path": "Assets/Editor/RemoveRoadEndShops.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "83f6c0f8cee5a7440a0b0ad3b8022534"
+  },
+  {
+    "path": "Assets/Editor/RightLaneGuidanceTest.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "f256e87d4df0b9d42bc6152e7641386d"
+  },
+  {
+    "path": "Assets/Editor/ServiceExitBuild.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "a6fb96b8986575f4f9320226cc67f6a9"
+  },
+  {
+    "path": "Assets/Editor/ServiceExitTest.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "99148e0454c6ff8428442878eb703a36"
+  },
+  {
+    "path": "Assets/Editor/StreetBoundaryWalls.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "cf9d12d3a041cb34e8f2c9126fa40ee7"
+  },
+  {
+    "path": "Assets/Editor/StreetContinuityAudit.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "6eea6b8b9a3f1f04cbbfe776ef747ee8"
+  },
+  {
+    "path": "Assets/Editor/StreetContinuityBuild.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "235a3c1fadec7974584f23735c301dc4"
+  },
+  {
+    "path": "Assets/Editor/StreetContinuityFinish.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "0cd9fccb6b321c849bf66c8c0c5c634a"
+  },
+  {
+    "path": "Assets/Editor/StreetContinuityParking.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "dd0de4f5e1f4a214a80ed80e968119ce"
+  },
+  {
+    "path": "Assets/Editor/StreetContinuityPrivacy.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "65f18ce6ed026b04a905a4f97f6cd1f8"
+  },
+  {
+    "path": "Assets/Editor/StreetContinuityTest.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "fa752116fc4646e47acab85c58631f6e"
+  },
+  {
+    "path": "Assets/Editor/StreetCornerPolish.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "b9d4781e3ab2c5f4397241f08253aa3a"
+  },
+  {
+    "path": "Assets/Editor/StreetFinishDetails.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "17a3bf981687d43408d730c63a670576"
+  },
+  {
+    "path": "Assets/Editor/StreetRefinementAudit.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "26b387cb3ad248947b6eeba10a150c55"
+  },
+  {
+    "path": "Assets/Editor/StreetRefinementBuild.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "5496bae0d855f3140a2d1d6e9240be1b"
+  },
+  {
+    "path": "Assets/Editor/StreetRefinementFinish.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "9bb338d552094744e99ab0f55718feb0"
+  },
+  {
+    "path": "Assets/Editor/StreetRefinementTest.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "8d5268cc55350964a829cde1c43c45d0"
+  },
+  {
+    "path": "Assets/Editor/TutorialPacingBuild.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "eee706942410e71429c1a4a3af558ba6"
+  },
+  {
+    "path": "Assets/Editor/TutorialPacingTest.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "6f51fa2ad9bb7da4486de250b380839d"
+  },
+  {
+    "path": "Assets/Editor/UrbanFinalPolish.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "2c3e1d051ef19e2439c2bc1ba480bb44"
+  },
+  {
+    "path": "Assets/Editor/UrbanGameplayTest.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "8489152585ea5e44ba21c34e429ad634"
+  },
+  {
+    "path": "Assets/Editor/UrbanMapExpansion.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "034f7c94d51dd034ba724a0810c6f519"
+  },
+  {
+    "path": "Assets/Editor/UrbanMapGeometry.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "facdb8c1b8f2bbd4fb5720b4bf38ffed"
+  },
+  {
+    "path": "Assets/Editor/UrbanMapValidation.cs",
+    "reason": "Archived development/repair/test utility",
+    "guid": "43d0a7587b72bbd4cab26d47de9e0b06"
+  },
+  {
+    "path": "Assets/Scripts/Assembly-CSharp/AutoMeshSetup.cs",
+    "reason": "Unused legacy/debug system",
+    "guid": "97d1921554d8a34e7bcaaa162089bf48"
+  },
+  {
+    "path": "Assets/Scripts/Assembly-CSharp/CarAIController.cs",
+    "reason": "Unused legacy/debug system",
+    "guid": "5a20938dfb2d0e1d9b5b2cecd5b4ba5c"
+  },
+  {
+    "path": "Assets/Scripts/Assembly-CSharp/carspawnerscript.cs",
+    "reason": "Unused legacy/debug system",
+    "guid": "85f205ec2a4d77c6e3586165fd5e1d34"
+  },
+  {
+    "path": "Assets/Scripts/Assembly-CSharp/CheckerScript.cs",
+    "reason": "Unused legacy/debug system",
+    "guid": "bfff7536ca896edbc8e0ed66feb66ef9"
+  },
+  {
+    "path": "Assets/Scripts/Assembly-CSharp/CheckpointScript.cs",
+    "reason": "Unused legacy/debug system",
+    "guid": "3883f6c09875d78bddc36733318c40ae"
+  },
+  {
+    "path": "Assets/Scripts/Assembly-CSharp/InteractableTask.cs",
+    "reason": "Unused legacy/debug system",
+    "guid": "51be0cd4aee0632d0eb7224429410fbe"
+  },
+  {
+    "path": "Assets/Scripts/Assembly-CSharp/IntersectionScript.cs",
+    "reason": "Unused legacy/debug system",
+    "guid": "f3975c13458c8ade812ecba000afc7aa"
+  },
+  {
+    "path": "Assets/Scripts/Assembly-CSharp/LearningModuleManager.cs",
+    "reason": "Unused legacy/debug system",
+    "guid": "ff87d0593de726b87bcc22c7cd314873"
+  },
+  {
+    "path": "Assets/Scripts/Assembly-CSharp/MLEvaluator.cs",
+    "reason": "Unused legacy/debug system",
+    "guid": "30ac1d60956ee122ec2db66354a65464"
+  },
+  {
+    "path": "Assets/Scripts/Assembly-CSharp/MockDataInjector.cs",
+    "reason": "Unused legacy/debug system",
+    "guid": "077de53f60a45fe557f2eac5db64ccab"
+  },
+  {
+    "path": "Assets/Scripts/Assembly-CSharp/PlayerYieldZone.cs",
+    "reason": "Unused legacy/debug system",
+    "guid": "17d43ea7f98ae26cd16997bd570a802e"
+  },
+  {
+    "path": "Assets/Scripts/Assembly-CSharp/Readme.cs",
+    "reason": "Unused legacy/debug system",
+    "guid": "755d4c1abdcacb92d3b9d44bd6aa0667"
+  },
+  {
+    "path": "Assets/Scripts/Assembly-CSharp/StopScript.cs",
+    "reason": "Unused legacy/debug system",
+    "guid": "cdd30326fc584545e144dfd6d3e74b21"
+  },
+  {
+    "path": "Assets/Scripts/Assembly-CSharp/TaxiScript.cs",
+    "reason": "Unused legacy/debug system",
+    "guid": "3947b1c9abfe97528cf136d37e61f527"
+  }
+]

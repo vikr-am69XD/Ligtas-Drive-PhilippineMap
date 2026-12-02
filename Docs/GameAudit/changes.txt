@@ -1,0 +1,16 @@
+Added:
+- Main-menu Look sensitivity slider, 0.25x to 3x, saved between sessions and used by driver cameras in every module.
+
+Fixed:
+- Mouse delta was multiplied by frame duration, making mouse look depend on frame rate. Mouse movement is now applied directly with the saved sensitivity multiplier.
+- The settings audio scan retained destroyed AudioSource objects after scene changes. Dead entries are now removed.
+- Engine/tire volume blending was not reflected in the settings service, which could replace the blend with its registered 100% base volume on refresh. The current unscaled blend is now registered before applying the user's volume setting.
+
+Verified:
+- Existing Restart level buttons in all four module pause menus.
+- Sensitivity persistence, limits, camera yaw/pitch limits, and movement at 15/30/60/144 FPS.
+- Dynamic engine volume and audio reference cleanup.
+- Stop signs, speed zones, indicators, all urban yielding encounters, NPC scenario exclusion and adaptive scenario filtering.
+- Crash feedback, Continue, violation limits, severity flashes, NPC wheel centres, mirrors, traffic-light references and missing scripts in all four modules.
+
+Test reports are alongside this file. Checks are automated fixtures, not an exhaustive manual drive through every possible interaction.

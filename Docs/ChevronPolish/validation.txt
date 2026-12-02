@@ -1,0 +1,9 @@
+TutorialModule Route B: 316 samples smoothed within road-safe footprints; 366 markers, zero off-road vertices, all horizontal; max consecutive heading change 29.5 degrees.
+TutorialModule Route A: 251 samples smoothed within road-safe footprints; 331 markers, zero off-road vertices, all horizontal; max consecutive heading change 27.8 degrees.
+TrafficSignModule Route B: 316 samples smoothed within road-safe footprints; 366 markers, zero off-road vertices, all horizontal; max consecutive heading change 29.5 degrees.
+TrafficSignModule Route A: 251 samples smoothed within road-safe footprints; 331 markers, zero off-road vertices, all horizontal; max consecutive heading change 27.8 degrees.
+PedestrianAndYieldingModule Route B: 316 samples smoothed within road-safe footprints; 366 markers, zero off-road vertices, all horizontal; max consecutive heading change 29.5 degrees.
+PedestrianAndYieldingModule Route A: 251 samples smoothed within road-safe footprints; 331 markers, zero off-road vertices, all horizontal; max consecutive heading change 27.8 degrees.
+AdaptiveModule Route B: 316 samples smoothed within road-safe footprints; 366 markers, zero off-road vertices, all horizontal; max consecutive heading change 29.5 degrees.
+AdaptiveModule Route A: 251 samples smoothed within road-safe footprints; 331 markers, zero off-road vertices, all horizontal; max consecutive heading change 27.8 degrees.
+PASS: all eight guides checked; course/checkpoints/scenarios preserved.

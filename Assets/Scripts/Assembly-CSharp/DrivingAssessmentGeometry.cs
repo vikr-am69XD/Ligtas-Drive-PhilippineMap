@@ -1,0 +1,7 @@
+using UnityEngine;
+// Assessment and instruments share the same measured, horizontal speed.
+public static class DrivingAssessmentGeometry {
+public static float SpeedKph(PrometeoCarController car){if(!car)return 0;var body=car.GetComponent<Rigidbody>();if(!body)return 0;var v=body.linearVelocity;v.y=0;return v.magnitude*3.6f;}
+public static float FrontDistance(PrometeoCarController car,Vector3 line,Vector3 forward){float result=Vector3.Dot(car.transform.position-line,forward);foreach(var c in car.GetComponentsInChildren<Collider>()){if(!c.enabled||c.isTrigger)continue;var b=c.bounds;float extent=Mathf.Abs(forward.x)*b.extents.x+Mathf.Abs(forward.z)*b.extents.z;result=Mathf.Max(result,Vector3.Dot(b.center-line,forward)+extent);}return result;}
+public static bool PedestrianConflicts(Vector3 position,Vector3 velocity,Vector3 crossing,Vector3 forward){forward.y=0;forward.Normalize();var side=Vector3.Cross(Vector3.up,forward);float lateral=Vector3.Dot(position-crossing,side);if(Mathf.Abs(Vector3.Dot(position-crossing,forward))>2.5f)return false;if(Mathf.Abs(lateral)<=2f)return true;float toward=-Mathf.Sign(lateral)*Vector3.Dot(velocity,side);return toward>.05f&&(Mathf.Abs(lateral)-2f)/toward<=1f;}
+}

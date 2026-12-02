@@ -1,81 +1,10 @@
-using System.Collections.Generic;
-using UnityEngine;
-
-[RequireComponent(typeof(IntersectionStopPoint))]
-public class TrafficLightAssessment : MonoBehaviour
-{
-	private IntersectionStopPoint stop;
-
-	private readonly Dictionary<PrometeoCarController, bool> yellowStop = new Dictionary<PrometeoCarController, bool>();
-
-	private void OnEnable()
-	{
-		stop = GetComponent<IntersectionStopPoint>();
-		stop.SignalChanged += Changed;
-	}
-
-	private void OnDisable()
-	{
-		if ((bool)stop)
-		{
-			stop.SignalChanged -= Changed;
-		}
-		yellowStop.Clear();
-	}
-
-	private void OnTriggerEnter(Collider other)
-	{
-		Track(other);
-	}
-
-	private void OnTriggerStay(Collider other)
-	{
-		Track(other);
-	}
-
-	private void Track(Collider other)
-	{
-		PrometeoCarController componentInParent = other.GetComponentInParent<PrometeoCarController>();
-		if ((bool)componentInParent && !componentInParent.isNPC && !yellowStop.ContainsKey(componentInParent))
-		{
-			Rigidbody component = componentInParent.GetComponent<Rigidbody>();
-			yellowStop[componentInParent] = stop.signalState == IntersectionStopPoint.SignalState.Yellow && (bool)component && stop.ShouldStop(componentInParent.transform.position, component.linearVelocity);
-		}
-	}
-
-	private void Changed()
-	{
-		if (stop.signalState != IntersectionStopPoint.SignalState.Yellow)
-		{
-			return;
-		}
-		foreach (PrometeoCarController item in new List<PrometeoCarController>(yellowStop.Keys))
-		{
-			if (!item)
-			{
-				yellowStop.Remove(item);
-				continue;
-			}
-			Rigidbody component = item.GetComponent<Rigidbody>();
-			yellowStop[item] = (bool)component && stop.ShouldStop(item.transform.position, component.linearVelocity);
-		}
-	}
-
-	public bool MayCross(PrometeoCarController car)
-	{
-		if (stop.signalState == IntersectionStopPoint.SignalState.Red)
-		{
-			return false;
-		}
-		if (stop.signalState != IntersectionStopPoint.SignalState.Green && yellowStop.TryGetValue(car, out var value))
-		{
-			return !value;
-		}
-		return true;
-	}
-
-	public void Forget(PrometeoCarController car)
-	{
-		yellowStop.Remove(car);
-	}
+using System.Collections.Generic;using UnityEngine;
+[RequireComponent(typeof(IntersectionStopPoint))]public class TrafficLightAssessment:MonoBehaviour{
+IntersectionStopPoint stop;readonly Dictionary<PrometeoCarController,bool> yellowStop=new Dictionary<PrometeoCarController,bool>();readonly HashSet<PrometeoCarController> assessed=new HashSet<PrometeoCarController>();
+void OnEnable(){stop=GetComponent<IntersectionStopPoint>();stop.SignalChanged+=Changed;}void OnDisable(){if(stop)stop.SignalChanged-=Changed;yellowStop.Clear();assessed.Clear();}
+void OnTriggerEnter(Collider other){Track(other);}void OnTriggerStay(Collider other){Track(other);}void Track(Collider other){if(other.isTrigger)return;var car=other.GetComponentInParent<PrometeoCarController>();if(car&&!car.isNPC)AssessCrossing(car);}
+public bool MayCross(PrometeoCarController car){if(!stop)stop=GetComponent<IntersectionStopPoint>();if(stop.signalState==IntersectionStopPoint.SignalState.Red)return false;if(stop.signalState==IntersectionStopPoint.SignalState.Yellow){if(yellowStop.TryGetValue(car,out bool mustStop))return !mustStop;var body=car.GetComponent<Rigidbody>();return !body||!stop.ShouldStop(car.transform.position,body.linearVelocity);}return true;}
+public void AssessCrossing(PrometeoCarController car){if(!stop)stop=GetComponent<IntersectionStopPoint>();if(!car||car.isNPC||Time.timeScale<=0||SceneTransition.IsLoading)return;float front=DrivingAssessmentGeometry.FrontDistance(car,stop.StopLinePosition,stop.transform.forward);if(front<-3){assessed.Remove(car);}if(!yellowStop.ContainsKey(car)){var b=car.GetComponent<Rigidbody>();yellowStop[car]=stop.signalState==IntersectionStopPoint.SignalState.Yellow&&b&&stop.ShouldStop(car.transform.position,b.linearVelocity);}var body=car.GetComponent<Rigidbody>();if(front>.15f&&front<20&&!assessed.Contains(car)&&body&&Vector3.Dot(body.linearVelocity,stop.transform.forward)>.1f&&Vector3.Dot(car.transform.forward,stop.transform.forward)>.5f){bool passed=MayCross(car);assessed.Add(car);if(RuleBasedAI.Instance)RuleBasedAI.Instance.ReportTrafficLight(passed);}}
+void Changed(){if(stop.signalState!=IntersectionStopPoint.SignalState.Yellow)return;foreach(var car in new List<PrometeoCarController>(yellowStop.Keys)){if(!car){yellowStop.Remove(car);assessed.Remove(car);continue;}if(assessed.Contains(car))continue;var body=car.GetComponent<Rigidbody>();yellowStop[car]=body&&stop.ShouldStop(car.transform.position,body.linearVelocity);}}
+public void Forget(PrometeoCarController car){yellowStop.Remove(car);assessed.Remove(car);}
 }

@@ -1,85 +1,9 @@
-using System.Collections.Generic;
-using UnityEngine;
-
-public class CrosswalkYieldZone : MonoBehaviour
-{
-	public float maxYieldSpeed = 2f;
-
-	private readonly HashSet<Collider> pedestrians = new HashSet<Collider>();
-
-	private readonly HashSet<Collider> playerContacts = new HashSet<Collider>();
-
-	private PrometeoCarController player;
-
-	private bool sawPedestrian;
-
-	private bool scored;
-
-	private void OnTriggerEnter(Collider other)
-	{
-		if (other.GetComponentInParent<PedestrianWalker>() != null)
-		{
-			pedestrians.Add(other);
-			return;
-		}
-		PrometeoCarController componentInParent = other.GetComponentInParent<PrometeoCarController>();
-		if ((bool)componentInParent && !componentInParent.isNPC)
-		{
-			playerContacts.Add(other);
-			if (!(player != null))
-			{
-				player = componentInParent;
-				sawPedestrian = pedestrians.Count > 0;
-				scored = false;
-			}
-		}
-	}
-
-	private void Update()
-	{
-		pedestrians.RemoveWhere((Collider c) => !c || !c.gameObject.activeInHierarchy);
-		if ((bool)player && !scored && pedestrians.Count > 0)
-		{
-			sawPedestrian = true;
-			if (Mathf.Abs(player.carSpeed) > maxYieldSpeed)
-			{
-				Score(passed: false);
-			}
-		}
-	}
-
-	private void OnTriggerExit(Collider other)
-	{
-		pedestrians.Remove(other);
-		PrometeoCarController componentInParent = other.GetComponentInParent<PrometeoCarController>();
-		if (!componentInParent || componentInParent != player)
-		{
-			return;
-		}
-		playerContacts.Remove(other);
-		if (playerContacts.Count <= 0)
-		{
-			if (sawPedestrian && !scored)
-			{
-				Score(pedestrians.Count == 0);
-			}
-			player = null;
-		}
-	}
-
-	private void Score(bool passed)
-	{
-		scored = true;
-		if ((bool)RuleBasedAI.Instance)
-		{
-			RuleBasedAI.Instance.ReportCrosswalk(passed);
-		}
-	}
-
-	private void OnDisable()
-	{
-		pedestrians.Clear();
-		playerContacts.Clear();
-		player = null;
-	}
+using System.Collections.Generic;using UnityEngine;
+[RequireComponent(typeof(BoxCollider))]public class CrosswalkYieldZone:MonoBehaviour{
+public float maxYieldSpeed=2;readonly HashSet<Collider> pedestrians=new HashSet<Collider>();readonly HashSet<Collider> playerContacts=new HashSet<Collider>();PrometeoCarController player;bool sawPedestrian,scored;
+void OnTriggerEnter(Collider other){Track(other);}void OnTriggerStay(Collider other){Track(other);}void Track(Collider other){if(other.GetComponentInParent<PedestrianWalker>()){pedestrians.Add(other);return;}if(other.isTrigger)return;var car=other.GetComponentInParent<PrometeoCarController>();if(car&&!car.isNPC){playerContacts.Add(other);if(!player){player=car;sawPedestrian=scored=false;}}}
+public bool ConflictingPedestrian(){pedestrians.RemoveWhere(c=>!c||!c.enabled||!c.gameObject.activeInHierarchy);if(!player)return false;var centre=transform.TransformPoint(GetComponent<BoxCollider>().center);var crossing=player.transform.position;crossing+=player.transform.forward*Vector3.Dot(centre-crossing,player.transform.forward);foreach(var c in pedestrians){var walker=c.GetComponentInParent<PedestrianWalker>();if(walker&&DrivingAssessmentGeometry.PedestrianConflicts(walker.transform.position,walker.transform.forward*walker.walkSpeed,crossing,player.transform.forward))return true;}return false;}
+void Update(){if(!player||scored||Time.timeScale<=0)return;bool conflict=ConflictingPedestrian();sawPedestrian|=conflict;var centre=transform.TransformPoint(GetComponent<BoxCollider>().center);if(DrivingAssessmentGeometry.FrontDistance(player,centre-player.transform.forward*1.5f,player.transform.forward)>.15f){if(conflict&&DrivingAssessmentGeometry.SpeedKph(player)>maxYieldSpeed)Score(false);else if(!conflict&&sawPedestrian)Score(true);}}
+void OnTriggerExit(Collider other){pedestrians.Remove(other);if(!player||other.GetComponentInParent<PrometeoCarController>()!=player)return;playerContacts.Remove(other);if(playerContacts.Count==0){if(sawPedestrian&&!scored&&!ConflictingPedestrian())Score(true);player=null;}}
+void Score(bool passed){scored=true;if(RuleBasedAI.Instance)RuleBasedAI.Instance.ReportCrosswalk(passed);}void OnDisable(){pedestrians.Clear();playerContacts.Clear();player=null;sawPedestrian=scored=false;}
 }

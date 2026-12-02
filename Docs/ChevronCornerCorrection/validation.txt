@@ -1,0 +1,9 @@
+TutorialModule Route B: continuous 14m circular turn, road-safe car footprints, zero off-road arrow vertices, checkpoint coverage retained.
+TutorialModule Route A: continuous 14m circular turn, road-safe car footprints, zero off-road arrow vertices, checkpoint coverage retained.
+TrafficSignModule Route B: continuous 14m circular turn, road-safe car footprints, zero off-road arrow vertices, checkpoint coverage retained.
+TrafficSignModule Route A: continuous 14m circular turn, road-safe car footprints, zero off-road arrow vertices, checkpoint coverage retained.
+PedestrianAndYieldingModule Route B: continuous 14m circular turn, road-safe car footprints, zero off-road arrow vertices, checkpoint coverage retained.
+PedestrianAndYieldingModule Route A: continuous 14m circular turn, road-safe car footprints, zero off-road arrow vertices, checkpoint coverage retained.
+AdaptiveModule Route B: continuous 14m circular turn, road-safe car footprints, zero off-road arrow vertices, checkpoint coverage retained.
+AdaptiveModule Route A: continuous 14m circular turn, road-safe car footprints, zero off-road arrow vertices, checkpoint coverage retained.
+PASS

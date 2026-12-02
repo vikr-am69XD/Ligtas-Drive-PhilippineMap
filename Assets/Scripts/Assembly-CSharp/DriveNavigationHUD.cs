@@ -35,15 +35,15 @@ public class DriveNavigationHUD : MonoBehaviour {
  var routeRect=DriveUITheme.Rect("Upcoming route line",image,new Vector2(232,232),Vector2.zero);route=routeRect.gameObject.AddComponent<NavigationRouteGraphic>();route.hud=this;route.raycastTarget=false;
  PlayerMarker=DriveUITheme.Rect("Player position and heading",image,new Vector2(24,28),Vector2.zero);var marker=PlayerMarker.gameObject.AddComponent<NavigationPlayerGraphic>();marker.raycastTarget=false;
  routeLabel=DriveUITheme.Label("Route progress",MapPanel,"Keep right. Follow the chevrons",15,new Vector2(232,24),new Vector2(0,-130));routeLabel.alignment=TextAlignmentOptions.Center;
- SpeedPanel=DriveUITheme.Rect("Speedometer - top centre",transform,new Vector2(158,82),Vector2.zero);SpeedPanel.anchorMin=SpeedPanel.anchorMax=new Vector2(.5f,1);SpeedPanel.pivot=new Vector2(.5f,1);SpeedPanel.anchoredPosition=new Vector2(0,-16);DriveUITheme.Surface(SpeedPanel,DriveUITheme.Panel);
- SpeedText=DriveUITheme.Label("Speed",SpeedPanel,"0",40,new Vector2(130,49),new Vector2(0,11),true);SpeedText.alignment=TextAlignmentOptions.Center;
- var unit=DriveUITheme.Label("Unit",SpeedPanel,"km/h",15,new Vector2(130,22),new Vector2(0,-23));unit.alignment=TextAlignmentOptions.Center;unit.color=DriveUITheme.Muted;
+ SpeedPanel=DriveUITheme.Rect("Speedometer - top centre",transform,new Vector2(200,104),Vector2.zero);SpeedPanel.anchorMin=SpeedPanel.anchorMax=new Vector2(.5f,1);SpeedPanel.pivot=new Vector2(.5f,1);SpeedPanel.anchoredPosition=new Vector2(0,-16);DriveUITheme.Surface(SpeedPanel,DriveUITheme.Panel);
+ SpeedText=DriveUITheme.Label("Speed",SpeedPanel,"0",56,new Vector2(180,67),new Vector2(0,12),true);SpeedText.alignment=TextAlignmentOptions.Center;
+ var unit=DriveUITheme.Label("Unit",SpeedPanel,"km/h",17,new Vector2(180,24),new Vector2(0,-32));unit.alignment=TextAlignmentOptions.Center;unit.color=DriveUITheme.Muted;
  }
  void LateUpdate(){Refresh();}
  public void Refresh(){
  if(!player)return;
  HudCanvas.enabled=!SceneTransition.IsLoading&&(!TutorialManager.Instance||!TutorialManager.Instance.IsOpen)&&(!pause||!pause.IsPaused)&&(!RuleBasedAI.Instance||!RuleBasedAI.Instance.ResultsShown);
- speed=Mathf.Lerp(speed,Mathf.Abs(player.carSpeed),1-Mathf.Exp(-12*Time.unscaledDeltaTime));SpeedText.text=Mathf.RoundToInt(speed).ToString();
+ speed=DrivingAssessmentGeometry.SpeedKph(player);SpeedText.text=Mathf.RoundToInt(speed).ToString();
  float half=visibleMetres*.5f;MapCentre=new Vector2(Mathf.Clamp(player.transform.position.x,mapMinimum.x+half,mapMaximum.x-half),Mathf.Clamp(player.transform.position.z,mapMinimum.y+half,mapMaximum.y-half));
  var range=mapMaximum-mapMinimum;MapImage.uvRect=new Rect((MapCentre.x-half-mapMinimum.x)/range.x,(MapCentre.y-half-mapMinimum.y)/range.y,visibleMetres/range.x,visibleMetres/range.y);
  PlayerMarker.anchoredPosition=WorldToMap(player.transform.position);PlayerMarker.localRotation=Quaternion.Euler(0,0,-player.transform.eulerAngles.y);

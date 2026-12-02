@@ -86,7 +86,7 @@ public class IntersectionStopPoint : MonoBehaviour
 
 	private void OnTriggerEnter(Collider other)
 	{
-		if (other.GetComponentInParent<NPCCarController>() != null || other.GetComponentInParent<CarAIController>() != null)
+		if (other.GetComponentInParent<NPCCarController>() != null)
 		{
 			occupants.Add(other);
 		}

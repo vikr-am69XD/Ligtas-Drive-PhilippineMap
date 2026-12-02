@@ -1,0 +1,17 @@
+TutorialModule: 0 active ambient vehicles checked.
+TrafficSignModule: 0 active ambient vehicles checked.
+PedestrianAndYieldingModule Jeep - West to East: 0 unsafe full-vehicle samples; footprint 5.4x2; start=(-288.00, 0.14, -78.27)
+PedestrianAndYieldingModule Jeep - East to West: 0 unsafe full-vehicle samples; footprint 5.4x2; start=(-27.00, 0.14, -73.20)
+PedestrianAndYieldingModule Wandering Vehicle 1: 0 unsafe full-vehicle samples; footprint 4.6x1.9; start=(-56.10, 0.14, -100.00)
+PedestrianAndYieldingModule Wandering Vehicle 2: 0 unsafe full-vehicle samples; footprint 4.6x1.9; start=(-293.83, 0.14, -71.92)
+PedestrianAndYieldingModule Wandering Vehicle 3: 0 unsafe full-vehicle samples; footprint 4.6x1.9; start=(-294.13, 0.14, -269.55)
+PedestrianAndYieldingModule Wandering Vehicle 4: 0 unsafe full-vehicle samples; footprint 4.6x1.9; start=(-62.00, 0.14, -273.00)
+PedestrianAndYieldingModule: 6 active ambient vehicles checked.
+AdaptiveModule Jeep - West to East: 0 unsafe full-vehicle samples; footprint 5.4x2; start=(-288.00, 0.14, -78.27)
+AdaptiveModule Jeep - East to West: 0 unsafe full-vehicle samples; footprint 5.4x2; start=(-27.00, 0.14, -73.20)
+AdaptiveModule Wandering Vehicle 1: 0 unsafe full-vehicle samples; footprint 4.6x1.9; start=(-56.10, 0.14, -100.00)
+AdaptiveModule Wandering Vehicle 2: 0 unsafe full-vehicle samples; footprint 4.6x1.9; start=(-293.83, 0.14, -71.92)
+AdaptiveModule Wandering Vehicle 3: 0 unsafe full-vehicle samples; footprint 4.6x1.9; start=(-294.13, 0.14, -269.55)
+AdaptiveModule Wandering Vehicle 4: 0 unsafe full-vehicle samples; footprint 4.6x1.9; start=(-62.00, 0.14, -273.00)
+AdaptiveModule: 6 active ambient vehicles checked.
+PASS

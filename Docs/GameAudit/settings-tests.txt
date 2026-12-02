@@ -1,0 +1,1 @@
+PASS: sensitivity slider updates saved value and numeric display; reinitialization preserves selection; 0.25x–3x limits; identical mouse look at 15/30/60/144 FPS; yaw/pitch limits; dynamic engine volume preserved across settings scans; destroyed audio sources released. Original user preference restored after test.

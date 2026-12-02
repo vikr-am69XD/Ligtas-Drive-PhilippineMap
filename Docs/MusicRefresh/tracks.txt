@@ -1,0 +1,6 @@
+City Morning: original menu instrumental, 80 seconds, 96 BPM. Warm electric-piano chords, plucked counter-melody, bass and light percussion.
+Steady Streets: original level instrumental, 96 seconds, 80 BPM. A calmer, quieter arrangement for all four driving modules.
+
+Both tracks are synthesized from notes and generated percussion, with no external music samples or vocals. Note and room-reflection tails wrap around the loop boundary. Preview files are 24-second excerpts with fades; the in-game files are full repeating loops.
+
+The existing audio asset paths and GUIDs are retained, so all scene references and the Music volume setting stay connected. Original audio and importer settings are in Before. The new files use streamed Vorbis for playback.

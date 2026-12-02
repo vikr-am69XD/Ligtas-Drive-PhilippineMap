@@ -1,0 +1,26 @@
+[
+  {
+    "title": "City Morning",
+    "bpm": 96,
+    "bars": 32,
+    "seconds": 80.0,
+    "sample_rate": 32000,
+    "channels": 2,
+    "peak_dbfs": -2.615365505218506,
+    "rms_dbfs": -15.137537956237793,
+    "loop_join_step": 0.011155843734741211,
+    "events": 1480
+  },
+  {
+    "title": "Steady Streets",
+    "bpm": 80,
+    "bars": 32,
+    "seconds": 96.0,
+    "sample_rate": 32000,
+    "channels": 2,
+    "peak_dbfs": -9.897001266479492,
+    "rms_dbfs": -22.096817016601562,
+    "loop_join_step": 0.0008496418595314026,
+    "events": 996
+  }
+]

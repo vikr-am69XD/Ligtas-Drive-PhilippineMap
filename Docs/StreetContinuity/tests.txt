@@ -1,0 +1,16 @@
+PASS TutorialModule Route 0: full flat guide reaches every checkpoint and stays complete after progress jumps; no checkpoint-based cutoff.
+PASS TutorialModule Route 1: full flat guide reaches every checkpoint and stays complete after progress jumps; no checkpoint-based cutoff.
+PASS TutorialModule: shared skybox; parking surface/two parked cars; three player-only service gates; restored road coverage 15/35/55m beyond every gate; driver-height backdrop rays enclosed.
+PASS TrafficSignModule Route 0: full flat guide reaches every checkpoint and stays complete after progress jumps; no checkpoint-based cutoff.
+PASS TrafficSignModule Route 1: full flat guide reaches every checkpoint and stays complete after progress jumps; no checkpoint-based cutoff.
+PASS TrafficSignModule: shared skybox; parking surface/two parked cars; three player-only service gates; restored road coverage 15/35/55m beyond every gate; driver-height backdrop rays enclosed.
+PASS PedestrianAndYieldingModule Route 0: full flat guide reaches every checkpoint and stays complete after progress jumps; no checkpoint-based cutoff.
+PASS PedestrianAndYieldingModule Route 1: full flat guide reaches every checkpoint and stays complete after progress jumps; no checkpoint-based cutoff.
+PASS PedestrianAndYieldingModule: shared skybox; parking surface/two parked cars; three player-only service gates; restored road coverage 15/35/55m beyond every gate; driver-height backdrop rays enclosed.
+PASS AdaptiveModule Route 0: full flat guide reaches every checkpoint and stays complete after progress jumps; no checkpoint-based cutoff.
+PASS AdaptiveModule Route 1: full flat guide reaches every checkpoint and stays complete after progress jumps; no checkpoint-based cutoff.
+PASS AdaptiveModule: shared skybox; parking surface/two parked cars; three player-only service gates; restored road coverage 15/35/55m beyond every gate; driver-height backdrop rays enclosed.
+TutorialModule: PASS; restored parking cannot bypass the player-only service boundary; NPC road passage remains outside the divider.
+TrafficSignModule: PASS; restored parking cannot bypass the player-only service boundary; NPC road passage remains outside the divider.
+PedestrianAndYieldingModule: PASS; restored parking cannot bypass the player-only service boundary; NPC road passage remains outside the divider.
+AdaptiveModule: PASS; restored parking cannot bypass the player-only service boundary; NPC road passage remains outside the divider.

@@ -1,0 +1,10 @@
+TutorialModule: PASS; 6 original road/sidewalk/marking meshes extended beyond the three gates; enclosed private road backdrops, restored parking surface, shared daylight sky; route/scenario data unchanged and road/pedestrian route samples clear.
+TrafficSignModule: PASS; 6 original road/sidewalk/marking meshes extended beyond the three gates; enclosed private road backdrops, restored parking surface, shared daylight sky; route/scenario data unchanged and road/pedestrian route samples clear.
+PedestrianAndYieldingModule: PASS; 6 original road/sidewalk/marking meshes extended beyond the three gates; enclosed private road backdrops, restored parking surface, shared daylight sky; route/scenario data unchanged and road/pedestrian route samples clear.
+AdaptiveModule: PASS; 6 original road/sidewalk/marking meshes extended beyond the three gates; enclosed private road backdrops, restored parking surface, shared daylight sky; route/scenario data unchanged and road/pedestrian route samples clear.
+PASS completed
+TutorialModule: PASS; 6 original road/sidewalk/marking meshes extended beyond the three gates; enclosed private road backdrops, restored parking surface, shared daylight sky; route/scenario data unchanged and road/pedestrian route samples clear.
+TrafficSignModule: PASS; 6 original road/sidewalk/marking meshes extended beyond the three gates; enclosed private road backdrops, restored parking surface, shared daylight sky; route/scenario data unchanged and road/pedestrian route samples clear.
+PedestrianAndYieldingModule: PASS; 6 original road/sidewalk/marking meshes extended beyond the three gates; enclosed private road backdrops, restored parking surface, shared daylight sky; route/scenario data unchanged and road/pedestrian route samples clear.
+AdaptiveModule: PASS; 6 original road/sidewalk/marking meshes extended beyond the three gates; enclosed private road backdrops, restored parking surface, shared daylight sky; route/scenario data unchanged and road/pedestrian route samples clear.
+PASS completed

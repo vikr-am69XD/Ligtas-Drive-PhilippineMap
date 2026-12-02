@@ -1,0 +1,8 @@
+PASS TutorialModule route 0: checkpoint coverage, actual progress, 10m trailing despawn, complete future tail, pause, reverse, recovery teleport and reactivation.
+PASS TutorialModule route 1: checkpoint coverage, actual progress, 10m trailing despawn, complete future tail, pause, reverse, recovery teleport and reactivation.
+PASS TrafficSignModule route 0: checkpoint coverage, actual progress, 10m trailing despawn, complete future tail, pause, reverse, recovery teleport and reactivation.
+PASS TrafficSignModule route 1: checkpoint coverage, actual progress, 10m trailing despawn, complete future tail, pause, reverse, recovery teleport and reactivation.
+PASS PedestrianAndYieldingModule route 0: checkpoint coverage, actual progress, 10m trailing despawn, complete future tail, pause, reverse, recovery teleport and reactivation.
+PASS PedestrianAndYieldingModule route 1: checkpoint coverage, actual progress, 10m trailing despawn, complete future tail, pause, reverse, recovery teleport and reactivation.
+PASS AdaptiveModule route 0: checkpoint coverage, actual progress, 10m trailing despawn, complete future tail, pause, reverse, recovery teleport and reactivation.
+PASS AdaptiveModule route 1: checkpoint coverage, actual progress, 10m trailing despawn, complete future tail, pause, reverse, recovery teleport and reactivation.

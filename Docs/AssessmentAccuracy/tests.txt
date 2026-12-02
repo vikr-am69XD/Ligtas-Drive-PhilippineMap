@@ -1,0 +1,4 @@
+PASS TutorialModule: all stop zones; four signal approaches and six lens heads; pedestrian own-lane/cleared/despawn cases; speed tolerance, transient/sustained excess, measured HUD speed and larger layout.
+PASS TrafficSignModule: all stop zones; four signal approaches and six lens heads; pedestrian own-lane/cleared/despawn cases; speed tolerance, transient/sustained excess, measured HUD speed and larger layout.
+PASS PedestrianAndYieldingModule: all stop zones; four signal approaches and six lens heads; pedestrian own-lane/cleared/despawn cases; speed tolerance, transient/sustained excess, measured HUD speed and larger layout.
+PASS AdaptiveModule: all stop zones; four signal approaches and six lens heads; pedestrian own-lane/cleared/despawn cases; speed tolerance, transient/sustained excess, measured HUD speed and larger layout.

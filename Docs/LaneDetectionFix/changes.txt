@@ -1,0 +1,9 @@
+Fixed lane false positives across all modules.
+
+Cause: the old rule treated a narrow 1.25-metre distance from the navigation guide as the legal lane. This rejected lawful positions on wide roads.
+
+The rule now measures the current asphalt cross-section, determines its centre and accepts the full right-hand half for the vehicle's actual travel direction. The cyan chevrons continue to guide the course; their distance does not decide lane compliance. Legal travel in either direction on a two-way road is accepted. Junctions, turns and uncertain geometry do not issue speculative lane penalties. Existing correction time, speed threshold, one-penalty-per-departure behaviour and five-point deductions are retained. Road measurements are cached between nearby positions.
+
+Lane feedback is explicitly titled KEEP RIGHT and no longer tells players they must be exactly on the route guide.
+
+All four module regression tests passed, including legal positions over two metres from the guide, narrow district roads, actual oncoming-lane departures, opposite-direction lawful travel, genuine wrong-way driving, junctions, paused/stationary cases and prevention of repeat penalties within one departure. The existing score/severity tests also passed. No scene, route or assessment data was edited.

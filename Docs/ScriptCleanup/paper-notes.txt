@@ -1,0 +1,5 @@
+Retained: 81 gameplay/support C# files plus one AssemblyInfo.cs metadata file.
+Archived outside Assets: 14 unused legacy/debug scripts and 59 development/repair/test editor tools (73 total).
+For the paper, use scripts-for-paper.csv as the source inventory. Exclude Archived and AssemblyInfo.cs from the gameplay script appendix.
+An indirect dependency can be required even when it is not attached to a scene. Modules use different subsets of the retained scripts.
+To fully undo this cleanup, restore Archived/Assets to the project Assets folder and restore the changed scenes and support scripts from Before/Assets together. The original .meta files are included so references can be restored.

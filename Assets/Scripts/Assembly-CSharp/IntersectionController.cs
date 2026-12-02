@@ -58,39 +58,11 @@ public class IntersectionController : MonoBehaviour
 		}
 	}
 
-	private IEnumerator Cycle()
-	{
-		yield return new WaitForSeconds(Mathf.Max(0f, gap));
-		while (true)
-		{
-			foreach (IntersectionStopPoint point in stopScripts)
-			{
-				if (!(point == null) && point.isActiveAndEnabled)
-				{
-					point.SetSignal(IntersectionStopPoint.SignalState.Green);
-					yield return new WaitForSeconds(Mathf.Max(0.1f, wait));
-					point.SetSignal(IntersectionStopPoint.SignalState.Yellow);
-					yield return new WaitForSeconds(Mathf.Max(0f, yellowDuration));
-					point.SetSignal(IntersectionStopPoint.SignalState.Red);
-					yield return new WaitForSeconds(Mathf.Max(0f, gap));
-					while (crossing != null && crossing.Occupied)
-					{
-						yield return null;
-					}
-				}
-			}
-			if (pedestrianDuration > 0f)
-			{
-				PedestriansMayCross = true;
-				yield return new WaitForSeconds(pedestrianDuration);
-				PedestriansMayCross = false;
-				yield return new WaitForSeconds(Mathf.Max(0f, gap));
-				while (crossing != null && crossing.Occupied)
-				{
-					yield return null;
-				}
-			}
-			yield return null;
-		}
-	}
+private IEnumerator Cycle(){
+yield return new WaitForSeconds(Mathf.Max(0,gap));
+// Opposing approaches share a phase; perpendicular approaches remain red.
+var phases=new List<List<IntersectionStopPoint>>();foreach(var point in stopScripts){var phase=phases.Find(g=>Mathf.Abs(Vector3.Dot(g[0].transform.forward,point.transform.forward))>.95f);if(phase==null){phase=new List<IntersectionStopPoint>();phases.Add(phase);}phase.Add(point);}
+while(true){foreach(var phase in phases){foreach(var p in phase)if(p&&p.isActiveAndEnabled)p.SetSignal(IntersectionStopPoint.SignalState.Green);yield return new WaitForSeconds(Mathf.Max(.1f,wait));foreach(var p in phase)if(p&&p.isActiveAndEnabled)p.SetSignal(IntersectionStopPoint.SignalState.Yellow);yield return new WaitForSeconds(Mathf.Max(0,yellowDuration));foreach(var p in phase)if(p)p.SetSignal(IntersectionStopPoint.SignalState.Red);yield return new WaitForSeconds(Mathf.Max(0,gap));while(crossing&&crossing.Occupied)yield return null;}
+if(pedestrianDuration>0){PedestriansMayCross=true;yield return new WaitForSeconds(pedestrianDuration);PedestriansMayCross=false;yield return new WaitForSeconds(Mathf.Max(0,gap));while(crossing&&crossing.Occupied)yield return null;}yield return null;}
+}
 }

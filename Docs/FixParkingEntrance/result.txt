@@ -1,0 +1,5 @@
+TutorialModule: removed the wall intersecting the original white parked car and car-parts-shop forecourt; other screening and course data retained.
+TrafficSignModule: removed the wall intersecting the original white parked car and car-parts-shop forecourt; other screening and course data retained.
+PedestrianAndYieldingModule: removed the wall intersecting the original white parked car and car-parts-shop forecourt; other screening and course data retained.
+AdaptiveModule: removed the wall intersecting the original white parked car and car-parts-shop forecourt; other screening and course data retained.
+PASS completed; minimap refreshed, backups saved and original scene reopened.

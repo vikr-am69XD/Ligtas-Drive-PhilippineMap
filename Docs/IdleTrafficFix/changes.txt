@@ -1,0 +1,6 @@
+Cause: the east-to-west ambient jeep was spawned partly over the raised roadside strip at (-27, -71.8). Road-boundary checks correctly refused movement, leaving a visible idle jeep.
+Repair: west-to-east jeep centre z=-78.27; east-to-west centre z=-73.2. Both full 5.4m x 2m footprints are on asphalt for every sampled metre of the route in Adaptive and Pedestrian/Yielding.
+Recycling: waiting spawns are hidden and non-colliding; spawn resumes only when both the road footprint and obstacle checks pass. Completed trips count once. A vehicle stuck against invalid road geometry safely queues for recycling after ten seconds.
+Stop signs: ambient traffic checks the enabled sign's actual approach direction and stop line.
+Validation: four scenes audited; no orphaned actors after disabling yield encounters. Six ambient vehicles in each applicable module completed their routes during 240 simulated seconds using the actual signal cycle and intersection-occupancy clearance. Both jeeps repeated trips; no boundary freezes. Blocked spawn, collision restoration and invalid-road recovery passed.
+Tutorial and TrafficSign retain zero ambient vehicles. Parked loading-bay jeep remains intentionally parked outside the traffic lane.

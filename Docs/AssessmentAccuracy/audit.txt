@@ -1,0 +1,119 @@
+TutorialModule STOP North Approach - Right Lanes pos=(-55.85, 1.50, -48.86) fwd=(0.00, 0.00, -1.00) line=(-55.85, 1.50, -54.86)
+TutorialModule STOP East Approach - Right Lanes pos=(-24.60, 1.50, -72.27) fwd=(-1.00, 0.00, 0.00) line=(-30.60, 1.50, -72.27)
+TutorialModule STOP South Approach - Right Lanes pos=(-48.95, 1.50, -101.86) fwd=(0.00, 0.00, 1.00) line=(-48.95, 1.50, -95.86)
+TutorialModule STOP West Approach - Right Lanes pos=(-80.60, 1.50, -78.27) fwd=(1.00, 0.00, 0.00) line=(-74.60, 1.50, -78.27)
+TutorialModule CYCLE Reference Intersection Traffic Control wait=8 yellow=2 ped=8 stops=North Approach - Right Lanes,East Approach - Right Lanes,South Approach - Right Lanes,West Approach - Right Lanes
+TutorialModule HEAD North Traffic Light pos=(-60.93, 4.80, -61.00) fwd=(0.00, 0.00, 1.00) linked=North Approach - Right Lanes red=(-60.93, 5.08, -61.00) green=(-60.93, 4.51, -61.00)
+TutorialModule HEAD East Traffic Light pos=(-36.97, 4.80, -67.03) fwd=(0.00, 0.00, 1.00) linked=East Approach - Right Lanes red=(-36.97, 5.08, -67.03) green=(-36.97, 4.51, -67.03)
+TutorialModule HEAD South Traffic Light pos=(-44.00, 4.80, -89.00) fwd=(0.00, 0.00, 1.00) linked=South Approach - Right Lanes red=(-44.00, 5.08, -89.00) green=(-44.00, 4.51, -89.00)
+TutorialModule HEAD West Traffic Light pos=(-67.96, 4.80, -82.96) fwd=(0.00, 0.00, 1.00) linked=West Approach - Right Lanes red=(-67.96, 5.08, -82.96) green=(-67.96, 4.51, -82.96)
+TutorialModule HEAD East Overhead Traffic Light pos=(-37.25, 7.17, -79.16) fwd=(0.00, 0.00, 1.00) linked=West Approach - Right Lanes red=(-37.25, 7.46, -79.15) green=(-37.25, 6.89, -79.16)
+TutorialModule HEAD West Overhead Traffic Light pos=(-67.59, 7.17, -70.95) fwd=(0.00, 0.00, 1.00) linked=East Approach - Right Lanes red=(-67.59, 7.46, -70.95) green=(-67.59, 6.89, -70.95)
+TutorialModule STOPSIGN stopsignzone (1) pos=(-299.10, 0.00, -107.40) fwd=(0.00, 0.00, 1.00) bounds=Center: (-299.10, 0.00, -107.40), Extents: (0.00, 0.00, 0.00) duration=2
+TutorialModule STOPSIGN stopsignzone pos=(-299.10, 0.00, -185.34) fwd=(0.00, 0.00, 1.00) bounds=Center: (-299.10, 0.00, -185.34), Extents: (0.00, 0.00, 0.00) duration=2
+TutorialModule STOPSIGN stopsignzone (3) pos=(-261.35, 0.00, -243.19) fwd=(0.00, 0.00, 1.00) bounds=Center: (-261.35, 0.00, -243.19), Extents: (0.00, 0.00, 0.00) duration=2
+TutorialModule STOPSIGN stopsignzone (4) pos=(-254.59, 0.00, -107.44) fwd=(0.00, 0.00, 1.00) bounds=Center: (-254.59, 0.00, -107.44), Extents: (0.00, 0.00, 0.00) duration=2
+TutorialModule STOPSIGN stopsignzone (2) pos=(-55.80, 0.00, -248.90) fwd=(0.00, 0.00, 1.00) bounds=Center: (-55.80, 0.00, -248.90), Extents: (0.00, 0.00, 0.00) duration=2
+TutorialModule STOPSIGN Barangay corner stop pos=(-50.44, 0.13, 43.00) fwd=(0.00, 0.00, 1.00) bounds=Center: (-50.44, 0.13, 43.00), Extents: (0.00, 0.00, 0.00) duration=2
+TutorialModule STOPSIGN Minor road main-street stop pos=(72.20, 0.13, -50.00) fwd=(0.00, 0.00, -1.00) bounds=Center: (72.20, 0.13, -50.00), Extents: (0.00, 0.00, 0.00) duration=2
+TutorialModule CROSSWALK crosswalkYieldZone (1) bounds=Center: (-298.69, 0.12, -180.39), Extents: (0.00, 0.00, 0.00)
+TutorialModule ENCOUNTER School Crossing - Single Pedestrian start=(-62.10, 0.00, -173.14) end=(-50.10, 0.00, -173.14) conflict=(-56.10, 0.00, -173.14) line=(-56.10, 1.00, -169.14) dir=(0.00, 0.00, -1.00) stop=0.75 allExit=False actors=1
+TutorialModule ENCOUNTER West Crossing - Staggered Pedestrians start=(-305.00, 0.00, -180.39) end=(-293.00, 0.00, -180.39) conflict=(-299.00, 0.00, -180.39) line=(-299.00, 1.00, -184.39) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=False actors=2
+TutorialModule ENCOUNTER Inner Road Southbound Crossing start=(-267.35, 0.00, -180.39) end=(-255.35, 0.00, -180.39) conflict=(-261.35, 0.00, -180.39) line=(-261.35, 1.00, -176.39) dir=(0.00, 0.00, -1.00) stop=0.75 allExit=False actors=2
+TutorialModule ENCOUNTER Inner Road Northbound Crossing start=(-260.60, 0.00, -180.39) end=(-248.60, 0.00, -180.39) conflict=(-254.60, 0.00, -180.39) line=(-254.60, 1.00, -184.39) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=False actors=1
+TutorialModule ENCOUNTER Northbound School Crossing start=(-54.00, 0.00, -173.14) end=(-42.00, 0.00, -173.14) conflict=(-48.00, 0.00, -173.14) line=(-48.00, 1.00, -177.14) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=False actors=2
+TutorialModule ENCOUNTER School children crossing start=(103.00, 0.00, -112.00) end=(117.00, 0.00, -112.00) conflict=(108.20, 0.13, -112.00) line=(108.20, 0.13, -104.00) dir=(0.00, 0.00, -1.00) stop=0.75 allExit=True actors=2
+TutorialModule ENCOUNTER Jeepney stop pedestrians east start=(50.00, 0.00, -82.00) end=(50.00, 0.00, -69.00) conflict=(50.00, 0.13, -77.30) line=(43.00, 0.13, -77.30) dir=(1.00, 0.00, 0.00) stop=0.75 allExit=True actors=2
+TutorialModule ENCOUNTER Jeepney stop pedestrians west start=(50.00, 0.00, -69.00) end=(50.00, 0.00, -82.00) conflict=(50.00, 0.13, -73.70) line=(56.00, 0.13, -73.70) dir=(-1.00, 0.00, 0.00) stop=0.75 allExit=True actors=1
+TutorialModule ENCOUNTER Market shoppers crossing start=(14.00, 0.00, -118.00) end=(27.00, 0.00, -118.00) conflict=(21.80, 0.13, -118.00) line=(21.80, 0.13, -125.00) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=True actors=2
+TutorialModule ENCOUNTER Barangay pedestrian crossing start=(-59.00, 0.00, 12.00) end=(-45.00, 0.00, 12.00) conflict=(-50.44, 0.13, 12.00) line=(-50.44, 0.13, 5.00) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=True actors=1
+TrafficSignModule STOP North Approach - Right Lanes pos=(-55.85, 1.50, -48.86) fwd=(0.00, 0.00, -1.00) line=(-55.85, 1.50, -54.86)
+TrafficSignModule STOP East Approach - Right Lanes pos=(-24.60, 1.50, -72.27) fwd=(-1.00, 0.00, 0.00) line=(-30.60, 1.50, -72.27)
+TrafficSignModule STOP South Approach - Right Lanes pos=(-48.95, 1.50, -101.86) fwd=(0.00, 0.00, 1.00) line=(-48.95, 1.50, -95.86)
+TrafficSignModule STOP West Approach - Right Lanes pos=(-80.60, 1.50, -78.27) fwd=(1.00, 0.00, 0.00) line=(-74.60, 1.50, -78.27)
+TrafficSignModule CYCLE Reference Intersection Traffic Control wait=8 yellow=2 ped=8 stops=North Approach - Right Lanes,East Approach - Right Lanes,South Approach - Right Lanes,West Approach - Right Lanes
+TrafficSignModule HEAD North Traffic Light pos=(-60.93, 4.80, -61.00) fwd=(0.00, 0.00, 1.00) linked=North Approach - Right Lanes red=(-60.93, 5.08, -61.00) green=(-60.93, 4.51, -61.00)
+TrafficSignModule HEAD East Traffic Light pos=(-36.97, 4.80, -67.03) fwd=(0.00, 0.00, 1.00) linked=East Approach - Right Lanes red=(-36.97, 5.08, -67.03) green=(-36.97, 4.51, -67.03)
+TrafficSignModule HEAD South Traffic Light pos=(-44.00, 4.80, -89.00) fwd=(0.00, 0.00, 1.00) linked=South Approach - Right Lanes red=(-44.00, 5.08, -89.00) green=(-44.00, 4.51, -89.00)
+TrafficSignModule HEAD West Traffic Light pos=(-67.96, 4.80, -82.96) fwd=(0.00, 0.00, 1.00) linked=West Approach - Right Lanes red=(-67.96, 5.08, -82.96) green=(-67.96, 4.51, -82.96)
+TrafficSignModule HEAD East Overhead Traffic Light pos=(-37.25, 7.17, -79.16) fwd=(0.00, 0.00, 1.00) linked=West Approach - Right Lanes red=(-37.25, 7.46, -79.15) green=(-37.25, 6.89, -79.16)
+TrafficSignModule HEAD West Overhead Traffic Light pos=(-67.59, 7.17, -70.95) fwd=(0.00, 0.00, 1.00) linked=East Approach - Right Lanes red=(-67.59, 7.46, -70.95) green=(-67.59, 6.89, -70.95)
+TrafficSignModule STOPSIGN stopsignzone pos=(-299.10, 0.00, -185.34) fwd=(0.00, 0.00, 1.00) bounds=Center: (-299.10, 0.00, -185.34), Extents: (0.00, 0.00, 0.00) duration=2
+TrafficSignModule STOPSIGN stopsignzone (4) pos=(-254.59, 0.00, -107.44) fwd=(0.00, 0.00, 1.00) bounds=Center: (-254.59, 0.00, -107.44), Extents: (0.00, 0.00, 0.00) duration=2
+TrafficSignModule STOPSIGN stopsignzone (3) pos=(-261.35, 0.00, -243.19) fwd=(0.00, 0.00, 1.00) bounds=Center: (-261.35, 0.00, -243.19), Extents: (0.00, 0.00, 0.00) duration=2
+TrafficSignModule STOPSIGN stopsignzone (2) pos=(-55.80, 0.00, -248.90) fwd=(0.00, 0.00, 1.00) bounds=Center: (-55.80, 0.00, -248.90), Extents: (0.00, 0.00, 0.00) duration=2
+TrafficSignModule STOPSIGN stopsignzone (1) pos=(-299.10, 0.00, -107.40) fwd=(0.00, 0.00, 1.00) bounds=Center: (-299.10, 0.00, -107.40), Extents: (0.00, 0.00, 0.00) duration=2
+TrafficSignModule STOPSIGN Barangay corner stop pos=(-50.44, 0.13, 43.00) fwd=(0.00, 0.00, 1.00) bounds=Center: (-50.44, 0.13, 43.00), Extents: (0.00, 0.00, 0.00) duration=2
+TrafficSignModule STOPSIGN Minor road main-street stop pos=(72.20, 0.13, -50.00) fwd=(0.00, 0.00, -1.00) bounds=Center: (72.20, 0.13, -50.00), Extents: (0.00, 0.00, 0.00) duration=2
+TrafficSignModule ENCOUNTER School Crossing - Single Pedestrian start=(-62.10, 0.00, -173.14) end=(-50.10, 0.00, -173.14) conflict=(-56.10, 0.00, -173.14) line=(-56.10, 1.00, -169.14) dir=(0.00, 0.00, -1.00) stop=0.75 allExit=False actors=1
+TrafficSignModule ENCOUNTER West Crossing - Staggered Pedestrians start=(-305.00, 0.00, -180.39) end=(-293.00, 0.00, -180.39) conflict=(-299.00, 0.00, -180.39) line=(-299.00, 1.00, -184.39) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=False actors=2
+TrafficSignModule ENCOUNTER Inner Road Southbound Crossing start=(-267.35, 0.00, -180.39) end=(-255.35, 0.00, -180.39) conflict=(-261.35, 0.00, -180.39) line=(-261.35, 1.00, -176.39) dir=(0.00, 0.00, -1.00) stop=0.75 allExit=False actors=2
+TrafficSignModule ENCOUNTER Inner Road Northbound Crossing start=(-260.60, 0.00, -180.39) end=(-248.60, 0.00, -180.39) conflict=(-254.60, 0.00, -180.39) line=(-254.60, 1.00, -184.39) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=False actors=1
+TrafficSignModule ENCOUNTER Northbound School Crossing start=(-54.00, 0.00, -173.14) end=(-42.00, 0.00, -173.14) conflict=(-48.00, 0.00, -173.14) line=(-48.00, 1.00, -177.14) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=False actors=2
+TrafficSignModule ENCOUNTER School children crossing start=(103.00, 0.00, -112.00) end=(117.00, 0.00, -112.00) conflict=(108.20, 0.13, -112.00) line=(108.20, 0.13, -104.00) dir=(0.00, 0.00, -1.00) stop=0.75 allExit=True actors=2
+TrafficSignModule ENCOUNTER Jeepney stop pedestrians east start=(50.00, 0.00, -82.00) end=(50.00, 0.00, -69.00) conflict=(50.00, 0.13, -77.30) line=(43.00, 0.13, -77.30) dir=(1.00, 0.00, 0.00) stop=0.75 allExit=True actors=2
+TrafficSignModule ENCOUNTER Jeepney stop pedestrians west start=(50.00, 0.00, -69.00) end=(50.00, 0.00, -82.00) conflict=(50.00, 0.13, -73.70) line=(56.00, 0.13, -73.70) dir=(-1.00, 0.00, 0.00) stop=0.75 allExit=True actors=1
+TrafficSignModule ENCOUNTER Market shoppers crossing start=(14.00, 0.00, -118.00) end=(27.00, 0.00, -118.00) conflict=(21.80, 0.13, -118.00) line=(21.80, 0.13, -125.00) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=True actors=2
+TrafficSignModule ENCOUNTER Barangay pedestrian crossing start=(-59.00, 0.00, 12.00) end=(-45.00, 0.00, 12.00) conflict=(-50.44, 0.13, 12.00) line=(-50.44, 0.13, 5.00) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=True actors=1
+PedestrianAndYieldingModule STOP North Approach - Right Lanes pos=(-55.85, 1.50, -48.86) fwd=(0.00, 0.00, -1.00) line=(-55.85, 1.50, -54.86)
+PedestrianAndYieldingModule STOP East Approach - Right Lanes pos=(-24.60, 1.50, -72.27) fwd=(-1.00, 0.00, 0.00) line=(-30.60, 1.50, -72.27)
+PedestrianAndYieldingModule STOP South Approach - Right Lanes pos=(-48.95, 1.50, -101.86) fwd=(0.00, 0.00, 1.00) line=(-48.95, 1.50, -95.86)
+PedestrianAndYieldingModule STOP West Approach - Right Lanes pos=(-80.60, 1.50, -78.27) fwd=(1.00, 0.00, 0.00) line=(-74.60, 1.50, -78.27)
+PedestrianAndYieldingModule CYCLE Reference Intersection Traffic Control wait=8 yellow=2 ped=8 stops=North Approach - Right Lanes,East Approach - Right Lanes,South Approach - Right Lanes,West Approach - Right Lanes
+PedestrianAndYieldingModule HEAD North Traffic Light pos=(-60.93, 4.80, -61.00) fwd=(0.00, 0.00, 1.00) linked=North Approach - Right Lanes red=(-60.93, 5.08, -61.00) green=(-60.93, 4.51, -61.00)
+PedestrianAndYieldingModule HEAD East Traffic Light pos=(-36.97, 4.80, -67.03) fwd=(0.00, 0.00, 1.00) linked=East Approach - Right Lanes red=(-36.97, 5.08, -67.03) green=(-36.97, 4.51, -67.03)
+PedestrianAndYieldingModule HEAD South Traffic Light pos=(-44.00, 4.80, -89.00) fwd=(0.00, 0.00, 1.00) linked=South Approach - Right Lanes red=(-44.00, 5.08, -89.00) green=(-44.00, 4.51, -89.00)
+PedestrianAndYieldingModule HEAD West Traffic Light pos=(-67.96, 4.80, -82.96) fwd=(0.00, 0.00, 1.00) linked=West Approach - Right Lanes red=(-67.96, 5.08, -82.96) green=(-67.96, 4.51, -82.96)
+PedestrianAndYieldingModule HEAD East Overhead Traffic Light pos=(-37.25, 7.17, -79.16) fwd=(0.00, 0.00, 1.00) linked=West Approach - Right Lanes red=(-37.25, 7.46, -79.15) green=(-37.25, 6.89, -79.16)
+PedestrianAndYieldingModule HEAD West Overhead Traffic Light pos=(-67.59, 7.17, -70.95) fwd=(0.00, 0.00, 1.00) linked=East Approach - Right Lanes red=(-67.59, 7.46, -70.95) green=(-67.59, 6.89, -70.95)
+PedestrianAndYieldingModule STOPSIGN stopsignzone (2) pos=(-55.80, 0.00, -248.90) fwd=(0.00, 0.00, 1.00) bounds=Center: (-55.80, 0.00, -248.90), Extents: (0.00, 0.00, 0.00) duration=2
+PedestrianAndYieldingModule STOPSIGN stopsignzone pos=(-299.10, 0.00, -185.34) fwd=(0.00, 0.00, 1.00) bounds=Center: (-299.10, 0.00, -185.34), Extents: (0.00, 0.00, 0.00) duration=2
+PedestrianAndYieldingModule STOPSIGN stopsignzone (3) pos=(-261.35, 0.00, -243.19) fwd=(0.00, 0.00, 1.00) bounds=Center: (-261.35, 0.00, -243.19), Extents: (0.00, 0.00, 0.00) duration=2
+PedestrianAndYieldingModule STOPSIGN stopsignzone (4) pos=(-254.59, 0.00, -107.44) fwd=(0.00, 0.00, 1.00) bounds=Center: (-254.59, 0.00, -107.44), Extents: (0.00, 0.00, 0.00) duration=2
+PedestrianAndYieldingModule STOPSIGN stopsignzone (1) pos=(-299.10, 0.00, -107.40) fwd=(0.00, 0.00, 1.00) bounds=Center: (-299.10, 0.00, -107.40), Extents: (0.00, 0.00, 0.00) duration=2
+PedestrianAndYieldingModule STOPSIGN Barangay corner stop pos=(-50.44, 0.13, 43.00) fwd=(0.00, 0.00, 1.00) bounds=Center: (-50.44, 0.13, 43.00), Extents: (0.00, 0.00, 0.00) duration=2
+PedestrianAndYieldingModule STOPSIGN Minor road main-street stop pos=(72.20, 0.13, -50.00) fwd=(0.00, 0.00, -1.00) bounds=Center: (72.20, 0.13, -50.00), Extents: (0.00, 0.00, 0.00) duration=2
+PedestrianAndYieldingModule CROSSWALK crosswalkYieldZone bounds=Center: (-56.10, 0.12, -173.14), Extents: (0.00, 0.00, 0.00)
+PedestrianAndYieldingModule CROSSWALK crosswalkYieldZone (1) bounds=Center: (-254.22, 0.12, -180.39), Extents: (0.00, 0.00, 0.00)
+PedestrianAndYieldingModule ENCOUNTER School Crossing - Single Pedestrian start=(-62.10, 0.00, -173.14) end=(-50.10, 0.00, -173.14) conflict=(-56.10, 0.00, -173.14) line=(-56.10, 1.00, -169.14) dir=(0.00, 0.00, -1.00) stop=0.75 allExit=False actors=1
+PedestrianAndYieldingModule ENCOUNTER West Crossing - Staggered Pedestrians start=(-305.00, 0.00, -180.39) end=(-293.00, 0.00, -180.39) conflict=(-299.00, 0.00, -180.39) line=(-299.00, 1.00, -184.39) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=False actors=2
+PedestrianAndYieldingModule ENCOUNTER Inner Road Southbound Crossing start=(-267.35, 0.00, -180.39) end=(-255.35, 0.00, -180.39) conflict=(-261.35, 0.00, -180.39) line=(-261.35, 1.00, -176.39) dir=(0.00, 0.00, -1.00) stop=0.75 allExit=False actors=2
+PedestrianAndYieldingModule ENCOUNTER Inner Road Northbound Crossing start=(-260.60, 0.00, -180.39) end=(-248.60, 0.00, -180.39) conflict=(-254.60, 0.00, -180.39) line=(-254.60, 1.00, -184.39) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=False actors=1
+PedestrianAndYieldingModule ENCOUNTER Northbound School Crossing start=(-54.00, 0.00, -173.14) end=(-42.00, 0.00, -173.14) conflict=(-48.00, 0.00, -173.14) line=(-48.00, 1.00, -177.14) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=False actors=2
+PedestrianAndYieldingModule ENCOUNTER School children crossing start=(103.00, 0.00, -112.00) end=(117.00, 0.00, -112.00) conflict=(108.20, 0.13, -112.00) line=(108.20, 0.13, -104.00) dir=(0.00, 0.00, -1.00) stop=0.75 allExit=True actors=2
+PedestrianAndYieldingModule ENCOUNTER Jeepney stop pedestrians east start=(50.00, 0.00, -82.00) end=(50.00, 0.00, -69.00) conflict=(50.00, 0.13, -77.30) line=(43.00, 0.13, -77.30) dir=(1.00, 0.00, 0.00) stop=0.75 allExit=True actors=2
+PedestrianAndYieldingModule ENCOUNTER Jeepney stop pedestrians west start=(50.00, 0.00, -69.00) end=(50.00, 0.00, -82.00) conflict=(50.00, 0.13, -73.70) line=(56.00, 0.13, -73.70) dir=(-1.00, 0.00, 0.00) stop=0.75 allExit=True actors=1
+PedestrianAndYieldingModule ENCOUNTER Market shoppers crossing start=(14.00, 0.00, -118.00) end=(27.00, 0.00, -118.00) conflict=(21.80, 0.13, -118.00) line=(21.80, 0.13, -125.00) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=True actors=2
+PedestrianAndYieldingModule ENCOUNTER Barangay pedestrian crossing start=(-59.00, 0.00, 12.00) end=(-45.00, 0.00, 12.00) conflict=(-50.44, 0.13, 12.00) line=(-50.44, 0.13, 5.00) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=True actors=1
+AdaptiveModule STOP North Approach - Right Lanes pos=(-55.85, 1.50, -48.86) fwd=(0.00, 0.00, -1.00) line=(-55.85, 1.50, -54.86)
+AdaptiveModule STOP East Approach - Right Lanes pos=(-24.60, 1.50, -72.27) fwd=(-1.00, 0.00, 0.00) line=(-30.60, 1.50, -72.27)
+AdaptiveModule STOP South Approach - Right Lanes pos=(-48.95, 1.50, -101.86) fwd=(0.00, 0.00, 1.00) line=(-48.95, 1.50, -95.86)
+AdaptiveModule STOP West Approach - Right Lanes pos=(-80.60, 1.50, -78.27) fwd=(1.00, 0.00, 0.00) line=(-74.60, 1.50, -78.27)
+AdaptiveModule CYCLE Reference Intersection Traffic Control wait=8 yellow=2 ped=8 stops=North Approach - Right Lanes,East Approach - Right Lanes,South Approach - Right Lanes,West Approach - Right Lanes
+AdaptiveModule HEAD North Traffic Light pos=(-60.93, 4.80, -61.00) fwd=(0.00, 0.00, 1.00) linked=North Approach - Right Lanes red=(-60.93, 5.08, -61.00) green=(-60.93, 4.51, -61.00)
+AdaptiveModule HEAD East Traffic Light pos=(-36.97, 4.80, -67.03) fwd=(0.00, 0.00, 1.00) linked=East Approach - Right Lanes red=(-36.97, 5.08, -67.03) green=(-36.97, 4.51, -67.03)
+AdaptiveModule HEAD South Traffic Light pos=(-44.00, 4.80, -89.00) fwd=(0.00, 0.00, 1.00) linked=South Approach - Right Lanes red=(-44.00, 5.08, -89.00) green=(-44.00, 4.51, -89.00)
+AdaptiveModule HEAD West Traffic Light pos=(-67.96, 4.80, -82.96) fwd=(0.00, 0.00, 1.00) linked=West Approach - Right Lanes red=(-67.96, 5.08, -82.96) green=(-67.96, 4.51, -82.96)
+AdaptiveModule HEAD East Overhead Traffic Light pos=(-37.25, 7.17, -79.16) fwd=(0.00, 0.00, 1.00) linked=West Approach - Right Lanes red=(-37.25, 7.46, -79.15) green=(-37.25, 6.89, -79.16)
+AdaptiveModule HEAD West Overhead Traffic Light pos=(-67.59, 7.17, -70.95) fwd=(0.00, 0.00, 1.00) linked=East Approach - Right Lanes red=(-67.59, 7.46, -70.95) green=(-67.59, 6.89, -70.95)
+AdaptiveModule STOPSIGN stopsignzone pos=(-299.10, 0.00, -185.34) fwd=(0.00, 0.00, 1.00) bounds=Center: (-299.10, 0.00, -185.34), Extents: (0.00, 0.00, 0.00) duration=2
+AdaptiveModule STOPSIGN stopsignzone (4) pos=(-254.59, 0.00, -107.44) fwd=(0.00, 0.00, 1.00) bounds=Center: (-254.59, 0.00, -107.44), Extents: (0.00, 0.00, 0.00) duration=2
+AdaptiveModule STOPSIGN stopsignzone (3) pos=(-261.35, 0.00, -243.19) fwd=(0.00, 0.00, 1.00) bounds=Center: (-261.35, 0.00, -243.19), Extents: (0.00, 0.00, 0.00) duration=2
+AdaptiveModule STOPSIGN stopsignzone (2) pos=(-55.80, 0.00, -248.90) fwd=(0.00, 0.00, 1.00) bounds=Center: (-55.80, 0.00, -248.90), Extents: (0.00, 0.00, 0.00) duration=2
+AdaptiveModule STOPSIGN stopsignzone (1) pos=(-299.10, 0.00, -107.40) fwd=(0.00, 0.00, 1.00) bounds=Center: (-299.10, 0.00, -107.40), Extents: (0.00, 0.00, 0.00) duration=2
+AdaptiveModule STOPSIGN Barangay corner stop pos=(-50.44, 0.13, 43.00) fwd=(0.00, 0.00, 1.00) bounds=Center: (-50.44, 0.13, 43.00), Extents: (0.00, 0.00, 0.00) duration=2
+AdaptiveModule STOPSIGN Minor road main-street stop pos=(72.20, 0.13, -50.00) fwd=(0.00, 0.00, -1.00) bounds=Center: (72.20, 0.13, -50.00), Extents: (0.00, 0.00, 0.00) duration=2
+AdaptiveModule CROSSWALK crosswalkYieldZone bounds=Center: (-56.10, 0.12, -173.14), Extents: (0.00, 0.00, 0.00)
+AdaptiveModule CROSSWALK crosswalkYieldZone (1) bounds=Center: (-254.22, 0.12, -180.39), Extents: (0.00, 0.00, 0.00)
+AdaptiveModule CROSSWALK crosswalkYieldZone (1) bounds=Center: (-298.69, 0.12, -180.39), Extents: (0.00, 0.00, 0.00)
+AdaptiveModule CROSSWALK crosswalkYieldZone (2) bounds=Center: (-306.68, 0.12, -180.39), Extents: (0.00, 0.00, 0.00)
+AdaptiveModule ENCOUNTER School Crossing - Single Pedestrian start=(-62.10, 0.00, -173.14) end=(-50.10, 0.00, -173.14) conflict=(-56.10, 0.00, -173.14) line=(-56.10, 1.00, -169.14) dir=(0.00, 0.00, -1.00) stop=0.75 allExit=False actors=1
+AdaptiveModule ENCOUNTER West Crossing - Staggered Pedestrians start=(-305.00, 0.00, -180.39) end=(-293.00, 0.00, -180.39) conflict=(-299.00, 0.00, -180.39) line=(-299.00, 1.00, -184.39) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=False actors=2
+AdaptiveModule ENCOUNTER Inner Road Southbound Crossing start=(-267.35, 0.00, -180.39) end=(-255.35, 0.00, -180.39) conflict=(-261.35, 0.00, -180.39) line=(-261.35, 1.00, -176.39) dir=(0.00, 0.00, -1.00) stop=0.75 allExit=False actors=2
+AdaptiveModule ENCOUNTER Inner Road Northbound Crossing start=(-260.60, 0.00, -180.39) end=(-248.60, 0.00, -180.39) conflict=(-254.60, 0.00, -180.39) line=(-254.60, 1.00, -184.39) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=False actors=1
+AdaptiveModule ENCOUNTER Northbound School Crossing start=(-54.00, 0.00, -173.14) end=(-42.00, 0.00, -173.14) conflict=(-48.00, 0.00, -173.14) line=(-48.00, 1.00, -177.14) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=False actors=2
+AdaptiveModule ENCOUNTER School children crossing start=(103.00, 0.00, -112.00) end=(117.00, 0.00, -112.00) conflict=(108.20, 0.13, -112.00) line=(108.20, 0.13, -104.00) dir=(0.00, 0.00, -1.00) stop=0.75 allExit=True actors=2
+AdaptiveModule ENCOUNTER Jeepney stop pedestrians east start=(50.00, 0.00, -82.00) end=(50.00, 0.00, -69.00) conflict=(50.00, 0.13, -77.30) line=(43.00, 0.13, -77.30) dir=(1.00, 0.00, 0.00) stop=0.75 allExit=True actors=2
+AdaptiveModule ENCOUNTER Jeepney stop pedestrians west start=(50.00, 0.00, -69.00) end=(50.00, 0.00, -82.00) conflict=(50.00, 0.13, -73.70) line=(56.00, 0.13, -73.70) dir=(-1.00, 0.00, 0.00) stop=0.75 allExit=True actors=1
+AdaptiveModule ENCOUNTER Market shoppers crossing start=(14.00, 0.00, -118.00) end=(27.00, 0.00, -118.00) conflict=(21.80, 0.13, -118.00) line=(21.80, 0.13, -125.00) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=True actors=2
+AdaptiveModule ENCOUNTER Barangay pedestrian crossing start=(-59.00, 0.00, 12.00) end=(-45.00, 0.00, 12.00) conflict=(-50.44, 0.13, 12.00) line=(-50.44, 0.13, 5.00) dir=(0.00, 0.00, 1.00) stop=0.75 allExit=True actors=1

@@ -1,0 +1,80 @@
+VEHICLE Jeep - West to East at=(-288.00, 0.14, -79.20) first=(-288.00, 0.14, -79.20) last=(-27.00, 0.14, -79.20) n=2 repeat=True delay=0
+VEHICLE Jeep - East to West at=(-27.00, 0.14, -71.80) first=(-27.00, 0.14, -71.80) last=(-288.00, 0.14, -71.80) n=2 repeat=True delay=1.4
+VEHICLE Wandering Vehicle 1 at=(-56.10, 0.14, -100.00) first=(-56.10, 0.14, -100.00) last=(-56.10, 0.14, -100.00) n=54 repeat=False delay=2.8
+VEHICLE Wandering Vehicle 2 at=(-293.83, 0.14, -71.92) first=(-293.83, 0.14, -71.92) last=(-293.83, 0.14, -71.92) n=54 repeat=False delay=4.2
+VEHICLE Wandering Vehicle 3 at=(-294.13, 0.14, -269.55) first=(-294.13, 0.14, -269.55) last=(-294.13, 0.14, -269.55) n=54 repeat=False delay=5.6
+VEHICLE Wandering Vehicle 4 at=(-62.00, 0.14, -273.00) first=(-62.00, 0.14, -273.00) last=(-62.00, 0.14, -273.00) n=54 repeat=False delay=7
+INTERSECTION Intersection Clearance Area bounds=Center: (-52.40, 1.50, -75.36), Extents: (17.50, 2.00, 16.00)
+PARKED Parked jeepney in loading bay at=(36.00, 0.15, -82.50)
+t=10 Jeep - West to East pos=(-252.61, 0.14, -79.20) speed=24.00 idx=1 obstacle=False boundary=False signal=False sign=False trips=0
+t=10 Jeep - East to West pos=(-27.00, 0.14, -71.80) speed=0.00 idx=1 obstacle=False boundary=True signal=True sign=False trips=0
+t=10 Wandering Vehicle 1 pos=(-56.10, 0.14, -109.20) speed=9.07 idx=1 obstacle=False boundary=False signal=False sign=False trips=0
+t=10 Wandering Vehicle 2 pos=(-304.05, 0.14, -78.69) speed=15.72 idx=7 obstacle=False boundary=False signal=False sign=False trips=0
+t=10 Wandering Vehicle 3 pos=(-298.99, 0.14, -261.80) speed=15.26 idx=12 obstacle=False boundary=False signal=False sign=False trips=0
+t=10 Wandering Vehicle 4 pos=(-60.38, 0.14, -272.89) speed=3.78 idx=1 obstacle=False boundary=False signal=False sign=False trips=0
+t=20 Jeep - West to East pos=(-185.95, 0.14, -79.20) speed=24.00 idx=1 obstacle=False boundary=False signal=False sign=False trips=0
+t=20 Jeep - East to West pos=(-27.00, 0.14, -71.80) speed=0.00 idx=1 obstacle=False boundary=True signal=True sign=False trips=0
+t=20 Wandering Vehicle 1 pos=(-56.10, 0.14, -152.07) speed=21.67 idx=1 obstacle=False boundary=False signal=False sign=False trips=0
+t=20 Wandering Vehicle 2 pos=(-306.00, 0.14, -144.60) speed=28.00 idx=12 obstacle=False boundary=False signal=False sign=False trips=0
+t=20 Wandering Vehicle 3 pos=(-298.99, 0.14, -186.61) speed=3.52 idx=12 obstacle=False boundary=False signal=False sign=True trips=0
+t=20 Wandering Vehicle 4 pos=(-48.00, 0.14, -249.09) speed=17.54 idx=13 obstacle=False boundary=False signal=False sign=False trips=0
+t=30 Jeep - West to East pos=(-119.28, 0.14, -79.20) speed=24.00 idx=1 obstacle=False boundary=False signal=False sign=False trips=0
+t=30 Jeep - East to West pos=(-27.00, 0.14, -71.80) speed=0.00 idx=1 obstacle=False boundary=True signal=True sign=False trips=0
+t=30 Wandering Vehicle 1 pos=(-56.10, 0.14, -220.34) speed=25.00 idx=1 obstacle=False boundary=False signal=False sign=False trips=0
+t=30 Wandering Vehicle 2 pos=(-306.00, 0.14, -222.38) speed=28.00 idx=12 obstacle=False boundary=False signal=False sign=False trips=0
+t=30 Wandering Vehicle 3 pos=(-299.00, 0.14, -144.66) speed=36.40 idx=12 obstacle=False boundary=False signal=False sign=False trips=0
+t=30 Wandering Vehicle 4 pos=(-48.00, 0.14, -185.67) speed=25.00 idx=13 obstacle=False boundary=False signal=False sign=False trips=0
+t=40 Jeep - West to East pos=(-77.93, 0.14, -79.20) speed=0.00 idx=1 obstacle=False boundary=False signal=True sign=False trips=0
+t=40 Jeep - East to West pos=(-27.00, 0.14, -71.80) speed=0.00 idx=1 obstacle=False boundary=True signal=True sign=False trips=0
+t=40 Wandering Vehicle 1 pos=(-56.10, 0.14, -249.26) speed=3.91 idx=1 obstacle=False boundary=False signal=False sign=False trips=0
+t=40 Wandering Vehicle 2 pos=(-295.17, 0.14, -272.61) speed=16.50 idx=23 obstacle=False boundary=False signal=False sign=False trips=0
+t=40 Wandering Vehicle 3 pos=(-299.00, 0.14, -103.27) speed=13.61 idx=12 obstacle=False boundary=False signal=False sign=False trips=0
+t=40 Wandering Vehicle 4 pos=(-48.00, 0.14, -116.23) speed=25.00 idx=13 obstacle=False boundary=False signal=True sign=False trips=0
+t=50 Jeep - West to East pos=(-77.93, 0.14, -79.20) speed=0.00 idx=1 obstacle=False boundary=False signal=True sign=False trips=0
+t=50 Jeep - East to West pos=(-27.00, 0.14, -71.80) speed=0.00 idx=1 obstacle=False boundary=True signal=True sign=False trips=0
+t=50 Wandering Vehicle 1 pos=(-61.83, 0.14, -269.59) speed=10.58 idx=14 obstacle=False boundary=False signal=False sign=False trips=0
+t=50 Wandering Vehicle 2 pos=(-225.42, 0.14, -273.00) speed=28.00 idx=25 obstacle=False boundary=False signal=False sign=False trips=0
+t=50 Wandering Vehicle 3 pos=(-289.44, 0.14, -79.20) speed=17.06 idx=25 obstacle=False boundary=False signal=False sign=False trips=0
+t=50 Wandering Vehicle 4 pos=(-48.00, 0.14, -98.83) speed=0.00 idx=14 obstacle=False boundary=False signal=True sign=False trips=0
+t=60 Jeep - West to East pos=(-77.93, 0.14, -79.20) speed=0.00 idx=1 obstacle=False boundary=False signal=True sign=False trips=0
+t=60 Jeep - East to West pos=(-27.00, 0.14, -71.80) speed=0.00 idx=1 obstacle=False boundary=True signal=True sign=False trips=0
+t=60 Wandering Vehicle 1 pos=(-108.89, 0.14, -269.59) speed=23.18 idx=14 obstacle=False boundary=False signal=False sign=False trips=0
+t=60 Wandering Vehicle 2 pos=(-147.64, 0.14, -273.00) speed=28.00 idx=25 obstacle=False boundary=False signal=False sign=False trips=0
+t=60 Wandering Vehicle 3 pos=(-198.37, 0.14, -79.20) speed=36.40 idx=25 obstacle=False boundary=False signal=False sign=False trips=0
+t=60 Wandering Vehicle 4 pos=(-48.00, 0.14, -98.83) speed=0.00 idx=14 obstacle=False boundary=False signal=True sign=False trips=0
+t=70 Jeep - West to East pos=(-77.93, 0.14, -79.20) speed=0.00 idx=1 obstacle=False boundary=False signal=True sign=False trips=0
+t=70 Jeep - East to West pos=(-27.00, 0.14, -71.80) speed=0.00 idx=1 obstacle=False boundary=True signal=True sign=False trips=0
+t=70 Wandering Vehicle 1 pos=(-178.00, 0.14, -269.60) speed=25.00 idx=14 obstacle=False boundary=False signal=False sign=False trips=0
+t=70 Wandering Vehicle 2 pos=(-72.04, 0.14, -273.00) speed=16.50 idx=25 obstacle=False boundary=False signal=False sign=False trips=0
+t=70 Wandering Vehicle 3 pos=(-97.53, 0.14, -79.20) speed=32.20 idx=25 obstacle=True boundary=False signal=True sign=False trips=0
+t=70 Wandering Vehicle 4 pos=(-48.00, 0.14, -98.83) speed=0.00 idx=14 obstacle=False boundary=False signal=True sign=False trips=0
+t=80 Jeep - West to East pos=(-77.93, 0.14, -79.20) speed=0.00 idx=1 obstacle=False boundary=False signal=True sign=False trips=0
+t=80 Jeep - East to West pos=(-27.00, 0.14, -71.80) speed=0.00 idx=1 obstacle=False boundary=True signal=True sign=False trips=0
+t=80 Wandering Vehicle 1 pos=(-247.44, 0.14, -269.60) speed=25.00 idx=14 obstacle=False boundary=False signal=False sign=False trips=0
+t=80 Wandering Vehicle 2 pos=(-48.00, 0.14, -241.03) speed=25.22 idx=38 obstacle=False boundary=False signal=False sign=False trips=0
+t=80 Wandering Vehicle 3 pos=(-85.18, 0.14, -79.20) speed=0.00 idx=25 obstacle=True boundary=False signal=True sign=False trips=0
+t=80 Wandering Vehicle 4 pos=(-48.00, 0.14, -98.83) speed=0.00 idx=14 obstacle=False boundary=False signal=True sign=False trips=0
+t=90 Jeep - West to East pos=(-77.93, 0.14, -79.20) speed=0.00 idx=1 obstacle=False boundary=False signal=True sign=False trips=0
+t=90 Jeep - East to West pos=(-27.00, 0.14, -71.80) speed=0.00 idx=1 obstacle=False boundary=True signal=True sign=False trips=0
+t=90 Wandering Vehicle 1 pos=(-295.20, 0.14, -269.28) speed=9.60 idx=17 obstacle=False boundary=False signal=False sign=False trips=0
+t=90 Wandering Vehicle 2 pos=(-48.00, 0.14, -163.64) speed=28.00 idx=38 obstacle=False boundary=False signal=False sign=False trips=0
+t=90 Wandering Vehicle 3 pos=(-85.18, 0.14, -79.20) speed=0.00 idx=25 obstacle=True boundary=False signal=True sign=False trips=0
+t=90 Wandering Vehicle 4 pos=(-48.00, 0.14, -98.83) speed=0.00 idx=14 obstacle=False boundary=False signal=True sign=False trips=0
+t=100 Jeep - West to East pos=(-77.93, 0.14, -79.20) speed=0.00 idx=1 obstacle=False boundary=False signal=True sign=False trips=0
+t=100 Jeep - East to West pos=(-27.00, 0.14, -71.80) speed=0.00 idx=1 obstacle=False boundary=True signal=True sign=False trips=0
+t=100 Wandering Vehicle 1 pos=(-298.99, 0.14, -232.79) speed=19.75 idx=27 obstacle=False boundary=False signal=False sign=False trips=0
+t=100 Wandering Vehicle 2 pos=(-48.00, 0.14, -107.96) speed=0.89 idx=39 obstacle=True boundary=False signal=True sign=False trips=0
+t=100 Wandering Vehicle 3 pos=(-85.18, 0.14, -79.20) speed=0.00 idx=25 obstacle=True boundary=False signal=True sign=False trips=0
+t=100 Wandering Vehicle 4 pos=(-48.00, 0.14, -98.83) speed=0.00 idx=14 obstacle=False boundary=False signal=True sign=False trips=0
+t=110 Jeep - West to East pos=(-77.93, 0.14, -79.20) speed=0.00 idx=1 obstacle=False boundary=False signal=True sign=False trips=0
+t=110 Jeep - East to West pos=(-27.00, 0.14, -71.80) speed=0.00 idx=1 obstacle=False boundary=True signal=True sign=False trips=0
+t=110 Wandering Vehicle 1 pos=(-298.99, 0.14, -186.69) speed=0.00 idx=27 obstacle=False boundary=False signal=False sign=True trips=0
+t=110 Wandering Vehicle 2 pos=(-48.00, 0.14, -107.68) speed=0.00 idx=39 obstacle=True boundary=False signal=True sign=False trips=0
+t=110 Wandering Vehicle 3 pos=(-85.18, 0.14, -79.20) speed=0.00 idx=25 obstacle=True boundary=False signal=True sign=False trips=0
+t=110 Wandering Vehicle 4 pos=(-48.00, 0.14, -98.83) speed=0.00 idx=14 obstacle=False boundary=False signal=True sign=False trips=0
+t=120 Jeep - West to East pos=(-77.93, 0.14, -79.20) speed=0.00 idx=1 obstacle=False boundary=False signal=True sign=False trips=0
+t=120 Jeep - East to West pos=(-27.00, 0.14, -71.80) speed=0.00 idx=1 obstacle=False boundary=True signal=True sign=False trips=0
+t=120 Wandering Vehicle 1 pos=(-298.99, 0.14, -169.01) speed=12.60 idx=27 obstacle=False boundary=False signal=False sign=False trips=0
+t=120 Wandering Vehicle 2 pos=(-48.00, 0.14, -107.68) speed=0.00 idx=39 obstacle=True boundary=False signal=True sign=False trips=0
+t=120 Wandering Vehicle 3 pos=(-85.18, 0.14, -79.20) speed=0.00 idx=25 obstacle=True boundary=False signal=True sign=False trips=0
+t=120 Wandering Vehicle 4 pos=(-48.00, 0.14, -98.83) speed=0.00 idx=14 obstacle=False boundary=False signal=True sign=False trips=0

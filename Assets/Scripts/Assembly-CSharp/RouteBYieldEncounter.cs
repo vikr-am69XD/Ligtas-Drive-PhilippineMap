@@ -146,7 +146,7 @@ public class RouteBYieldEncounter : MonoBehaviour
 			Triggered = true;
 			if (feedback != null)
 			{
-				feedback.ShowMessage(SignalOnlyPractice ? ("Use your " + requiredSignal.ToString().ToLower() + " signal before turning.") : ((skill == DrivingSkill.Crosswalk) ? "Stop. Wait for everyone to cross." : "Stop. Let the cars pass first."), Color.yellow);
+				feedback.ShowMessage(SignalOnlyPractice ? ("Use your " + requiredSignal.ToString().ToLower() + " signal before turning.") : ((skill == DrivingSkill.Crosswalk) ? "Stop for people in your lane. Go when clear." : "Stop. Let the cars pass first."), Color.yellow);
 			}
 		}
 	}
@@ -175,6 +175,7 @@ public class RouteBYieldEncounter : MonoBehaviour
 			{
 				continue;
 			}
+            if(skill==DrivingSkill.Crosswalk && started[i] && !rigidbody.gameObject.activeInHierarchy){finished[i]=true;continue;}
 			if (elapsed < (float)i * headway)
 			{
 				trafficCleared = false;
@@ -241,8 +242,9 @@ public class RouteBYieldEncounter : MonoBehaviour
 			rigidbody.MovePosition(trafficStart + normalized * travelled[i]);
 			rigidbody.MoveRotation(rotation);
 		}
-		if(waitUntilAllActorsExit&&finished!=null)foreach(bool done in finished)if(!done){trafficCleared=false;break;}
-		TrafficCleared = trafficCleared;
+		if(skill!=DrivingSkill.Crosswalk&&waitUntilAllActorsExit&&finished!=null)foreach(bool done in finished)if(!done){trafficCleared=false;break;}
+		if(skill==DrivingSkill.Crosswalk){trafficCleared=true;for(int i=0;i<priorityCars.Count;i++){var actor=priorityCars[i];if(!actor||!started[i]||finished[i]||!actor.gameObject.activeInHierarchy)continue;if(DrivingAssessmentGeometry.PedestrianConflicts(actor.position,normalized*trafficSpeed,conflictPoint,activationDirection)){trafficCleared=false;break;}}}
+        TrafficCleared = trafficCleared;
 		if (player == null || scored)
 		{
 			return;
@@ -251,11 +253,11 @@ public class RouteBYieldEncounter : MonoBehaviour
 		{
 			stoppedTime += Time.fixedDeltaTime;
 		}
-		if (!(Vector3.Dot(player.transform.position - decisionLine, base.transform.forward) > 0f))
+		if (!(skill==DrivingSkill.Crosswalk ? DrivingAssessmentGeometry.FrontDistance(player,conflictPoint-activationDirection.normalized*1.5f,activationDirection.normalized)>.15f : Vector3.Dot(player.transform.position-decisionLine,base.transform.forward)>0f))
 		{
 			return;
 		}
-		bool flag = (Passed = TrafficCleared && stoppedTime >= requiredStopTime);
+		bool flag = (Passed = TrafficCleared && (skill==DrivingSkill.Crosswalk || stoppedTime >= requiredStopTime));
 		scored = true;
 		if (RuleBasedAI.Instance != null)
 		{

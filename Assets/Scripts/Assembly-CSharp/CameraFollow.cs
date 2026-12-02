@@ -76,13 +76,16 @@ public class CameraFollow : MonoBehaviour
 				ApplyPose();
 				return;
 			}
-			float num = Input.GetAxis("Mouse X") * mouseSensitivity * Time.deltaTime;
-			float num2 = Input.GetAxis("Mouse Y") * mouseSensitivity * Time.deltaTime;
-			currentYaw += num;
-			currentPitch -= num2;
-			currentYaw = Mathf.Clamp(currentYaw, 0f - maxYaw, maxYaw);
-			currentPitch = Mathf.Clamp(currentPitch, 0f - maxPitch, maxPitch);
+			ApplyLookDelta(new Vector2(Input.GetAxisRaw("Mouse X"), Input.GetAxisRaw("Mouse Y")));
 			ApplyPose();
 		}
 	}
+	public void ApplyLookDelta(Vector2 movement)
+	{
+		// Mouse axes already contain frame movement. Do not multiply by frame time.
+		float scale = mouseSensitivity / 60f * GameSettings.LookSensitivity;
+		currentYaw = Mathf.Clamp(currentYaw + movement.x * scale, -maxYaw, maxYaw);
+		currentPitch = Mathf.Clamp(currentPitch - movement.y * scale, -maxPitch, maxPitch);
+	}
+
 }

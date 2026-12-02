@@ -1,0 +1,8 @@
+Main Menu.ogg: PASS; 80 seconds, stereo, streamed Vorbis.
+InGame.ogg: PASS; 96 seconds, stereo, streamed Vorbis.
+mainMenu: PASS; correct replacement music, looping, play-on-awake and Music-slider control.
+TutorialModule: PASS; correct replacement music, looping, play-on-awake and Music-slider control.
+TrafficSignModule: PASS; correct replacement music, looping, play-on-awake and Music-slider control.
+PedestrianAndYieldingModule: PASS; correct replacement music, looping, play-on-awake and Music-slider control.
+AdaptiveModule: PASS; correct replacement music, looping, play-on-awake and Music-slider control.
+PASS completed; no scene edits.

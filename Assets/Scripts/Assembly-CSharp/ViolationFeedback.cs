@@ -33,7 +33,7 @@ public class ViolationFeedback : MonoBehaviour
         string message=skill==DrivingSkill.StopSign?"Stop fully. Look both ways.":skill==DrivingSkill.TrafficLight?"Stop at the red light.":skill==DrivingSkill.Crosswalk?"Let people cross first.":skill==DrivingSkill.TrafficYield?"Let the other car pass.":skill==DrivingSkill.SchoolZone?"Slow down. Follow the posted limit.":"Use Q / E before turning.";
         Get().Present((int)skill,message,severity,false);
     }
-    public static void ReportLane(bool wrongWay)=>Get().Present(7,wrongWay?"Wrong way. Return to the right lane safely.":"Keep to the right lane. Follow the flat cyan line.",wrongWay?Severity.Serious:Severity.Moderate,false);
+    public static void ReportLane(bool wrongWay)=>Get().Present(7,wrongWay?"Wrong way. Return to the right lane safely.":"Keep to the right side of the road.",wrongWay?Severity.Serious:Severity.Moderate,false);
     public static void ReportCollision(int kind)=>Get().Present(kind==0?3:6,kind==0?"Person hit. Stop for people.":kind==1?"Car hit. Leave more space.":"Crash. Keep clear of obstacles.",Severity.Serious,true);
     void Awake(){if(Instance&&Instance!=this){Destroy(gameObject);return;}Instance=this;Build();}
     void OnDestroy(){if(Instance==this)Instance=null;}
@@ -50,7 +50,7 @@ public class ViolationFeedback : MonoBehaviour
         canvas=gameObject.AddComponent<Canvas>();canvas.renderMode=RenderMode.ScreenSpaceOverlay;canvas.sortingOrder=9000;
         var scaler=gameObject.AddComponent<CanvasScaler>();scaler.uiScaleMode=CanvasScaler.ScaleMode.ScaleWithScreenSize;scaler.referenceResolution=new Vector2(1920,1080);scaler.screenMatchMode=CanvasScaler.ScreenMatchMode.Expand;gameObject.AddComponent<GraphicRaycaster>();
         var edge=Rect("Severity border",transform,Vector2.zero,Vector2.zero);edge.anchorMin=Vector2.zero;edge.anchorMax=Vector2.one;edge.offsetMin=edge.offsetMax=Vector2.zero;border=edge.gameObject.AddComponent<ViolationBorder>();border.raycastTarget=false;border.color=Color.clear;
-        counter=DriveUITheme.Label("Mistake count",transform,"",22,new Vector2(480,40),Vector2.zero,true);counter.rectTransform.anchorMin=counter.rectTransform.anchorMax=new Vector2(.5f,1);counter.rectTransform.anchoredPosition=new Vector2(0,-125);counter.alignment=TextAlignmentOptions.Center;
+        counter=DriveUITheme.Label("Mistake count",transform,"",22,new Vector2(480,40),Vector2.zero,true);counter.rectTransform.anchorMin=counter.rectTransform.anchorMax=new Vector2(.5f,1);counter.rectTransform.anchoredPosition=new Vector2(0,-150);counter.alignment=TextAlignmentOptions.Center;
         card=Rect("Violation card",transform,new Vector2(600,210),new Vector2(0,240));DriveUITheme.Surface(card,DriveUITheme.Panel);
         var icon=Rect("Road rule symbol",card,new Vector2(82,82),new Vector2(-230,20));symbol=icon.gameObject.AddComponent<ViolationSymbol>();symbol.raycastTarget=false;
         title=DriveUITheme.Label("Title",card,"",30,new Vector2(420,55),new Vector2(45,48),true);
@@ -66,7 +66,7 @@ public class ViolationFeedback : MonoBehaviour
         Count++;RiskPoints+=UrbanViolationPolicy.Weight(severity);LevelFailed=!Practice&&Count>=Mathf.Max(1,violationLimit);
         counter.text=(Practice?"Practice mistakes: "+Count:"Violations: "+Count+" / "+violationLimit)+"  |  Risk points: "+RiskPoints;
         Color color=severity==Severity.Minor?new Color(1,.85f,.12f):severity==Severity.Moderate?new Color(1,.45f,.05f):new Color(1,.12f,.1f);
-        symbol.kind=rule;symbol.color=color;symbol.SetVerticesDirty();title.color=color;title.text=LevelFailed?"RESTART REQUIRED":severity==Severity.Minor?"CAUTION":severity==Severity.Moderate?"ROAD RULE MISSED":"DANGER";
+        symbol.kind=rule;symbol.color=color;symbol.SetVerticesDirty();title.color=color;title.text=LevelFailed?"RESTART REQUIRED":rule==7?"KEEP RIGHT":severity==Severity.Minor?"CAUTION":severity==Severity.Moderate?"ROAD RULE MISSED":"DANGER";
         detail.text=LevelFailed?"Violation limit reached. Try the level again.":message;card.gameObject.SetActive(true);
         continueButton.SetActive(pause&&!LevelFailed);restartButton.SetActive(LevelFailed);menuButton.SetActive(LevelFailed);
         if(hide!=null)StopCoroutine(hide);
@@ -130,4 +130,5 @@ public class ViolationSymbol : MaskableGraphic
         else {for(int i=0;i<8;i++){float a=(i+.5f)*Mathf.PI/4,b=(i+1.5f)*Mathf.PI/4;Line(v,new Vector2(Mathf.Cos(a),Mathf.Sin(a))*.42f,new Vector2(Mathf.Cos(b),Mathf.Sin(b))*.42f,.07f);}Box(v,-.04f,-.08f,.08f,.35f);Circle(v,new Vector2(0,-.23f),.05f);}
     }
 }
+
 

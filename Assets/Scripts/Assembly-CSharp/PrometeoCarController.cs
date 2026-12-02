@@ -261,7 +261,7 @@ public class PrometeoCarController : MonoBehaviour
 
 	private void Update()
 	{
-		carSpeed = carRigidbody.linearVelocity.magnitude * 3.6f;
+		carSpeed = DrivingAssessmentGeometry.SpeedKph(this);
 		smoothedSpeed = Mathf.Lerp(smoothedSpeed, carSpeed, Time.deltaTime * 10f);
 		localVelocityX = base.transform.InverseTransformDirection(carRigidbody.linearVelocity).x;
 		localVelocityZ = base.transform.InverseTransformDirection(carRigidbody.linearVelocity).z;

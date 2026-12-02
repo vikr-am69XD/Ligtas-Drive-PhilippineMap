@@ -1,0 +1,4 @@
+using System;using System.IO;using UnityEditor;using UnityEngine;
+[InitializeOnLoad]public static class BuildingTextureImportCheck{
+static BuildingTextureImportCheck(){EditorApplication.delayCall+=Check;}
+static void Check(){const string flag="Temp/BuildingTextureImportCheck.txt";if(!File.Exists(flag))return;try{var report="";foreach(var line in File.ReadAllLines("Docs/BuildingTextureRepair/mapping.tsv")){var p=line.Split('\t');var material=AssetDatabase.LoadAssetAtPath<Material>("Assets/Material/"+p[0]+".mat");var texture=AssetDatabase.LoadAssetAtPath<Texture2D>(p[1]);if(!material||!texture||material.GetTexture("_BaseMap")!=texture)throw new Exception("Incorrect import: "+p[0]);report+="PASS "+p[0]+": "+texture.width+"x"+texture.height+" correctly linked.\n";}File.WriteAllText("Docs/BuildingTextureRepair/main-project-import.txt",report);}catch(Exception e){File.WriteAllText("Docs/BuildingTextureRepair/main-project-import.txt","FAIL "+e);}File.Delete(flag);}}

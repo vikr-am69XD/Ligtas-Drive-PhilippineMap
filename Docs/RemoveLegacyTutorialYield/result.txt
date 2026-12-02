@@ -1,0 +1,3 @@
+PASS: removed NPCTrigger, NPC CAR (5), CarPath1, DangerZone (1), playerYieldZone, playerYieldZone (2).
+Current course signature unchanged; 15 modern encounters, six paced tutorial lessons and 137 checkpoints preserved. No remaining legacy NPCActivationTrigger or VehicleYieldZone. No missing current assessment/actor references.
+Only TutorialModule changed; original scene is backed up.

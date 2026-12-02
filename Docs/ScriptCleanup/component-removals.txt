@@ -1,0 +1,32 @@
+PASS Assets/Scenes/mainMenu.unity: 0 obsolete components removed; geometry, colliders and checkpoints preserved.
+Assets/Scenes/TutorialModule.unity | playerCar (1)/left side mirror | InteractableTask
+Assets/Scenes/TutorialModule.unity | playerCar (1)/right-mirror(1) | InteractableTask
+Assets/Scenes/TutorialModule.unity | playerCar (1)/SeatbeltInteract | InteractableTask
+Assets/Scenes/TutorialModule.unity | playerCar (1)/DRIVE_HANDBRAKE | InteractableTask
+Assets/Scenes/TutorialModule.unity | last_road | AutoMeshSetup
+PASS Assets/Scenes/TutorialModule.unity: 5 obsolete components removed; geometry, colliders and checkpoints preserved.
+Assets/Scenes/TrafficSignModule.unity | playerCar (1)/left side mirror | InteractableTask
+Assets/Scenes/TrafficSignModule.unity | playerCar (1)/right-mirror(1) | InteractableTask
+Assets/Scenes/TrafficSignModule.unity | playerCar (1)/SeatbeltInteract | InteractableTask
+Assets/Scenes/TrafficSignModule.unity | playerCar (1)/DRIVE_HANDBRAKE | InteractableTask
+Assets/Scenes/TrafficSignModule.unity | last_road | AutoMeshSetup
+PASS Assets/Scenes/TrafficSignModule.unity: 5 obsolete components removed; geometry, colliders and checkpoints preserved.
+Assets/Scenes/PedestrianAndYieldingModule.unity | playerCar (1)/left side mirror | InteractableTask
+Assets/Scenes/PedestrianAndYieldingModule.unity | playerCar (1)/right-mirror(1) | InteractableTask
+Assets/Scenes/PedestrianAndYieldingModule.unity | playerCar (1)/SeatbeltInteract | InteractableTask
+Assets/Scenes/PedestrianAndYieldingModule.unity | playerCar (1)/DRIVE_HANDBRAKE | InteractableTask
+Assets/Scenes/PedestrianAndYieldingModule.unity | last_road | AutoMeshSetup
+PASS Assets/Scenes/PedestrianAndYieldingModule.unity: 5 obsolete components removed; geometry, colliders and checkpoints preserved.
+Assets/Scenes/AdaptiveModule.unity | LevelDirector | MockDataInjector
+Assets/Scenes/AdaptiveModule.unity | playerCar (1)/left side mirror | InteractableTask
+Assets/Scenes/AdaptiveModule.unity | playerCar (1)/right-mirror(1) | InteractableTask
+Assets/Scenes/AdaptiveModule.unity | playerCar (1)/SeatbeltInteract | InteractableTask
+Assets/Scenes/AdaptiveModule.unity | playerCar (1)/DRIVE_HANDBRAKE | InteractableTask
+Assets/Scenes/AdaptiveModule.unity | last_road | AutoMeshSetup
+PASS Assets/Scenes/AdaptiveModule.unity: 6 obsolete components removed; geometry, colliders and checkpoints preserved.
+Assets/_Recovery/0.unity | playerCar (1)/left side mirror | InteractableTask
+Assets/_Recovery/0.unity | playerCar (1)/right-mirror(1) | InteractableTask
+Assets/_Recovery/0.unity | playerCar (1)/SeatbeltInteract | InteractableTask
+Assets/_Recovery/0.unity | playerCar (1)/DRIVE_HANDBRAKE | InteractableTask
+Assets/_Recovery/0.unity | last_road | AutoMeshSetup
+PASS Assets/_Recovery/0.unity: 5 obsolete components removed; geometry, colliders and checkpoints preserved.

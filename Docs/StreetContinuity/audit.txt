@@ -1,0 +1,114 @@
+body | Light Road Traffic | Center: (-288.00, 1.26, -79.20), Extents: (2.70, 0.92, 1.07) | Assets/Mesh/body_0.asset
+seat | Light Road Traffic | Center: (-287.48, 1.16, -79.20), Extents: (0.45, 0.41, 0.75) | Assets/Mesh/seat.asset
+wheel_back left | Light Road Traffic | Center: (-289.34, 0.51, -78.37), Extents: (0.37, 0.37, 0.15) | Assets/Mesh/wheel_back left.asset
+wheel_back right | Light Road Traffic | Center: (-289.33, 0.51, -80.03), Extents: (0.37, 0.37, 0.15) | Assets/Mesh/wheel_back right.asset
+wheel_front left | Light Road Traffic | Center: (-286.05, 0.51, -78.37), Extents: (0.37, 0.37, 0.15) | Assets/Mesh/wheel_front left.asset
+wheel_front right | Light Road Traffic | Center: (-286.05, 0.51, -80.03), Extents: (0.37, 0.37, 0.15) | Assets/Mesh/wheel_front right.asset
+compact_car_1993 | Light Road Traffic | Center: (-293.83, 0.89, -71.92), Extents: (2.28, 0.59, 1.26) | Assets/Mesh/compact_car_1993.asset
+compact_car_1993_wheel_back_left | Light Road Traffic | Center: (-292.51, 0.42, -72.34), Extents: (0.30, 0.28, 0.15) | Assets/Mesh/compact_car_1993_wheel_back_left.asset
+compact_car_1993_wheel_back_right | Light Road Traffic | Center: (-292.77, 0.42, -71.03), Extents: (0.30, 0.28, 0.15) | Assets/Mesh/compact_car_1993_wheel_back_right.asset
+compact_car_1993_wheel_front_left | Light Road Traffic | Center: (-295.14, 0.42, -72.86), Extents: (0.30, 0.28, 0.15) | Assets/Mesh/compact_car_1993_wheel_front_left.asset
+compact_car_1993_wheel_front_right | Light Road Traffic | Center: (-295.40, 0.42, -71.55), Extents: (0.30, 0.28, 0.15) | Assets/Mesh/compact_car_1993_wheel_front_right.asset
+airy | Light Road Traffic | Center: (-294.49, 1.00, -72.00), Extents: (0.03, 0.06, 0.13) | Assets/Mesh/airy.asset
+Belt | Light Road Traffic | Center: (-293.71, 0.84, -72.24), Extents: (0.19, 0.18, 0.25) | Assets/Mesh/Belt.asset
+bilog | Light Road Traffic | Center: (-294.34, 0.82, -72.00), Extents: (0.06, 0.03, 0.12) | Assets/Mesh/bilog.asset
+Cube | Light Road Traffic | Center: (-293.98, 0.60, -72.08), Extents: (0.15, 0.06, 0.04) | Assets/Mesh/Cube.asset
+DRIVE_BRAKE | Light Road Traffic | Center: (-294.58, 0.62, -72.41), Extents: (0.18, 0.08, 0.07) | Assets/Mesh/DRIVE_BRAKE.asset
+DRIVE_GAS | Light Road Traffic | Center: (-294.60, 0.62, -72.29), Extents: (0.17, 0.07, 0.06) | Assets/Mesh/DRIVE_GAS.asset
+DRIVE_HANDBRAKE | Light Road Traffic | Center: (-294.06, 0.74, -71.94), Extents: (0.00, 0.00, 0.00) | Assets/Mesh/DRIVE_HANDBRAKE_0.asset
+Glass_3 | Light Road Traffic | Center: (-292.31, 1.24, -71.64), Extents: (0.49, 0.13, 0.62) | Assets/Mesh/Glass_3.asset
+Glass_4 | Light Road Traffic | Center: (-293.97, 1.20, -72.60), Extents: (0.51, 0.16, 0.18) | Assets/Mesh/Glass_4.asset
+Glass_4.001 | Light Road Traffic | Center: (-294.25, 1.20, -71.34), Extents: (0.52, 0.17, 0.18) | Assets/Mesh/Glass_4.001.asset
+Glass_5 | Light Road Traffic | Center: (-293.10, 1.22, -72.45), Extents: (0.40, 0.16, 0.16) | Assets/Mesh/Glass_5.asset
+Glass_5.001 | Light Road Traffic | Center: (-293.34, 1.24, -71.17), Extents: (0.40, 0.16, 0.16) | Assets/Mesh/Glass_5.001.asset
+Glass_6 | Light Road Traffic | Center: (-294.49, 1.21, -72.04), Extents: (0.51, 0.18, 0.76) | Assets/Mesh/Glass_6.asset
+Glass_6.001 | Light Road Traffic | Center: (-292.60, 1.21, -72.37), Extents: (0.28, 0.11, 0.12) | Assets/Mesh/Glass_6.001.asset
+Glass_6.002 | Light Road Traffic | Center: (-292.82, 1.22, -71.07), Extents: (0.28, 0.11, 0.12) | Assets/Mesh/Glass_6.002.asset
+LIGHT_FRONT.001 | Light Road Traffic | Center: (-293.83, 0.89, -71.92), Extents: (2.43, 0.59, 1.34) | Assets/Mesh/LIGHT_FRONT.001.asset
+Plane.001 | Light Road Traffic | Center: (-293.85, 0.57, -71.74), Extents: (0.05, 0.13, 0.02) | Assets/Mesh/Plane.001.asset
+Plane.002 | Light Road Traffic | Center: (-294.69, 1.03, -71.26), Extents: (0.09, 0.01, 0.07) | Assets/Mesh/Plane.002.asset
+Plane.003 | Light Road Traffic | Center: (-294.54, 1.11, -71.17), Extents: (0.10, 0.07, 0.11) | Assets/Mesh/Plane.003.asset
+Plane.004 | Light Road Traffic | Center: (-294.60, 1.11, -71.19), Extents: (0.17, 0.08, 0.15) | Assets/Mesh/Plane.004.asset
+Plane.025 | Light Road Traffic | Center: (-294.40, 1.03, -72.82), Extents: (0.09, 0.01, 0.07) | Assets/Mesh/Plane.025.asset
+Plane.027 | Light Road Traffic | Center: (-294.28, 1.11, -72.87), Extents: (0.16, 0.08, 0.13) | Assets/Mesh/Plane.027.asset
+Plane.028 | Light Road Traffic | Center: (-294.23, 1.11, -72.88), Extents: (0.09, 0.07, 0.10) | Assets/Mesh/Plane.028.asset
+Plane.071 | Light Road Traffic | Center: (-293.80, 0.56, -72.02), Extents: (0.05, 0.13, 0.02) | Assets/Mesh/Plane.071.asset
+radio | Light Road Traffic | Center: (-294.38, 0.91, -72.00), Extents: (0.03, 0.05, 0.12) | Assets/Mesh/radio.asset
+rearview_mir | Light Road Traffic | Center: (-294.17, 1.33, -71.92), Extents: (0.08, 0.05, 0.12) | Assets/Mesh/rearview_mir.asset
+rearview_mir_glass | Light Road Traffic | Center: (-294.13, 1.32, -71.93), Extents: (0.05, 0.03, 0.11) | Assets/Mesh/rearview_mir_glass.asset
+solo | Light Road Traffic | Center: (-294.38, 0.99, -72.63), Extents: (0.01, 0.05, 0.07) | Assets/Mesh/solo.asset
+solo.001 | Light Road Traffic | Center: (-294.56, 0.99, -71.43), Extents: (0.02, 0.05, 0.07) | Assets/Mesh/solo.001.asset
+speed | Light Road Traffic | Center: (-294.40, 1.01, -72.38), Extents: (0.03, 0.07, 0.14) | Assets/Mesh/speed.asset
+Cube.001 | Light Road Traffic | Center: (-294.08, 0.72, -71.94), Extents: (0.06, 0.01, 0.04) | Assets/Mesh/Cube.001_0.asset
+Cylinder | Light Road Traffic | Center: (-294.11, 0.73, -71.97), Extents: (0.01, 0.01, 0.01) | Assets/Mesh/Cylinder.asset
+Cylinder.001 | Light Road Traffic | Center: (-294.08, 0.72, -71.96), Extents: (0.01, 0.01, 0.01) | Assets/Mesh/Cylinder.001.asset
+Cylinder.002 | Light Road Traffic | Center: (-294.07, 0.72, -71.96), Extents: (0.01, 0.01, 0.01) | Assets/Mesh/Cylinder.002.asset
+Cylinder.003 | Light Road Traffic | Center: (-294.05, 0.72, -71.96), Extents: (0.01, 0.01, 0.01) | Assets/Mesh/Cylinder.003.asset
+Cylinder.004 | Light Road Traffic | Center: (-294.04, 0.72, -71.95), Extents: (0.01, 0.01, 0.01) | Assets/Mesh/Cylinder.004.asset
+Cylinder.005 | Light Road Traffic | Center: (-294.05, 0.77, -71.94), Extents: (0.02, 0.05, 0.02) | Assets/Mesh/Cylinder.005.asset
+Text | Light Road Traffic | Center: (-294.11, 0.73, -71.97), Extents: (0.00, 0.00, 0.00) | Assets/Mesh/Text_0.asset
+Text.001 | Light Road Traffic | Center: (-294.08, 0.73, -71.96), Extents: (0.00, 0.00, 0.00) | Assets/Mesh/Text.001_0.asset
+Text.002 | Light Road Traffic | Center: (-294.07, 0.73, -71.96), Extents: (0.00, 0.00, 0.00) | Assets/Mesh/Text.002_0.asset
+Text.003 | Light Road Traffic | Center: (-294.05, 0.73, -71.96), Extents: (0.00, 0.00, 0.00) | Assets/Mesh/Text.003_0.asset
+Text.004 | Light Road Traffic | Center: (-294.04, 0.73, -71.95), Extents: (0.00, 0.00, 0.00) | Assets/Mesh/Text.004_0.asset
+WHEEL_FL | Light Road Traffic | Center: (-295.09, 0.49, -72.92), Extents: (0.36, 0.34, 0.18) | Assets/Mesh/WHEEL_FL.asset
+WHEEL_FR | Light Road Traffic | Center: (-295.39, 0.48, -71.41), Extents: (0.36, 0.35, 0.18) | Assets/Mesh/WHEEL_FR.asset
+WHEEL_RL | Light Road Traffic | Center: (-292.44, 0.49, -72.46), Extents: (0.36, 0.34, 0.18) | Assets/Mesh/WHEEL_RL.asset
+WHEEL_RR | Light Road Traffic | Center: (-292.75, 0.48, -70.93), Extents: (0.36, 0.34, 0.18) | Assets/Mesh/WHEEL_RR.asset
+Cube.002 | Light Road Traffic | Center: (-294.20, 0.96, -72.32), Extents: (0.13, 0.19, 0.21) | Assets/Mesh/Cube.002_0.asset
+AA - Preset 001 - White line.027 | map changes | Center: (-300.33, 0.37, -60.57), Extents: (14.57, 0.01, 3.62) | Assets/Mesh/AA - Preset 001 - White line.027_0.asset
+AA_-_Preset_001_-_Crossing.067 | last_road | Center: (-324.10, -0.11, -72.27), Extents: (2.00, 0.25, 3.67) | Assets/Mesh/AA_-_Preset_001_-_Crossing.067.asset
+AA_-_Preset_001_-_Crossing.068 | last_road | Center: (-324.10, -0.11, -78.27), Extents: (2.00, 0.25, 3.67) | Assets/Mesh/AA_-_Preset_001_-_Crossing.068.asset
+AA_-_Preset_001_-_Crossing.069 | last_road | Center: (-299.10, -0.11, -101.01), Extents: (3.67, 0.25, 2.00) | Assets/Mesh/AA_-_Preset_001_-_Crossing.069.asset
+AA_-_Preset_001_-_Crossing.072 | last_road | Center: (-305.95, -0.11, -100.97), Extents: (3.67, 0.25, 2.00) | Assets/Mesh/AA_-_Preset_001_-_Crossing.072.asset
+AA_-_Preset_001_-_Crossing.088 | last_road | Center: (-490.10, -0.11, -72.27), Extents: (2.00, 0.25, 3.67) | Assets/Mesh/AA_-_Preset_001_-_Crossing.088.asset
+AA_-_Preset_001_-_Crossing.089 | last_road | Center: (-490.10, -0.11, -78.27), Extents: (2.00, 0.25, 3.67) | Assets/Mesh/AA_-_Preset_001_-_Crossing.089.asset
+AA_-_Preset_001_-_Crossing.092 | last_road | Center: (-520.10, -0.11, -72.27), Extents: (2.00, 0.25, 3.67) | Assets/Mesh/AA_-_Preset_001_-_Crossing.092.asset
+AA_-_Preset_001_-_Crossing.093 | last_road | Center: (-520.10, -0.11, -78.27), Extents: (2.00, 0.25, 3.67) | Assets/Mesh/AA_-_Preset_001_-_Crossing.093.asset
+AA_-_Preset_001_-_Curve.532 | last_road | Center: (-302.40, 0.12, -175.09), Extents: (0.09, 0.01, 70.51) | Assets/Urban Expansion/Retained city mesh a89b98ebcf0aebf47b562da7040c8954 -4694_-7412_AA_-_Preset_001_-_Curve.532.asset
+AA_-_Preset_001_-_Curve.566 | last_road | Center: (-302.70, 0.12, -175.09), Extents: (0.09, 0.01, 70.51) | Assets/Urban Expansion/Retained city mesh 44ed101eca4284444b22af9ac80653d2 -4694_-7412_AA_-_Preset_001_-_Curve.566.asset
+AA_-_Preset_001_-_Curve.598 | last_road | Center: (-327.07, 0.12, -75.20), Extents: (2.93, 0.01, 0.09) | Assets/Urban Expansion/Retained city mesh 9cb765433046c8f49b217f760d2c78f9 -4694_-7412_AA_-_Preset_001_-_Curve.598.asset
+AA_-_Preset_001_-_White_line.009 | last_road | Center: (-302.54, 0.13, -104.99), Extents: (7.10, 0.01, 0.09) | Assets/Mesh/AA_-_Preset_001_-_White_line.009.asset
+mid_Swhite | last_road | Center: (-555.07, 0.12, -75.20), Extents: (31.68, 0.01, 0.09) | Assets/Mesh/mid_Swhite.asset
+1-TheRMR Barriers.003 | buildings and others | Center: (-294.68, 0.45, -141.53), Extents: (0.35, 0.60, 37.21) | Assets/Mesh/1-TheRMR Barriers.003.asset
+1-TheRMR Lines maker.009 | buildings and others | Center: (-554.87, 0.22, -82.20), Extents: (31.68, 0.01, 0.09) | Assets/Mesh/1-TheRMR Lines maker.009.asset
+1-TheRMR Lines maker.010 | buildings and others | Center: (-555.07, 0.22, -75.20), Extents: (31.68, 0.01, 0.09) | Assets/Mesh/1-TheRMR Lines maker.010.asset
+1-TheRMR Signposts.002 | buildings and others | Center: (-310.27, 0.34, -96.29), Extents: (0.00, 0.00, 0.00) | Assets/Mesh/1-TheRMR Signposts.002.asset
+2.001 | buildings and others | Center: (-334.84, 4.50, -104.04), Extents: (17.61, 4.17, 16.22) | Assets/Mesh/2.001.asset
+2nd block | buildings and others | Center: (-314.55, 11.85, -178.03), Extents: (2.33, 2.56, 81.75) | Assets/Mesh/2nd block.asset
+pole_03.003 | buildings and others | Center: (-314.20, 7.18, -95.72), Extents: (2.23, 7.50, 1.21) | Assets/Mesh/pole_03.003.asset
+tripo_node_683b870c | buildings and others | Center: (-361.13, 4.97, -89.44), Extents: (10.35, 4.82, 5.89) | Assets/Mesh/tripo_node_683b870c.asset
+Service gate post | Unused road service gates | Center: (-320.00, 2.93, -86.55), Extents: (0.19, 2.80, 0.16) | Library/unity default resources
+White boom | Unused road service gates | Center: (-320.00, 1.28, -81.10), Extents: (0.10, 0.09, 5.45) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -86.15), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -85.25), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -84.35), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -83.45), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -82.55), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -81.65), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -80.75), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -79.85), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -78.95), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -78.05), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -77.15), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -76.25), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+No public entry | Unused road service gates | Center: (-319.74, 2.58, -86.55), Extents: (0.03, 0.45, 0.45) | Library/unity default resources
+No entry white bar | Unused road service gates | Center: (-319.70, 2.58, -86.55), Extents: (0.02, 0.08, 0.32) | Library/unity default resources
+Service gate post | Unused road service gates | Center: (-320.00, 2.93, -64.45), Extents: (0.19, 2.80, 0.16) | Library/unity default resources
+White boom | Unused road service gates | Center: (-320.00, 1.28, -69.90), Extents: (0.10, 0.09, 5.45) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -64.85), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -65.75), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -66.65), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -67.55), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -68.45), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -69.35), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -70.25), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -71.15), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -72.05), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -72.95), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -73.85), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+Red safety band | Unused road service gates | Center: (-320.00, 1.28, -74.75), Extents: (0.10, 0.09, 0.20) | Library/unity default resources
+No public entry | Unused road service gates | Center: (-319.74, 2.58, -64.45), Extents: (0.03, 0.45, 0.45) | Library/unity default resources
+No entry white bar | Unused road service gates | Center: (-319.70, 2.58, -64.45), Extents: (0.02, 0.08, 0.32) | Library/unity default resources
+Service access header | Unused road service gates | Center: (-320.00, 5.23, -75.50), Extents: (0.07, 0.50, 11.25) | Library/unity default resources
+Access sign text | Unused road service gates | Center: (-319.91, 5.23, -75.50), Extents: (0.00, 0.00, 0.00) | 

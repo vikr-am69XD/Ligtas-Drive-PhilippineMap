@@ -1,18 +1,29 @@
-using System.Collections.Generic;
-using UnityEngine;
+using System;using System.Collections.Generic;using System.Linq;using UnityEngine;
 public class FlatRouteRibbon : MonoBehaviour {
- public Vector3[] points;public Mesh fullRoute;public float width=.18f;Mesh runtime;int checkpoint=-999;
- void OnEnable(){GetComponent<MeshFilter>().sharedMesh=fullRoute;checkpoint=-999;}
- void LateUpdate(){if(!Application.isPlaying||!RouteManager.Instance)return;int next=RouteManager.Instance.CurrentCheckpoint;if(next==checkpoint)return;checkpoint=next;float start=Mathf.Max(0,(next-1)*20-6);if(runtime)Destroy(runtime);runtime=Build(points,width,start,start+140);GetComponent<MeshFilter>().sharedMesh=runtime;}
- void OnDestroy(){if(runtime)Destroy(runtime);}
- public static Vector3 At(Vector3[] points,float arc){for(int i=1;i<points.Length;i++){float length=Vector3.Distance(points[i-1],points[i]);if(arc<=length)return Vector3.Lerp(points[i-1],points[i],length>.0001f?arc/length:0);arc-=length;}return points[points.Length-1];}
- public static Mesh Build(Vector3[] points,float width,float start=0,float end=float.MaxValue){
-  var vertices=new List<Vector3>();var triangles=new List<int>();float arc=0,next=Mathf.Ceil(start/4f)*4f;int segment=1;
-  while(segment<points.Length&&next<=end){float len=Vector3.Distance(points[segment-1],points[segment]);if(len<.0001f){segment++;continue;}if(next>arc+len){arc+=len;segment++;continue;}
-   var center=Vector3.Lerp(points[segment-1],points[segment],Mathf.Clamp01((next-arc)/len));var direction=points[segment]-points[segment-1];direction.y=0;direction.Normalize();var side=Vector3.Cross(Vector3.up,direction);float scale=Mathf.Max(.95f,width);int k=vertices.Count;
-   foreach(var v in new[]{new Vector2(-.6f,-.5f),new Vector2(0,.15f),new Vector2(.6f,-.5f),new Vector2(.6f,0),new Vector2(0,.65f),new Vector2(-.6f,0)})vertices.Add(center+(side*v.x+direction*v.y)*scale);
-   triangles.AddRange(new[]{k,k+4,k+1,k,k+5,k+4,k+1,k+3,k+2,k+1,k+4,k+3});next+=4f;
-  }
-  var mesh=new Mesh{indexFormat=UnityEngine.Rendering.IndexFormat.UInt32,name="Flat directional route chevrons"};mesh.SetVertices(vertices);mesh.SetTriangles(triangles,0);mesh.RecalculateNormals();mesh.RecalculateBounds();return mesh;
+ public Vector3[] points;public Mesh fullRoute;public float width=.95f;public float despawnBehindMetres=10;
+ public float[] markerDistances;
+ public float ProgressMetres{get;private set;}
+ public int VisibleChevronCount=>Mathf.Max(0,(indices==null?(fullRoute?fullRoute.triangles.Length/12:0):indices.Length/12)-firstVisible);
+ public float FirstVisibleDistance=>markerDistances!=null&&firstVisible<markerDistances.Length?markerDistances[firstVisible]:TotalLength;
+ public float TotalLength=>arcs!=null&&arcs.Length>0?arcs[arcs.Length-1]:0;
+ Mesh runtime;int[] indices;float[] arcs;int firstVisible;PrometeoCarController player;Vector3 previousPlayer;bool initialized;
+ void OnEnable(){var filter=GetComponent<MeshFilter>();if(!filter)return;if(!Application.isPlaying){filter.sharedMesh=fullRoute;return;}Initialize();}
+ void Initialize(){if(points==null||points.Length<2)return;arcs=Cumulative(points);if(markerDistances==null||markerDistances.Length==0)markerDistances=Distances(points);if(runtime)Destroy(runtime);runtime=fullRoute?Instantiate(fullRoute):Build(points,width);indices=runtime.triangles;if(markerDistances.Length!=indices.Length/12){Destroy(runtime);runtime=Build(points,width);indices=runtime.triangles;markerDistances=Distances(points);}GetComponent<MeshFilter>().sharedMesh=runtime;player=FindObjectsByType<PrometeoCarController>().FirstOrDefault(c=>!c.isNPC&&c.GetComponent<PedestrianCollisionSafety>());if(player)previousPlayer=player.transform.position;ProgressMetres=0;firstVisible=0;initialized=true;}
+ void LateUpdate(){RefreshProgress();}
+ public void RefreshProgress(){if(!Application.isPlaying)return;if(!initialized)Initialize();if(!initialized||!player||Time.timeScale<=0||SceneTransition.IsLoading)return;var position=player.transform.position;bool reset=Vector3.Distance(previousPlayer,position)>25;previousPlayer=position;var body=player.GetComponent<Rigidbody>();var heading=body&&body.linearVelocity.sqrMagnitude>1?body.linearVelocity.normalized:player.transform.forward;heading.y=0;heading.Normalize();
+ float best=float.MaxValue,chosen=ProgressMetres;float low=reset?0:Mathf.Max(0,ProgressMetres-12),high=reset?TotalLength:ProgressMetres+65;
+ for(int i=1;i<points.Length;i++){if(arcs[i]<low||arcs[i-1]>high)continue;var a=points[i-1];var d=points[i]-a;d.y=0;float length=d.magnitude;if(length<.001f)continue;var tangent=d/length;float projection=Vector3.Dot(position-a,tangent);float t=Mathf.Clamp01(projection/length);var q=a+d*t;float distance=new Vector2(position.x-q.x,position.z-q.z).sqrMagnitude;float candidate=arcs[i-1]+(arcs[i]-arcs[i-1])*t;
+ if(i==points.Length-1&&projection>length){float beyond=projection-length;if(beyond<40){candidate=TotalLength+beyond;distance=Mathf.Pow(Vector3.Dot(position-points[i],Vector3.Cross(Vector3.up,tangent)),2);}}
+ if(distance>36||Vector3.Dot(heading,tangent)<.35f)continue;float continuity=reset?Mathf.Abs(candidate-ProgressMetres)*.002f:Mathf.Pow(Mathf.Max(0,candidate-ProgressMetres-8)*.08f,2);float score=distance+continuity;if(score<best){best=score;chosen=candidate;}}
+ if(best<float.MaxValue){ProgressMetres=reset?chosen:Mathf.Max(ProgressMetres,chosen);SetPassed(ProgressMetres);}
  }
+ void SetPassed(float progress){float cutoff=Mathf.Max(0,progress-Mathf.Max(0,despawnBehindMetres));int first=Array.BinarySearch(markerDistances,cutoff);if(first<0)first=~first;if(first==firstVisible)return;firstVisible=first;int offset=Mathf.Min(indices.Length,first*12);runtime.SetTriangles(indices,offset,indices.Length-offset,0,false);}
+ void OnDisable(){initialized=false;var filter=GetComponent<MeshFilter>();if(filter)filter.sharedMesh=fullRoute;if(runtime){Destroy(runtime);runtime=null;}indices=null;}
+ void OnDestroy(){if(runtime)Destroy(runtime);}
+ public static float[] Cumulative(Vector3[] p){var arc=new float[p.Length];for(int i=1;i<p.Length;i++)arc[i]=arc[i-1]+Vector3.Distance(p[i-1],p[i]);return arc;}
+ public static Vector3 Sample(Vector3[] p,float[] arc,float distance){if(distance<=0)return p[0];if(distance>=arc[arc.Length-1])return p[p.Length-1];int i=Array.BinarySearch(arc,distance);if(i>=0)return p[i];i=~i;return Vector3.Lerp(p[i-1],p[i],(distance-arc[i-1])/Mathf.Max(.0001f,arc[i]-arc[i-1]));}
+ public static Vector3 At(Vector3[] p,float distance){for(int i=1;i<p.Length;i++){float length=Vector3.Distance(p[i-1],p[i]);if(distance<=length)return Vector3.Lerp(p[i-1],p[i],length>.0001f?distance/length:0);distance-=length;}return p[p.Length-1];}
+ public static Vector3 Direction(Vector3[] p,float[] arc,float distance){var d=Sample(p,arc,distance+2)-Sample(p,arc,distance-2);d.y=0;return d.sqrMagnitude>.0001f?d.normalized:Vector3.forward;}
+ public static float[] Distances(Vector3[] p){var arc=Cumulative(p);var result=new List<float>();for(float d=0;d<=arc[arc.Length-1];){result.Add(d);float angle=Vector3.Angle(Direction(p,arc,d),Direction(p,arc,d+4));d+=angle>12?2.5f:4f;}return result.ToArray();}
+ public static Mesh Build(Vector3[] p,float width,float start=0,float end=float.MaxValue){var arc=Cumulative(p);var vertices=new List<Vector3>();var triangles=new List<int>();foreach(float d in Distances(p)){if(d<start||d>end)continue;var centre=Sample(p,arc,d);var forward=Direction(p,arc,d);var side=Vector3.Cross(Vector3.up,forward);float scale=Mathf.Max(.95f,width);int k=vertices.Count;foreach(var v in new[]{new Vector2(-.6f,-.5f),new Vector2(0,.15f),new Vector2(.6f,-.5f),new Vector2(.6f,0),new Vector2(0,.65f),new Vector2(-.6f,0)})vertices.Add(centre+(side*v.x+forward*v.y)*scale);triangles.AddRange(new[]{k,k+4,k+1,k,k+5,k+4,k+1,k+3,k+2,k+1,k+4,k+3});}var mesh=new Mesh{indexFormat=UnityEngine.Rendering.IndexFormat.UInt32,name="Smooth flat route chevrons"};mesh.SetVertices(vertices);mesh.SetTriangles(triangles,0);mesh.RecalculateNormals();mesh.RecalculateBounds();return mesh;}
 }

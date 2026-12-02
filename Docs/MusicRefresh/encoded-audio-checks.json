@@ -1,0 +1,16 @@
+[
+  {
+    "title": "City Morning",
+    "decoded_seconds": 80.0,
+    "decoded_peak": 0.7234348654747009,
+    "loop_join_step": 0.009812496602535248,
+    "clipped_samples": 0
+  },
+  {
+    "title": "Steady Streets",
+    "decoded_seconds": 96.0,
+    "decoded_peak": 0.3226470947265625,
+    "loop_join_step": 0.0028729699552059174,
+    "clipped_samples": 0
+  }
+]

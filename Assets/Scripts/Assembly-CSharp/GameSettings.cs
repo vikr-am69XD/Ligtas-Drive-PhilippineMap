@@ -1,9 +1,14 @@
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class GameSettings : MonoBehaviour
 {
+	public const string SensitivityKey = "settings.lookSensitivity";
+	public static float LookSensitivity => Mathf.Clamp(PlayerPrefs.GetFloat(SensitivityKey, 1f), .25f, 3f);
+	public static void SetLookSensitivity(float value) { PlayerPrefs.SetFloat(SensitivityKey, Mathf.Clamp(value, .25f, 3f)); PlayerPrefs.Save(); }
+
 	public const string MusicKey = "settings.music";
 
 	public const string SfxKey = "settings.sfx";
@@ -114,6 +119,7 @@ public class GameSettings : MonoBehaviour
 
 	public void ApplyVolumes()
 	{
+		foreach(var dead in levels.Keys.Where(source => !source).ToArray()) levels.Remove(dead);
 		AudioSource[] array = Object.FindObjectsByType<AudioSource>(FindObjectsInactive.Include, FindObjectsSortMode.None);
 		foreach (AudioSource audioSource in array)
 		{

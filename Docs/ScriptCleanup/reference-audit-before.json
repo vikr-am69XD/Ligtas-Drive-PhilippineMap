@@ -1,0 +1,2620 @@
+{
+  "Assets/Editor/AssessmentAccuracyBuild.cs": {
+    "guid": "823a7b4e378c8354faf84b42b079b468",
+    "types": [
+      "AssessmentAccuracyBuild"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/CrosswalkYieldZone.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/IntersectionController.cs",
+      "Assets/Scripts/Assembly-CSharp/IntersectionStopPoint.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs",
+      "Assets/Scripts/Assembly-CSharp/StopSignZone.cs",
+      "Assets/Scripts/Assembly-CSharp/TrafficLightAssessment.cs",
+      "Assets/Scripts/Assembly-CSharp/TrafficLightVisuals.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/AssessmentAccuracyTest.cs": {
+    "guid": "02419a9c318a3b94aa480f609f4e11e2",
+    "types": [
+      "AssessmentAccuracyTest"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DriveNavigationHUD.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingAssessmentGeometry.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingLesson.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingModule.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/IntersectionController.cs",
+      "Assets/Scripts/Assembly-CSharp/IntersectionStopPoint.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianCollisionSafety.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficDriver.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs",
+      "Assets/Scripts/Assembly-CSharp/StopSignZone.cs",
+      "Assets/Scripts/Assembly-CSharp/TrafficLightAssessment.cs",
+      "Assets/Scripts/Assembly-CSharp/TrafficLightVisuals.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanLesson.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/BuildingGroundFinish.cs": {
+    "guid": "f05b4e38b9d42044aba5a12a2e2c9d19",
+    "types": [
+      "BuildingGroundFinish"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [],
+    "retained": false
+  },
+  "Assets/Editor/BuildingOverlapPolish.cs": {
+    "guid": "8eef68b6fc9e8dc43ad05f132634ada5",
+    "types": [
+      "BuildingOverlapPolish"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/BuildingTextureImportCheck.cs": {
+    "guid": "5e212e4a69359f9489ddd6c269b00cdc",
+    "types": [
+      "BuildingTextureImportCheck"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [],
+    "retained": false
+  },
+  "Assets/Editor/ChevronCornerCorrection.cs": {
+    "guid": "195d667c7e2f06f4cb4cc5b9f2570042",
+    "types": [
+      "ChevronCornerCorrection"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/ChevronPolishBuild.cs": {
+    "guid": "4cc738cba2635be4d8edbf858adbdc05",
+    "types": [
+      "ChevronPolishBuild"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/ChevronProgressTest.cs": {
+    "guid": "ccf96542bfeef004296db85dbdd64071",
+    "types": [
+      "ChevronProgressTest"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianCollisionSafety.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialRouteFlow.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/ConcreteLotGround.cs": {
+    "guid": "101ef6d9161268342be74ff866b821c3",
+    "types": [
+      "ConcreteLotGround"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [],
+    "retained": false
+  },
+  "Assets/Editor/ConnectedSidewalkPatrol.cs": {
+    "guid": "1be471881865ad64da20bfc812cb661c",
+    "types": [
+      "ConnectedSidewalkPatrol"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PedestrianGrounding.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianSidewalkSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/CornerParkingFinish.cs": {
+    "guid": "440fbe440dee6c4469ec4fa6f9d2adce",
+    "types": [
+      "CornerParkingFinish"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/DenseStreetFrontage.cs": {
+    "guid": "96f109e6cc9f8604693238b12d30df3c",
+    "types": [
+      "DenseStreetFrontage"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/DistrictPolishBridge.cs": {
+    "guid": "4b880fc3ace6f504dab9cd3d2423b764",
+    "types": [
+      "DistrictPolishBridge",
+      "DistrictPolishJobs",
+      "Item",
+      "MaterialInfo",
+      "Report"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [],
+    "retained": false
+  },
+  "Assets/Editor/DistrictStreetPolish.cs": {
+    "guid": "359fd07166908be4480101e981591a4c",
+    "types": [
+      "DistrictStreetPolish",
+      "Prototype",
+      "UVProjection"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/DynamicDirector.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianSidewalkSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteChallengeCoverage.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs",
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs",
+      "Assets/Scripts/Assembly-CSharp/StopSignZone.cs",
+      "Assets/Scripts/Assembly-CSharp/TrafficLightViolationTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanTurnAssessment.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/FixParkingEntrance.cs": {
+    "guid": "619e8c5790c623348ae9905b6b0c3c6e",
+    "types": [
+      "FixParkingEntrance"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/FlatRouteBuild.cs": {
+    "guid": "08e5ab15aa00b564bb53c83dcd8aa8bb",
+    "types": [
+      "FlatRouteBuild"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs",
+      "Assets/Scripts/Assembly-CSharp/GroundRouteArrow.cs",
+      "Assets/Scripts/Assembly-CSharp/RightLaneGuard.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/GameAuditBuild.cs": {
+    "guid": "ee8767110e324404fb48a073d3e5cccc",
+    "types": [
+      "GameAuditBuild"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CameraFollow.cs",
+      "Assets/Scripts/Assembly-CSharp/DriveUITheme.cs",
+      "Assets/Scripts/Assembly-CSharp/MainMenuSettings.cs",
+      "Assets/Scripts/Assembly-CSharp/PauseManager.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/GameAuditSettingsTest.cs": {
+    "guid": "3140601a9f6c719479d94836bad6e8f3",
+    "types": [
+      "GameAuditSettingsTest"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CameraFollow.cs",
+      "Assets/Scripts/Assembly-CSharp/GameSettings.cs",
+      "Assets/Scripts/Assembly-CSharp/MainMenuSettings.cs",
+      "Assets/Scripts/Assembly-CSharp/PlayerCarAudio.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/IdleTrafficFixBuild.cs": {
+    "guid": "8e774edde79221c4e92e920b97d0523b",
+    "types": [
+      "IdleTrafficFixBuild"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficDriver.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/IdleTrafficRegression.cs": {
+    "guid": "958241a5c0e3ff648acd5e8dc3c3b960",
+    "types": [
+      "IdleTrafficRegression"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingLesson.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/DynamicDirector.cs",
+      "Assets/Scripts/Assembly-CSharp/IntersectionController.cs",
+      "Assets/Scripts/Assembly-CSharp/IntersectionStopPoint.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianImpact.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficDriver.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanLesson.cs",
+      "Assets/Scripts/Assembly-CSharp/VehicleImpact.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/LaneBoundaryRegressionTest.cs": {
+    "guid": "471df4e89b094ae42b0ab1b6a3018df0",
+    "types": [
+      "LaneBoundaryRegressionTest"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PedestrianCollisionSafety.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RightLaneGuard.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialRouteFlow.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/MapExpansionAudit.cs": {
+    "guid": "6871eed540ba64844bbbcaeb70601a0f",
+    "types": [
+      "Audit",
+      "Item",
+      "MapExpansionAudit",
+      "Route"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/PlayerOnlyBoundary.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/MarketBuildingClosure.cs": {
+    "guid": "23c84e5be02f91b44b533848b06eeb2a",
+    "types": [
+      "MarketBuildingClosure"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteChallengeCoverage.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/MarketJunctionFix.cs": {
+    "guid": "d212ede90cdff0840befb7c80bbd5448",
+    "types": [
+      "MarketJunctionFix",
+      "V"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/NaturalLotForecourts.cs": {
+    "guid": "04f2cd974b5045845bb56ee32691dc80",
+    "types": [
+      "NaturalLotForecourts"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/NaturalStreetPolish.cs": {
+    "guid": "486515238754b7b47b7bb85ed10781bb",
+    "types": [
+      "NaturalStreetPolish"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/NavigationHUDSetup.cs": {
+    "guid": "2c7e00af3079e8c4cb9fe8a328d242d5",
+    "types": [
+      "NavigationHUDSetup"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DriveNavigationHUD.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/NavigationHUDTest.cs": {
+    "guid": "552b2fc85da7c994da0e4a5a153cb09c",
+    "types": [
+      "NavigationHUDTest"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DriveNavigationHUD.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingLesson.cs",
+      "Assets/Scripts/Assembly-CSharp/MockDataInjector.cs",
+      "Assets/Scripts/Assembly-CSharp/ModuleCourse.cs",
+      "Assets/Scripts/Assembly-CSharp/PauseManager.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanLesson.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/NavigationVisualTest.cs": {
+    "guid": "bed98681656e1ca4d88f76134c7322ad",
+    "types": [
+      "NavigationVisualTest"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DriveNavigationHUD.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingLesson.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanLesson.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/PedestrianNavigationFix.cs": {
+    "guid": "f01cfd3c1f2262945b3d5174fe42430d",
+    "types": [
+      "PedestrianNavigationFix"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/NPCCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianGrounding.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianImpact.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianSidewalkSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/PedestrianNavProof.cs": {
+    "guid": "67217bbdb6cf61f4590fc53f328c0a78",
+    "types": [
+      "PedestrianNavProof"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/PlayerViewPolish.cs": {
+    "guid": "8a3950465fd7f8548b40f12b2c523870",
+    "types": [
+      "PlayerViewPolish"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/RaisedConcreteApply.cs": {
+    "guid": "e2890277ff97755468fd38c950dde6b2",
+    "types": [
+      "RaisedConcreteApply"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [],
+    "retained": false
+  },
+  "Assets/Editor/RecoveryPlaytest.cs": {
+    "guid": "cfaa468d6598a7344afbffd1b108f69a",
+    "types": [
+      "RecoveryPlaytest"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DriverMirror.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingLesson.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingModule.cs",
+      "Assets/Scripts/Assembly-CSharp/GroundRouteArrow.cs",
+      "Assets/Scripts/Assembly-CSharp/ModuleCourse.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficDriver.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/TrafficLightVisuals.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanLesson.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationFeedback.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/RecoveryPolishSetup.cs": {
+    "guid": "9dc0eb471a869b4478e87a4680eed144",
+    "types": [
+      "RecoveryPolishSetup",
+      "ShaderEntries",
+      "ShaderEntry"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/GroundRouteArrow.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficDriver.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationFeedback.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/RemoveRoadEndShops.cs": {
+    "guid": "83f6c0f8cee5a7440a0b0ad3b8022534",
+    "types": [
+      "RemoveRoadEndShops"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/RightLaneGuidanceTest.cs": {
+    "guid": "f256e87d4df0b9d42bc6152e7641386d",
+    "types": [
+      "RightLaneGuidanceTest"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingModule.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingPrompts.cs",
+      "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs",
+      "Assets/Scripts/Assembly-CSharp/GroundRouteArrow.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianCollisionSafety.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RightLaneGuard.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationFeedback.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/ServiceExitBuild.cs": {
+    "guid": "a6fb96b8986575f4f9320226cc67f6a9",
+    "types": [
+      "ServiceExitBuild"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PlayerOnlyBoundary.cs",
+      "Assets/Scripts/Assembly-CSharp/ServiceAccessGate.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/ServiceExitTest.cs": {
+    "guid": "99148e0454c6ff8428442878eb703a36",
+    "types": [
+      "ServiceExitTest"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/NPCCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianCollisionSafety.cs",
+      "Assets/Scripts/Assembly-CSharp/PlayerOnlyBoundary.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficDetection.cs",
+      "Assets/Scripts/Assembly-CSharp/ServiceAccessGate.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/StreetBoundaryWalls.cs": {
+    "guid": "cf9d12d3a041cb34e8f2c9126fa40ee7",
+    "types": [
+      "StreetBoundaryWalls"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/StreetContinuityAudit.cs": {
+    "guid": "6eea6b8b9a3f1f04cbbfe776ef747ee8",
+    "types": [
+      "StreetContinuityAudit"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [],
+    "retained": false
+  },
+  "Assets/Editor/StreetContinuityBuild.cs": {
+    "guid": "235a3c1fadec7974584f23735c301dc4",
+    "types": [
+      "StreetContinuityBuild",
+      "V"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/ServiceAccessGate.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/VehicleImpact.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/StreetContinuityFinish.cs": {
+    "guid": "0cd9fccb6b321c849bf66c8c0c5c634a",
+    "types": [
+      "StreetContinuityFinish"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [],
+    "retained": false
+  },
+  "Assets/Editor/StreetContinuityParking.cs": {
+    "guid": "dd0de4f5e1f4a214a80ed80e968119ce",
+    "types": [
+      "StreetContinuityParking"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [],
+    "retained": false
+  },
+  "Assets/Editor/StreetContinuityPrivacy.cs": {
+    "guid": "65f18ce6ed026b04a905a4f97f6cd1f8",
+    "types": [
+      "StreetContinuityPrivacy"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianSidewalkSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/ServiceAccessGate.cs",
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/StreetContinuityTest.cs": {
+    "guid": "fa752116fc4646e47acab85c58631f6e",
+    "types": [
+      "StreetContinuityTest"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianCollisionSafety.cs",
+      "Assets/Scripts/Assembly-CSharp/PlayerOnlyBoundary.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/ServiceAccessGate.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialRouteFlow.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/StreetCornerPolish.cs": {
+    "guid": "b9d4781e3ab2c5f4397241f08253aa3a",
+    "types": [
+      "StreetCornerPolish"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/StreetFinishDetails.cs": {
+    "guid": "17a3bf981687d43408d730c63a670576",
+    "types": [
+      "StreetFinishDetails"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/StreetRefinementAudit.cs": {
+    "guid": "26b387cb3ad248947b6eeba10a150c55",
+    "types": [
+      "StreetRefinementAudit"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [],
+    "retained": false
+  },
+  "Assets/Editor/StreetRefinementBuild.cs": {
+    "guid": "5496bae0d855f3140a2d1d6e9240be1b",
+    "types": [
+      "StreetRefinementBuild",
+      "V"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs",
+      "Assets/Scripts/Assembly-CSharp/PauseManager.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/StreetRefinementFinish.cs": {
+    "guid": "9bb338d552094744e99ab0f55718feb0",
+    "types": [
+      "StreetRefinementFinish"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/StreetRefinementTest.cs": {
+    "guid": "8d5268cc55350964a829cde1c43c45d0",
+    "types": [
+      "StreetRefinementTest"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs",
+      "Assets/Scripts/Assembly-CSharp/PauseManager.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianCollisionSafety.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs",
+      "Assets/Scripts/Assembly-CSharp/SteeringWheel.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationFeedback.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/TutorialPacingBuild.cs": {
+    "guid": "eee706942410e71429c1a4a3af558ba6",
+    "types": [
+      "Candidate",
+      "TutorialPacingBuild"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingLesson.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteChallengeCoverage.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs",
+      "Assets/Scripts/Assembly-CSharp/StopSignZone.cs",
+      "Assets/Scripts/Assembly-CSharp/TrafficLightViolationTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialRouteFlow.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanTurnAssessment.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/TutorialPacingTest.cs": {
+    "guid": "6f51fa2ad9bb7da4486de250b380839d",
+    "types": [
+      "TutorialPacingTest"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialRouteFlow.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/UrbanFinalPolish.cs": {
+    "guid": "2c3e1d051ef19e2439c2bc1ba480bb44",
+    "types": [
+      "UrbanFinalPolish"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/EndZoneTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/MockDataInjector.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/UrbanGameplayTest.cs": {
+    "guid": "8489152585ea5e44ba21c34e429ad634",
+    "types": [
+      "UrbanGameplayTest"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingLesson.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/DynamicDirector.cs",
+      "Assets/Scripts/Assembly-CSharp/ModuleCourse.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficDriver.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs",
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs",
+      "Assets/Scripts/Assembly-CSharp/StopSignZone.cs",
+      "Assets/Scripts/Assembly-CSharp/TurnSignalController.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanLesson.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanTurnAssessment.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/UrbanMapExpansion.cs": {
+    "guid": "034f7c94d51dd034ba724a0810c6f519",
+    "types": [
+      "UrbanMapExpansion"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingModule.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/DynamicDirector.cs",
+      "Assets/Scripts/Assembly-CSharp/GroundRouteArrow.cs",
+      "Assets/Scripts/Assembly-CSharp/MockDataInjector.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianWalker.cs",
+      "Assets/Scripts/Assembly-CSharp/PlayerOnlyBoundary.cs",
+      "Assets/Scripts/Assembly-CSharp/PriorityJeepVariant.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficDriver.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteChallengeCoverage.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteProfile.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs",
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs",
+      "Assets/Scripts/Assembly-CSharp/StopSignZone.cs",
+      "Assets/Scripts/Assembly-CSharp/TrafficLightViolationTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialRouteFlow.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanLesson.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanTurnAssessment.cs",
+      "Assets/Scripts/Assembly-CSharp/VehicleImpact.cs",
+      "Assets/Scripts/Assembly-CSharp/VehicleYieldZone.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationUI.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/UrbanMapGeometry.cs": {
+    "guid": "facdb8c1b8f2bbd4fb5720b4bf38ffed",
+    "types": [
+      "UrbanMapGeometry",
+      "Vertex"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Editor/UrbanMapValidation.cs": {
+    "guid": "43d0a7587b72bbd4cab26d47de9e0b06",
+    "types": [
+      "UrbanMapValidation"
+    ],
+    "editor": true,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PedestrianSidewalkSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficDriver.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Scripts/Assembly-CSharp/AutoMeshSetup.cs": {
+    "guid": "97d1921554d8a34e7bcaaa162089bf48",
+    "types": [
+      "AutoMeshSetup"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/CameraCullingSettings.cs": {
+    "guid": "96b84428c9b745ec248b86fa0ca00ad2",
+    "types": [
+      "CameraCullingSettings"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/CameraFollow.cs": {
+    "guid": "c468eb570a53d15bb21b421a91005dda",
+    "types": [
+      "CameraFollow"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/GameSettings.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/CarAIController.cs": {
+    "guid": "5a20938dfb2d0e1d9b5b2cecd5b4ba5c",
+    "types": [
+      "CarAIController"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/IntersectionStopPoint.cs",
+      "Assets/Scripts/Assembly-CSharp/TaxiScript.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/carspawnerscript.cs": {
+    "guid": "85f205ec2a4d77c6e3586165fd5e1d34",
+    "types": [
+      "carspawnerscript"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CarAIController.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Scripts/Assembly-CSharp/CheckerScript.cs": {
+    "guid": "bfff7536ca896edbc8e0ed66feb66ef9",
+    "types": [
+      "CheckerScript"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CarAIController.cs",
+      "Assets/Scripts/Assembly-CSharp/StopScript.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Scripts/Assembly-CSharp/CheckpointScript.cs": {
+    "guid": "3883f6c09875d78bddc36733318c40ae",
+    "types": [
+      "CheckpointScript"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CarAIController.cs",
+      "Assets/Scripts/Assembly-CSharp/TaxiScript.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs": {
+    "guid": "b5ab267ca08461941e42c29479742e44",
+    "types": [
+      "CheckpointTrigger"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/CrosswalkActivationTrigger.cs": {
+    "guid": "e531f776fe75f19fbc3004e78f43c3b9",
+    "types": [
+      "CrosswalkActivationTrigger"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PedestrianWalker.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/CrosswalkYieldZone.cs": {
+    "guid": "578ca291b8c262b5a5d113ecda684a01",
+    "types": [
+      "CrosswalkYieldZone"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingAssessmentGeometry.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianWalker.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/DriveNavigationHUD.cs": {
+    "guid": "02314f12e6ae26d42ac8c43839cb86f1",
+    "types": [
+      "DriveNavigationHUD",
+      "NavigationPlayerGraphic",
+      "NavigationRouteGraphic"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DriveUITheme.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingAssessmentGeometry.cs",
+      "Assets/Scripts/Assembly-CSharp/GroundRouteArrow.cs",
+      "Assets/Scripts/Assembly-CSharp/ModuleCourse.cs",
+      "Assets/Scripts/Assembly-CSharp/PauseManager.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/DriverMirror.cs": {
+    "guid": "79c0061cd0cdcf531d985125c108d5c6",
+    "types": [
+      "DriverMirror"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CameraCullingSettings.cs",
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/DriveUITheme.cs": {
+    "guid": "efe612123282e8c7bfa20b61bb1dd3d4",
+    "types": [
+      "DriveUITheme"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/DrivingAssessmentGeometry.cs": {
+    "guid": "a097a4460fec6a4428eeecc340518a01",
+    "types": [
+      "DrivingAssessmentGeometry"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialRouteFlow.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/DrivingLesson.cs": {
+    "guid": "9c8deaf09f88403bd1c89dba3f8c1117",
+    "types": [
+      "DrivingLesson"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingModule.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingPrompts.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialRouteFlow.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/DrivingModule.cs": {
+    "guid": "689008e6dbb8714468503778a626ad73",
+    "types": [
+      "DrivingModule"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/DrivingPerformance.cs": {
+    "guid": "3a748dd460988b02abfbc06bfb11f8c7",
+    "types": [
+      "DrivingPerformance"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingModule.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/DrivingPrompts.cs": {
+    "guid": "177928b4079905f3bbf784419e78bc25",
+    "types": [
+      "DrivingPrompts"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingModule.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs": {
+    "guid": "12e0aae904ec1d049a5ccfd2faec7064",
+    "types": [
+      "DrivingSkill"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/DynamicDirector.cs": {
+    "guid": "9a4e48daeeb5f840b99de1d8113bb3b7",
+    "types": [
+      "DynamicDirector"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/Scenes/AdaptiveModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CrosswalkYieldZone.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingPerformance.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteProfile.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs",
+      "Assets/Scripts/Assembly-CSharp/StopSignZone.cs",
+      "Assets/Scripts/Assembly-CSharp/TrafficLightViolationTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanTurnAssessment.cs",
+      "Assets/Scripts/Assembly-CSharp/VehicleYieldZone.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/EndZoneTrigger.cs": {
+    "guid": "6f4b8f4a5fddd3ba9f28064b5591a4da",
+    "types": [
+      "EndZoneTrigger"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs": {
+    "guid": "a386520e66702214e8305e94706e5bdc",
+    "types": [
+      "FlatRouteRibbon"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PedestrianCollisionSafety.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/FuzzyLogic.cs": {
+    "guid": "0d2604a1eda4ed457718d89584924f04",
+    "types": [
+      "FuzzyLogic"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/GameSettings.cs": {
+    "guid": "31276b65418f0e9b7e94b20d51c007e4",
+    "types": [
+      "GameSettings"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/GroundRouteArrow.cs": {
+    "guid": "f50b27b6a13de72438ac097620a687c1",
+    "types": [
+      "GroundRouteArrow"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/MarkerAnimation.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/InteractableTask.cs": {
+    "guid": "51be0cd4aee0632d0eb7224429410fbe",
+    "types": [
+      "InteractableTask",
+      "TaskType"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/IntersectionController.cs": {
+    "guid": "607cea4b09604b4d9d25af67388ca5a0",
+    "types": [
+      "IntersectionController"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/IntersectionOccupancy.cs",
+      "Assets/Scripts/Assembly-CSharp/IntersectionStopPoint.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/IntersectionOccupancy.cs": {
+    "guid": "85f7fba40f5fb948d631f8060f73793f",
+    "types": [
+      "IntersectionOccupancy"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CarAIController.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianWalker.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/IntersectionScript.cs": {
+    "guid": "f3975c13458c8ade812ecba000afc7aa",
+    "types": [
+      "IntersectionScript"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/StopScript.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Scripts/Assembly-CSharp/IntersectionStopPoint.cs": {
+    "guid": "c72762c8257de135e0f813f7b1db47d1",
+    "types": [
+      "IntersectionStopPoint",
+      "SignalState"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CarAIController.cs",
+      "Assets/Scripts/Assembly-CSharp/NPCCarController.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/LearningModuleManager.cs": {
+    "guid": "ff87d0593de726b87bcc22c7cd314873",
+    "types": [
+      "LearningModuleManager"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/InteractableTask.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/LoadingIntersectionTraffic.cs": {
+    "guid": "b088b2d2393a62d5ec2b03b5cc231693",
+    "types": [
+      "LoadingIntersectionTraffic"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/Resources/ui/LoadingIntersection.prefab"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PlayerRoadRecovery.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/MainMenuSettings.cs": {
+    "guid": "53de879575228674cac2afb2f98c6843",
+    "types": [
+      "MainMenuSettings"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/Scenes/mainMenu.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/GameSettings.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/MarkerAnimation.cs": {
+    "guid": "2983e6d7410dea09640c44f7a2cd2036",
+    "types": [
+      "MarkerAnimation"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/MLEvaluator.cs": {
+    "guid": "30ac1d60956ee122ec2db66354a65464",
+    "types": [
+      "MLEvaluator",
+      "PerformanceStat"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingPerformance.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Scripts/Assembly-CSharp/MockDataInjector.cs": {
+    "guid": "077de53f60a45fe557f2eac5db64ccab",
+    "types": [
+      "MockDataInjector"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/Scenes/AdaptiveModule.unity"
+    ],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/ModuleCourse.cs": {
+    "guid": "3fe8e8315b115c0f61e3b160b1d22297",
+    "types": [
+      "ModuleCourse"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingModule.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingPrompts.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/DynamicDirector.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/NPCActivationTrigger.cs": {
+    "guid": "0bb3b03540b4bf3adbc083dec0d9a41a",
+    "types": [
+      "NPCActivationTrigger"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/NPCCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/NPCCarController.cs": {
+    "guid": "bd2eb7b945d197d582b53744607baf3a",
+    "types": [
+      "DrivingProfile",
+      "NPCCarController"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/FuzzyLogic.cs",
+      "Assets/Scripts/Assembly-CSharp/IntersectionStopPoint.cs",
+      "Assets/Scripts/Assembly-CSharp/NpcVehicleSafety.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficDriver.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/NpcVehicleSafety.cs": {
+    "guid": "9369c95b2e3869311f60c458e7ef6da4",
+    "types": [
+      "NpcVehicleSafety"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/NPCCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianImpact.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/VehicleImpact.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/PauseManager.cs": {
+    "guid": "a19ffc40529fbc6579f04b18279a8c66",
+    "types": [
+      "PauseManager"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationFeedback.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/PedestrianCollisionSafety.cs": {
+    "guid": "0209c2c8314aae09e84bec024dc12b63",
+    "types": [
+      "PedestrianCollisionSafety"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/NPCCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianImpact.cs",
+      "Assets/Scripts/Assembly-CSharp/PlayerCarAudio.cs",
+      "Assets/Scripts/Assembly-CSharp/PlayerOnlyBoundary.cs",
+      "Assets/Scripts/Assembly-CSharp/PlayerRoadRecovery.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/ServiceAccessGate.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/VehicleImpact.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationFeedback.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/PedestrianGrounding.cs": {
+    "guid": "6db07162fabf5b670b3820fc39fa8afa",
+    "types": [
+      "PedestrianGrounding"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/PedestrianImpact.cs": {
+    "guid": "63004c7a52a0cef9f912f241a815bc4c",
+    "types": [
+      "PedestrianImpact"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PedestrianCollisionSafety.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/PedestrianSidewalkSurface.cs": {
+    "guid": "682b6fe34f3edeee0de35764a9ba9567",
+    "types": [
+      "PedestrianSidewalkSurface"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/NPCCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianGrounding.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianImpact.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/VehicleImpact.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/PedestrianSignalVisual.cs": {
+    "guid": "090d23168e51b0d9df0a739e9cac65e9",
+    "types": [
+      "PedestrianSignalVisual"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/IntersectionController.cs",
+      "Assets/Scripts/Assembly-CSharp/TrafficLensAppearance.cs",
+      "Assets/Scripts/Assembly-CSharp/TrafficLightVisuals.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/PedestrianWalker.cs": {
+    "guid": "69b6102e0a150545d6895438ac2d26c7",
+    "types": [
+      "PedestrianWalker"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/IntersectionController.cs",
+      "Assets/Scripts/Assembly-CSharp/IntersectionOccupancy.cs",
+      "Assets/Scripts/Assembly-CSharp/WaypointManager.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/PedestrianWander.cs": {
+    "guid": "04bc556c484522e87928ea9572e68779",
+    "types": [
+      "PedestrianWander"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/Scenes/AdaptiveModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PedestrianSidewalkSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/playButtonScript.cs": {
+    "guid": "dfd2f24e5f62f38e80fbed022c5c3077",
+    "types": [
+      "playButtonScript"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/Scenes/mainMenu.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/PlayerCarAudio.cs": {
+    "guid": "d805e7f70cb5c88e9d8b45092ce008bd",
+    "types": [
+      "PlayerCarAudio"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/GameSettings.cs",
+      "Assets/Scripts/Assembly-CSharp/LearningModuleManager.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/PlayerOnlyBoundary.cs": {
+    "guid": "5227a570f7779c4329b8d300371b9555",
+    "types": [
+      "PlayerOnlyBoundary"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/PlayerRoadRecovery.cs": {
+    "guid": "9cb5a8e4bd4a8811667c1a4ee3b05f7a",
+    "types": [
+      "PlayerRoadRecovery",
+      "Pose"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PedestrianGrounding.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/PlayerYieldZone.cs": {
+    "guid": "17d43ea7f98ae26cd16997bd570a802e",
+    "types": [
+      "PlayerYieldZone"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [],
+    "retained": false
+  },
+  "Assets/Scripts/Assembly-CSharp/PriorityJeepVariant.cs": {
+    "guid": "3b46bc739a46e8166afa2504add83ff2",
+    "types": [
+      "PriorityJeepVariant"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity"
+    ],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs": {
+    "guid": "785333f3d3332f25b372caeceeaf3cba",
+    "types": [
+      "PrometeoCarController"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingAssessmentGeometry.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianCollisionSafety.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoTouchInput.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/PrometeoTouchInput.cs": {
+    "guid": "3108811ade0e146c5d643eb9edf41530",
+    "types": [
+      "PrometeoTouchInput"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/Readme.cs": {
+    "guid": "755d4c1abdcacb92d3b9d44bd6aa0667",
+    "types": [
+      "Readme",
+      "Section"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [],
+    "retained": false
+  },
+  "Assets/Scripts/Assembly-CSharp/ResultScreenButtons.cs": {
+    "guid": "55fb1167f216ec9682c51a01b74f00a0",
+    "types": [
+      "ResultScreenButtons"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/RightLaneGuard.cs": {
+    "guid": "95604095760f89244b3210f5b3b6549b",
+    "types": [
+      "RightLaneGuard"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/FlatRouteRibbon.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianCollisionSafety.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialRouteFlow.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationFeedback.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationUI.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/RoadTrafficDetection.cs": {
+    "guid": "7acbf2f09cf99555996aafa47828d6d6",
+    "types": [
+      "RoadTrafficDetection"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PedestrianImpact.cs",
+      "Assets/Scripts/Assembly-CSharp/PlayerOnlyBoundary.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/VehicleImpact.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/RoadTrafficDriver.cs": {
+    "guid": "63cf8070288bc9d23ac1e1cf7289bc7f",
+    "types": [
+      "RoadTrafficDriver",
+      "WheelVisual"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/FuzzyLogic.cs",
+      "Assets/Scripts/Assembly-CSharp/IntersectionStopPoint.cs",
+      "Assets/Scripts/Assembly-CSharp/NPCCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianGrounding.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficDetection.cs",
+      "Assets/Scripts/Assembly-CSharp/RoadTrafficSurface.cs",
+      "Assets/Scripts/Assembly-CSharp/StopSignZone.cs",
+      "Assets/Scripts/Assembly-CSharp/TrafficVehicleAppearance.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/RoadTrafficPopulation.cs": {
+    "guid": "4445544d471ac298693057da17d0dbf9",
+    "types": [
+      "RoadTrafficPopulation"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/NPCCarController.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/RoadTrafficSurface.cs": {
+    "guid": "9fe3d8ce7e7f356a67c04597896f2d45",
+    "types": [
+      "RoadTrafficSurface"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PedestrianGrounding.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/RouteBYieldEncounter.cs": {
+    "guid": "8892165da1a0a9cee38acabdda03fdae",
+    "types": [
+      "RouteBYieldEncounter"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingAssessmentGeometry.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingModule.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/NpcVehicleSafety.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/TurnSignalController.cs",
+      "Assets/Scripts/Assembly-CSharp/VehicleYieldZone.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationUI.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/RouteChallengeCoverage.cs": {
+    "guid": "75b40e51c94eb33d0ab3ac06aa34c8df",
+    "types": [
+      "RouteChallengeCoverage"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/RouteManager.cs": {
+    "guid": "cfd1934c62bc3a3c369a66456a5473e3",
+    "types": [
+      "RouteChoice",
+      "RouteManager"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CheckpointTrigger.cs",
+      "Assets/Scripts/Assembly-CSharp/DynamicDirector.cs",
+      "Assets/Scripts/Assembly-CSharp/ModuleCourse.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteChallengeCoverage.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/RouteProfile.cs": {
+    "guid": "7fc5c3702765c80489ef74f2b08d04da",
+    "types": [
+      "RouteProfile"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs": {
+    "guid": "14fc946e09006114e77d15425dd2df8a",
+    "types": [
+      "RuleBasedAI"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingModule.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingPerformance.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/DynamicDirector.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialRouteFlow.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationFeedback.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationUI.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/SceneTransition.cs": {
+    "guid": "aea17bed96213ef0cac38558d466da43",
+    "types": [
+      "SceneTransition"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DriveUITheme.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/SchoolZone.cs": {
+    "guid": "8d598a2b83443574766dc9af03fafb1f",
+    "types": [
+      "SchoolZone"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingAssessmentGeometry.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/ServiceAccessGate.cs": {
+    "guid": "1a38422df0e59fb4ea96acd749ced0c0",
+    "types": [
+      "ServiceAccessGate"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/NPCCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/PlayerOnlyBoundary.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationUI.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/SidewalkPedestrian.cs": {
+    "guid": "35b3c9d23c76caae5d3056eb79e5f102",
+    "types": [
+      "SidewalkPedestrian"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PedestrianGrounding.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianImpact.cs",
+      "Assets/Scripts/Assembly-CSharp/PedestrianSidewalkSurface.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/SteeringWheel.cs": {
+    "guid": "52ce9a24cd29fc7325eb936923cec6f0",
+    "types": [
+      "SteeringWheel"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/StopScript.cs": {
+    "guid": "cdd30326fc584545e144dfd6d3e74b21",
+    "types": [
+      "StopScript"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CarAIController.cs"
+    ],
+    "retained": false
+  },
+  "Assets/Scripts/Assembly-CSharp/StopSignZone.cs": {
+    "guid": "17f2553daa435245f5cafe857712cfad",
+    "types": [
+      "StopSignZone"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingAssessmentGeometry.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/TaxiScript.cs": {
+    "guid": "3947b1c9abfe97528cf136d37e61f527",
+    "types": [
+      "TaxiScript"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/CarAIController.cs",
+      "Assets/Scripts/Assembly-CSharp/CheckpointScript.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/TrafficLensAppearance.cs": {
+    "guid": "3afc061a5ac93a210612724cab79fdaf",
+    "types": [
+      "TrafficLensAppearance"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/TrafficLightAssessment.cs": {
+    "guid": "ccbd8e15e0cae6d8baf1ba3660cf754e",
+    "types": [
+      "TrafficLightAssessment"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingAssessmentGeometry.cs",
+      "Assets/Scripts/Assembly-CSharp/IntersectionStopPoint.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/TrafficLightViolationTrigger.cs": {
+    "guid": "2c3852a6e31d47e3486f469349e4bc47",
+    "types": [
+      "TrafficLightViolationTrigger"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/IntersectionStopPoint.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/TrafficLightAssessment.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationUI.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/TrafficLightVisuals.cs": {
+    "guid": "4019ff8e879c42235f6a12bcce076419",
+    "types": [
+      "TrafficLightVisuals"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/IntersectionStopPoint.cs",
+      "Assets/Scripts/Assembly-CSharp/TrafficLensAppearance.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/TrafficVehicleAppearance.cs": {
+    "guid": "2848bb88b0a8fe49c1b5560128ff70fb",
+    "types": [
+      "TrafficVehicleAppearance"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity"
+    ],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/TurnSignalController.cs": {
+    "guid": "22868539ec37c2a03e0b788f070499c5",
+    "types": [
+      "TurnSignalController"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/TutorialManager.cs": {
+    "guid": "56ec6c25ac577afeb80be7acb7b0702d",
+    "types": [
+      "TutorialManager"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/TutorialRouteFlow.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/TutorialRouteFlow.cs": {
+    "guid": "fafee5ab66bc7f848afd5f27747b3cc1",
+    "types": [
+      "Assessment",
+      "Lesson",
+      "TutorialRouteFlow"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingModule.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingPrompts.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteChallengeCoverage.cs",
+      "Assets/Scripts/Assembly-CSharp/RouteManager.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/TutorialTrigger.cs": {
+    "guid": "e3e453053679dba307d7963bd1893b63",
+    "types": [
+      "TutorialTrigger"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialRouteFlow.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/UniformRoutePath.cs": {
+    "guid": "56d909524d8405f3109a977304f2142f",
+    "types": [
+      "UniformRoutePath"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/UrbanLesson.cs": {
+    "guid": "21592a9e90c280f4db97842bc0b7064e",
+    "types": [
+      "UrbanLesson"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingModule.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialManager.cs",
+      "Assets/Scripts/Assembly-CSharp/TutorialRouteFlow.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/UrbanRoadSurface.cs": {
+    "guid": "d7cc9dbc67f1f44479c309c91561d0a5",
+    "types": [
+      "RoadSurfaceRegistry",
+      "UrbanRoadSurface"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/UrbanTurnAssessment.cs": {
+    "guid": "cdc5700bd34f1a84f858cbefa175d98a",
+    "types": [
+      "UrbanTurnAssessment"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/TurnSignalController.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/UrbanViolationPolicy.cs": {
+    "guid": "3dddb9a3bd743274798698138de2cdf0",
+    "types": [
+      "UrbanViolationPolicy"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs",
+      "Assets/Scripts/Assembly-CSharp/ViolationFeedback.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/VehicleImpact.cs": {
+    "guid": "39ada856e0947df14de234729ce05674",
+    "types": [
+      "VehicleImpact"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Street Continuity/Parked customer car 0.prefab",
+      "Assets/Street Continuity/Parked customer car 1.prefab"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PedestrianCollisionSafety.cs",
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/VehicleYieldZone.cs": {
+    "guid": "7e3797101806309cd1f82d68c17ff1b8",
+    "types": [
+      "RequiredSignal",
+      "VehicleYieldZone"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/PrometeoCarController.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/TurnSignalController.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/ViolationFeedback.cs": {
+    "guid": "c36fc509128dadb41a39cd263ba7c914",
+    "types": [
+      "Severity",
+      "ViolationBorder",
+      "ViolationFeedback",
+      "ViolationSymbol"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity",
+      "Assets/Scenes/TrafficSignModule.unity"
+    ],
+    "dependencies": [
+      "Assets/Scripts/Assembly-CSharp/DriveUITheme.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingModule.cs",
+      "Assets/Scripts/Assembly-CSharp/DrivingSkill.cs",
+      "Assets/Scripts/Assembly-CSharp/RuleBasedAI.cs",
+      "Assets/Scripts/Assembly-CSharp/SceneTransition.cs",
+      "Assets/Scripts/Assembly-CSharp/SchoolZone.cs",
+      "Assets/Scripts/Assembly-CSharp/UrbanViolationPolicy.cs"
+    ],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/ViolationUI.cs": {
+    "guid": "19dc1980116c0d84d184df537bf9b472",
+    "types": [
+      "ViolationUI"
+    ],
+    "editor": false,
+    "refs": [],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/WaypointManager.cs": {
+    "guid": "d05b5c91628eff9cd31510fa13bfd192",
+    "types": [
+      "WaypointManager"
+    ],
+    "editor": false,
+    "refs": [
+      "Assets/_Recovery/0.unity",
+      "Assets/Scenes/TutorialModule.unity",
+      "Assets/Scenes/AdaptiveModule.unity",
+      "Assets/Scenes/PedestrianAndYieldingModule.unity"
+    ],
+    "dependencies": [],
+    "retained": true
+  },
+  "Assets/Scripts/Assembly-CSharp/Properties/AssemblyInfo.cs": {
+    "guid": "3291879a179516f4aaedd77dc82199cd",
+    "types": [],
+    "editor": false,
+    "refs": [],
+    "dependencies": [],
+    "retained": false
+  }
+}

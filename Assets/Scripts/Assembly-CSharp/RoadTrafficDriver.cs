@@ -41,6 +41,13 @@ public class RoadTrafficDriver : MonoBehaviour
 	private float speed;
 
 	private float wait;
+    private bool pendingSpawn;
+    private float boundaryStallTime;
+    private Renderer[] pooledRenderers;
+    private bool[] renderingStates;
+    private Collider[] pooledColliders;
+    private bool[] collisionStates;
+    public bool WaitingToSpawn => pendingSpawn;
 
 	private float stopTime;
 
@@ -114,8 +121,14 @@ public class RoadTrafficDriver : MonoBehaviour
 		car = GetComponent<PrometeoCarController>();
 		lights = UnityEngine.Object.FindObjectsByType<IntersectionStopPoint>(FindObjectsSortMode.None);
 		signs = UnityEngine.Object.FindObjectsByType<StopSignZone>(FindObjectsInactive.Include, FindObjectsSortMode.None);
-		wait = initialDelay;
-		InitializeWheelVisuals();
+        InitializeWheelVisuals();
+        pooledRenderers=GetComponentsInChildren<Renderer>(true);
+        renderingStates=new bool[pooledRenderers.Length];
+        for(int i=0;i<pooledRenderers.Length;i++)renderingStates[i]=pooledRenderers[i].forceRenderingOff;
+        pooledColliders=GetComponentsInChildren<Collider>(true);
+        collisionStates=new bool[pooledColliders.Length];
+        for(int i=0;i<pooledColliders.Length;i++)collisionStates[i]=pooledColliders[i].enabled;
+        QueueSpawn(initialDelay);
 	}
 
 	private void FixedUpdate()
@@ -124,6 +137,16 @@ public class RoadTrafficDriver : MonoBehaviour
 		{
 			return;
 		}
+        if(pendingSpawn){
+            wait-=Time.fixedDeltaTime;
+            if(wait>0)return;
+            if(path==null||path.Length<2||!SpawnClear(path[0])){wait=1;return;}
+            body.position=path[0];body.rotation=Quaternion.LookRotation(path[1]-path[0]);
+            transform.SetPositionAndRotation(body.position,body.rotation);
+            index=1;speed=0;served.Clear();activeSign=null;stopTime=0;
+            GetComponent<TrafficVehicleAppearance>()?.Randomize();
+            SetPooled(false);pendingSpawn=false;return;
+        }
 		if (wait > 0f)
 		{
 			wait -= Time.fixedDeltaTime;
@@ -143,18 +166,8 @@ public class RoadTrafficDriver : MonoBehaviour
 				served.Clear();
 				if (repeatFromStart)
 				{
-					if (!SpawnClear(path[0]))
-					{
-						index = path.Length - 1;
-						wait = 2f;
-						return;
-					}
-					body.position = path[0];
-					body.rotation = Quaternion.LookRotation(path[1] - path[0]);
-					speed = 0f;
-					wait = UnityEngine.Random.Range(4, 8);
-					GetComponent<TrafficVehicleAppearance>()?.Randomize();
-					return;
+                    QueueSpawn(UnityEngine.Random.Range(4,8));
+                    return;
 				}
 			}
 			vector = path[index];
@@ -224,7 +237,7 @@ public class RoadTrafficDriver : MonoBehaviour
 		StopSignZone[] array2 = signs;
 		foreach (StopSignZone stopSignZone in array2)
 		{
-			if (!stopSignZone || served.Contains(stopSignZone))
+			if (!stopSignZone || !stopSignZone.isActiveAndEnabled || served.Contains(stopSignZone) || Vector3.Dot(normalized,stopSignZone.approachDirection.normalized)<.65f)
 			{
 				continue;
 			}
@@ -234,7 +247,7 @@ public class RoadTrafficDriver : MonoBehaviour
 				continue;
 			}
 			Bounds bounds = WorldBounds(component2);
-			Vector3 lhs = bounds.center - position;
+			Vector3 lhs = stopSignZone.LinePosition - position;
 			lhs.y = 0f;
 			float num10 = Mathf.Abs(Vector3.Dot(lhs, Vector3.Cross(Vector3.up, normalized)));
 			float num11 = Mathf.Abs(normalized.z) * bounds.extents.x + Mathf.Abs(normalized.x) * bounds.extents.z;
@@ -243,7 +256,7 @@ public class RoadTrafficDriver : MonoBehaviour
 				continue;
 			}
 			float num12 = Mathf.Abs(normalized.x) * bounds.extents.x + Mathf.Abs(normalized.z) * bounds.extents.z;
-			float num13 = Vector3.Dot(lhs, normalized) + num12 - length * 0.5f - 1f;
+			float num13 = Vector3.Dot(lhs, stopSignZone.approachDirection.normalized) - length * 0.5f;
 			if (num13 < -0.5f || num13 > 25f)
 			{
 				continue;
@@ -294,7 +307,9 @@ public class RoadTrafficDriver : MonoBehaviour
 		{
 			speed = 0f;
 			car.carSpeed = 0f;
-			RoadBoundaryBlocked = true;
+            RoadBoundaryBlocked = true;
+            boundaryStallTime+=Time.fixedDeltaTime;
+            if(boundaryStallTime>=10f)QueueSpawn(2f);
 		}
 		else if (!RoadTrafficDetection.CanMove(base.transform, position, body.rotation, vector5, quaternion, length, width))
 		{
@@ -304,24 +319,28 @@ public class RoadTrafficDriver : MonoBehaviour
 		}
 		else
 		{
+            boundaryStallTime=0;
 			body.MovePosition(vector5);
 			body.MoveRotation(quaternion);
 			SpinWheelVisuals(Vector3.Distance(position, vector5));
 		}
 	}
 
-	private bool SpawnClear(Vector3 p)
-	{
-		Collider[] array = Physics.OverlapBox(p + Vector3.up * 0.8f, new Vector3(width, 0.8f, length), Quaternion.LookRotation(path[1] - path[0]), -1, QueryTriggerInteraction.Collide);
-		foreach (Collider collider in array)
-		{
-			if (!collider.transform.IsChildOf(base.transform) && ((bool)collider.GetComponentInParent<PrometeoCarController>() || (bool)collider.GetComponentInParent<PedestrianImpact>()))
-			{
-				return false;
-			}
-		}
-		return true;
-	}
+    private void QueueSpawn(float delay){
+        pendingSpawn=true;wait=Mathf.Max(0,delay);speed=0;boundaryStallTime=0;
+        if(car)car.carSpeed=0;
+        WaitingForObstacle=WaitingForSignal=WaitingAtStopSign=RoadBoundaryBlocked=false;
+        SetPooled(true);
+    }
+    private void SetPooled(bool hidden){
+        if(pooledRenderers!=null)for(int i=0;i<pooledRenderers.Length;i++)if(pooledRenderers[i])pooledRenderers[i].forceRenderingOff=hidden||renderingStates[i];
+        if(pooledColliders!=null)for(int i=0;i<pooledColliders.Length;i++)if(pooledColliders[i])pooledColliders[i].enabled=!hidden&&collisionStates[i];
+    }
+    private void OnDisable(){SetPooled(false);}
+    private bool SpawnClear(Vector3 p){
+        var rotation=Quaternion.LookRotation(path[1]-path[0]);
+        return RoadTrafficSurface.Contains(p,rotation,length,width,roadSurfaces)&&RoadTrafficDetection.CanMove(transform,p,rotation,p,rotation,length,width);
+    }
 
 	private static Bounds WorldBounds(BoxCollider box)
 	{

@@ -1,0 +1,17 @@
+Restored the missing parking and blocked-road backdrops across TutorialModule, TrafficSignModule, PedestrianAndYieldingModule and AdaptiveModule.
+
+- Restored copies of the original road/sidewalk/marking meshes beyond all three NPC service gates, retaining the original materials and textures.
+- Rebuilt the parking surface under the existing bay markings and added two static parked customer cars. These have no NPC-driving or scenario-trigger components.
+- Added enclosed private-property backdrops, service buildings and parking boundaries to hide the open map at driver height. The main player-only service boundary covers the parking edge to prevent a bypass; NPC road access remains clear.
+- Assigned a shared procedural daylight skybox to all four driving scenes and their main cameras.
+- Removed FlatRouteRibbon's 140m checkpoint-driven runtime cutoff. The complete active-route mesh stays visible even if checkpoint progress stalls or jumps. Checkpoints, routes and assessment placements remain intact.
+- Refreshed the minimap and pedestrian navigation. All existing patrol routes remained valid; no repairs were required.
+
+Validation:
+- Both routes in all four modules: every checkpoint has nearby flat chevrons; changing progress does not truncate the guide.
+- Road surfaces exist 15m, 35m and 55m beyond all gates.
+- Driver-height sample rays toward blocked exits hit the enclosed backdrop.
+- Shared skybox, parking, supported materials and player-only gate references checked in all scenes.
+- Parking boundary blocks player bypass; navigation bakes have zero off-sidewalk triangles.
+
+Street-level render previews and test reports are included here. Original scenes, navigation data, minimap and the route-guide script are kept in Before.

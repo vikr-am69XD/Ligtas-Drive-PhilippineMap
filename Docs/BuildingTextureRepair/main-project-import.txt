@@ -1,0 +1,8 @@
+PASS tripo_mat_0635fb13: 2048x2048 correctly linked.
+PASS tripo_mat_24c54d13: 2048x2048 correctly linked.
+PASS tripo_mat_49879542: 2048x2048 correctly linked.
+PASS tripo_mat_683b870c: 2048x2048 correctly linked.
+PASS tripo_mat_d1f19f91: 2048x2048 correctly linked.
+PASS tripo_mat_e65c9053: 2048x2048 correctly linked.
+PASS tripo_mat_e96cfd35.001: 2048x2048 correctly linked.
+PASS tripo_mat_ebff1108: 2048x2048 correctly linked.

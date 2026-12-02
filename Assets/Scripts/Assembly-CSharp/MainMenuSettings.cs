@@ -6,6 +6,8 @@ using UnityEngine.UI;
 
 public class MainMenuSettings : MonoBehaviour
 {
+	public Slider sensitivitySlider;
+	public TMP_Text sensitivityValue;
 	public Slider musicSlider;
 
 	public Slider sfxSlider;
@@ -26,6 +28,7 @@ public class MainMenuSettings : MonoBehaviour
 	public void Initialize()
 	{
 		GameSettings.Ensure();
+		if(sensitivitySlider){ sensitivitySlider.onValueChanged.RemoveListener(ChangeSensitivity); sensitivitySlider.SetValueWithoutNotify(GameSettings.LookSensitivity); sensitivitySlider.onValueChanged.AddListener(ChangeSensitivity); }
 		Time.timeScale = 1f;
 		Cursor.lockState = CursorLockMode.None;
 		Cursor.visible = true;
@@ -86,8 +89,11 @@ public class MainMenuSettings : MonoBehaviour
 		UpdateValues();
 	}
 
+	public void ChangeSensitivity(float value) { GameSettings.SetLookSensitivity(value); UpdateValues(); }
+
 	private void UpdateValues()
 	{
+		if(sensitivityValue) sensitivityValue.text = GameSettings.LookSensitivity.ToString("0.00") + "x";
 		if ((bool)musicValue)
 		{
 			musicValue.text = Mathf.RoundToInt(GameSettings.MusicVolume * 100f) + "%";
@@ -100,6 +106,7 @@ public class MainMenuSettings : MonoBehaviour
 
 	private void OnDestroy()
 	{
+		if(sensitivitySlider) sensitivitySlider.onValueChanged.RemoveListener(ChangeSensitivity);
 		if ((bool)musicSlider)
 		{
 			musicSlider.onValueChanged.RemoveListener(ChangeMusic);
